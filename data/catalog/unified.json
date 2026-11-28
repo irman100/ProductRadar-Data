@@ -8,7 +8,8 @@
     "data/real_offers/outerwear_20261117.json",
     "data/research/multimarket_opportunities_20261118.json",
     "data/research/multimarket_opportunities_20261126.json",
-    "data/research/sourcing_comparisons_20261126.json"
+    "data/research/sourcing_comparisons_20261126.json",
+    "data/research/manual_followup_20261128.json"
   ],
   "notes": "No live revalidation of vendors. If image missing/broken show category placeholder and original seller link, not an invented image. Priority is editorial investigation order, not predicted sales.",
   "products": [
@@ -351,7 +352,8 @@
       ],
       "data_sources": [
         "data/recommendations/latest.json",
-        "data/research/sourcing_comparisons_20261126.json"
+        "data/research/sourcing_comparisons_20261126.json",
+        "data/research/manual_followup_20261128.json"
       ],
       "last_observed": "2026-11-26",
       "procurement_ready": false,
@@ -502,8 +504,59 @@
           "note": "Прямое открытие CAPTCHA; цена требует подтверждения."
         },
         "decision": "Не закупать по наблюдаемой цене: при сценарии 20% расходов и цели 15% маржи запас на импорт отрицателен.",
-        "checked_at": "2026-11-26",
+        "checked_at": "2026-11-28",
         "public_purchase_shortlist": false
+      },
+      "manual_followup": {
+        "checked_at": "2026-11-28",
+        "source_report": "data/research/manual_followup_20261128.json",
+        "summary": "Ориентир категории 1 545 ₽ с Пэй; счётчики других предложений нельзя приписывать этой цене. Прежнее китайское предложение 1 221,52 ₽; сценарный потолок 582,35 ₽. Не закупать по найденной цене.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+        },
+        "fx": {
+          "usd_rub": 82.2732,
+          "cny_rub": 12.327,
+          "source": "Gemini report; CBR fetch failed",
+          "verified": false
+        },
+        "observations": {
+          "model": "Xiaomi MJJXLSD002QW",
+          "decision": "reject_at_prior_supplier_price",
+          "ru_observations": [
+            {
+              "url": "https://market.yandex.ru/category/otvyortki-xiaomi-mjjxlsd002qw",
+              "source_type": "category",
+              "index_age": "today",
+              "price_rub": 1545,
+              "price_type": "conditional_yandex_pay",
+              "sku": null,
+              "other_offers_purchase_counts": [
+                356,
+                358
+              ],
+              "counts_not_attributed_to_lowest_price": true
+            }
+          ],
+          "china_prior_observation": {
+            "source": "https://github.com/irman100/ProductRadar-Data/blob/main/data/procurement/evidence.json",
+            "unit_rub": 1221.52,
+            "checked_at": "2026-11-26",
+            "match_verified": false
+          },
+          "scenario_caps": [
+            {
+              "retail_rub": 1545,
+              "max_purchase_rub": 582.35
+            }
+          ],
+          "approved": false
+        }
       }
     },
     {
@@ -3085,10 +3138,481 @@
         "public_purchase_shortlist": false,
         "checked_at": "2026-11-26"
       }
+    },
+    {
+      "id": "PR-PETKIT-SOLO-SE",
+      "name": "PETKIT Eversweet Solo SE — автоматическая поилка",
+      "sku": "Ozon 850664536",
+      "group": "Зоотовары",
+      "original_category": "Зоотовары",
+      "url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/?at=1nms1XjgWCokGISy2U9-lLmVtvQ0KyyF",
+      "image_url": null,
+      "image_source_url": null,
+      "priority": 5,
+      "explanation": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден.",
+      "next_check": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден.",
+      "evidence": "Неполные наблюдения; подробнее в источниках",
+      "evidence_type": "research_only",
+      "china_url": null,
+      "china_note": "Поставщик не найден.",
+      "sources": [
+        {
+          "platform": "Ozon",
+          "url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/?at=1nms1XjgWCokGISy2U9-lLmVtvQ0KyyF",
+          "signal_type": "indexed_unverified_observation",
+          "claim": "4041 ₽ (индексированная цена; today)",
+          "note": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден."
+        },
+        {
+          "platform": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/card/avtomaticheskaya-poilka-dlya-koshek-i-sobak-petkit-solo-se-belyy/103204001825",
+          "signal_type": "indexed_unverified_observation",
+          "claim": "3887 ₽ (индексированная цена; last week)",
+          "note": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден."
+        },
+        {
+          "platform": "Ozon",
+          "url": "https://www.ozon.ru/product/pitevoy-fontan-petkit-eversweet-solo-se-2049009255/",
+          "signal_type": "indexed_unverified_observation",
+          "claim": "2296 ₽ (индексированная цена; last month)",
+          "note": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден."
+        }
+      ],
+      "data_sources": [
+        "data/research/manual_followup_20261128.json"
+      ],
+      "last_observed": null,
+      "procurement_ready": false,
+      "demand_review_status": "research_only",
+      "demand_review_note": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден.",
+      "observed_purchases_approx": null,
+      "visible_recommendation": false,
+      "purchase_period_verified": false,
+      "supplier_verified": false,
+      "fallback_image_url": null,
+      "fallback_image_type": null,
+      "image_status": "not_confirmed",
+      "average_sale_price_rub": null,
+      "average_sale_price_currency": "RUB",
+      "average_sale_price_method": null,
+      "average_sale_price_sample_size": 0,
+      "average_sale_price_observed_at": null,
+      "average_sale_price_note": "Нет двух подтверждённых сопоставимых цен.",
+      "price_observations": [],
+      "price_observations_used": [],
+      "retail_offer_price_min_rub": null,
+      "retail_offer_price_max_rub": null,
+      "realized_sale_price_verified": false,
+      "manual_followup": {
+        "checked_at": "2026-11-28",
+        "source_report": "data/research/manual_followup_20261128.json",
+        "summary": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+        },
+        "fx": {
+          "usd_rub": 82.2732,
+          "cny_rub": 12.327,
+          "source": "Gemini report; CBR fetch failed",
+          "verified": false
+        },
+        "observations": {
+          "model": "PETKIT Eversweet Solo SE",
+          "variant": "white",
+          "decision": "hold_find_supplier",
+          "ru_observations": [
+            {
+              "url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/?at=1nms1XjgWCokGISy2U9-lLmVtvQ0KyyF",
+              "sku": "850664536",
+              "seller": "PETKIT",
+              "index_age": "today",
+              "price_rub": 4041,
+              "price_type": "other_banks",
+              "conditional_price_rub": 3637,
+              "reviews": 2190
+            },
+            {
+              "url": "https://market.yandex.ru/card/avtomaticheskaya-poilka-dlya-koshek-i-sobak-petkit-solo-se-belyy/103204001825",
+              "sku": "103204001825",
+              "seller": "PETKIT",
+              "index_age": "last week",
+              "price_rub": 3887,
+              "price_type": "conditional_yandex_pay",
+              "cumulative_purchases_display": "2.5K",
+              "cumulative_purchases_approx": 2500,
+              "reviews_or_ratings": 515
+            },
+            {
+              "url": "https://www.ozon.ru/product/pitevoy-fontan-petkit-eversweet-solo-se-2049009255/",
+              "sku": "2049009255",
+              "seller": "HUITENGYIHAODIAN",
+              "index_age": "last month",
+              "price_rub": 2296,
+              "price_type": "other_banks",
+              "variant_and_origin_unverified": true
+            }
+          ],
+          "china_unit_rub": null,
+          "china_url": null,
+          "scenario_caps": [
+            {
+              "retail_rub": 3887,
+              "max_purchase_rub": 1465.1
+            },
+            {
+              "retail_rub": 2296,
+              "max_purchase_rub": 865.42
+            }
+          ],
+          "approved": false
+        }
+      },
+      "procurement_screen": {
+        "status": "hold_find_supplier",
+        "public_purchase_shortlist": false,
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "PR-BRS-3000T",
+      "name": "BRS-3000T — туристическая горелка",
+      "sku": "20024",
+      "group": "Спорт и туризм",
+      "original_category": "Спорт и туризм",
+      "url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+      "image_url": null,
+      "image_source_url": null,
+      "priority": 5,
+      "explanation": "1 450 ₽ — копия 7-месячной давности; 875 ₽ с Пэй — ориентир категории, не SKU. Alibaba $7,60 (625,28 ₽ по непроверенному курсу), ценовая ступень от 12 шт. Совпадение и котировка не доказаны. Не закупать по найденной цене.",
+      "next_check": "1 450 ₽ — копия 7-месячной давности; 875 ₽ с Пэй — ориентир категории, не SKU. Alibaba $7,60 (625,28 ₽ по непроверенному курсу), ценовая ступень от 12 шт. Совпадение и котировка не доказаны. Не закупать по найденной цене.",
+      "evidence": "Неполные наблюдения; подробнее в источниках",
+      "evidence_type": "research_only",
+      "china_url": "https://www.alibaba.co.uk/product-detail/3000T-25g-Ultra-light-Outdoor-Portable_60736397845.html",
+      "china_note": "Цена по непроверенному курсу, ценовая ступень не подтверждённая MOQ.",
+      "sources": [
+        {
+          "platform": "Магазин",
+          "url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+          "signal_type": "indexed_unverified_observation",
+          "claim": "1450 ₽ (индексированная цена; 7 months)",
+          "note": "1 450 ₽ — копия 7-месячной давности; 875 ₽ с Пэй — ориентир категории, не SKU. Alibaba $7,60 (625,28 ₽ по непроверенному курсу), ценовая ступень от 12 шт. Совпадение и котировка не доказаны. Не закупать по найденной цене."
+        },
+        {
+          "platform": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/category/titanovyye-turisticheskiye-gazovyye-gorelki-brs-3000t",
+          "signal_type": "indexed_unverified_observation",
+          "claim": "875 ₽ (индексированная цена; last month)",
+          "note": "1 450 ₽ — копия 7-месячной давности; 875 ₽ с Пэй — ориентир категории, не SKU. Alibaba $7,60 (625,28 ₽ по непроверенному курсу), ценовая ступень от 12 шт. Совпадение и котировка не доказаны. Не закупать по найденной цене."
+        }
+      ],
+      "data_sources": [
+        "data/research/manual_followup_20261128.json"
+      ],
+      "last_observed": null,
+      "procurement_ready": false,
+      "demand_review_status": "research_only",
+      "demand_review_note": "1 450 ₽ — копия 7-месячной давности; 875 ₽ с Пэй — ориентир категории, не SKU. Alibaba $7,60 (625,28 ₽ по непроверенному курсу), ценовая ступень от 12 шт. Совпадение и котировка не доказаны. Не закупать по найденной цене.",
+      "observed_purchases_approx": null,
+      "visible_recommendation": false,
+      "purchase_period_verified": false,
+      "supplier_verified": false,
+      "fallback_image_url": null,
+      "fallback_image_type": null,
+      "image_status": "not_confirmed",
+      "average_sale_price_rub": null,
+      "average_sale_price_currency": "RUB",
+      "average_sale_price_method": null,
+      "average_sale_price_sample_size": 0,
+      "average_sale_price_observed_at": null,
+      "average_sale_price_note": "Нет двух подтверждённых сопоставимых цен.",
+      "price_observations": [],
+      "price_observations_used": [],
+      "retail_offer_price_min_rub": null,
+      "retail_offer_price_max_rub": null,
+      "realized_sale_price_verified": false,
+      "manual_followup": {
+        "checked_at": "2026-11-28",
+        "source_report": "data/research/manual_followup_20261128.json",
+        "summary": "1 450 ₽ — копия 7-месячной давности; 875 ₽ с Пэй — ориентир категории, не SKU. Alibaba $7,60 (625,28 ₽ по непроверенному курсу), ценовая ступень от 12 шт. Совпадение и котировка не доказаны. Не закупать по найденной цене.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+        },
+        "fx": {
+          "usd_rub": 82.2732,
+          "cny_rub": 12.327,
+          "source": "Gemini report; CBR fetch failed",
+          "verified": false
+        },
+        "observations": {
+          "model": "BRS-3000T",
+          "decision": "reject_at_observed_price_pending_freshness_and_match",
+          "ru_observations": [
+            {
+              "url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+              "sku": "20024",
+              "index_age": "7 months",
+              "price_rub": 1450,
+              "power_w": 1940,
+              "weight_g": 25
+            },
+            {
+              "url": "https://market.yandex.ru/category/titanovyye-turisticheskiye-gazovyye-gorelki-brs-3000t",
+              "source_type": "category",
+              "index_age": "last month",
+              "price_rub": 875,
+              "price_type": "conditional_yandex_pay",
+              "cumulative_purchases_display": 432,
+              "sku": null
+            }
+          ],
+          "china_observation": {
+            "url": "https://www.alibaba.co.uk/product-detail/3000T-25g-Ultra-light-Outdoor-Portable_60736397845.html",
+            "supplier": "Shenzhen Leaftour Travel Products Co., Ltd.",
+            "index_age": "3 weeks",
+            "unit_usd": 7.6,
+            "unit_rub_scenario": 625.28,
+            "min_price_tier_quantity": 12,
+            "tier_max_quantity": 239,
+            "batch_goods_rub_scenario": 7503.32,
+            "gross_weight_g": 60,
+            "package_cm": [
+              10,
+              8,
+              2
+            ],
+            "quote_verified": false,
+            "match_verified": false
+          },
+          "scenario_caps": [
+            {
+              "retail_rub": 1450,
+              "max_purchase_rub": 546.54,
+              "scenario_net_rub": 115.14
+            },
+            {
+              "retail_rub": 875,
+              "max_purchase_rub": 329.81,
+              "scenario_net_rub": -252.86
+            }
+          ],
+          "approved": false
+        }
+      },
+      "procurement_screen": {
+        "status": "reject_at_observed_price_pending_freshness_and_match",
+        "public_purchase_shortlist": false,
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "PR-70MAI-TP03",
+      "name": "70mai Midrive TP03 — автомобильный компрессор",
+      "sku": "Market 103536374341",
+      "group": "Автотовары",
+      "original_category": "Автотовары",
+      "url": "https://market.yandex.ru/card/kompressor-avtomobilnyy-70mai-air-compressor-lite-midrive-tp03/103536374341",
+      "image_url": null,
+      "image_source_url": null,
+      "priority": 5,
+      "explanation": "Исходная карточка разобрана. 3 165 ₽ с Пэй и 7,6 тыс. покупок относятся к альтернативному предложению с неизвестным артикулом. Китайская цена неизвестна.",
+      "next_check": "Исходная карточка разобрана. 3 165 ₽ с Пэй и 7,6 тыс. покупок относятся к альтернативному предложению с неизвестным артикулом. Китайская цена неизвестна.",
+      "evidence": "Неполные наблюдения; подробнее в источниках",
+      "evidence_type": "research_only",
+      "china_url": null,
+      "china_note": "Поставщик не найден.",
+      "sources": [
+        {
+          "platform": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/card/kompressor-avtomobilnyy-70mai-air-compressor-lite-midrive-tp03/103536374341",
+          "signal_type": "indexed_unverified_observation",
+          "claim": "Альтернативное предложение, не исходный SKU",
+          "note": "Исходная карточка разобрана. 3 165 ₽ с Пэй и 7,6 тыс. покупок относятся к альтернативному предложению с неизвестным артикулом. Китайская цена неизвестна."
+        }
+      ],
+      "data_sources": [
+        "data/research/manual_followup_20261128.json"
+      ],
+      "last_observed": null,
+      "procurement_ready": false,
+      "demand_review_status": "research_only",
+      "demand_review_note": "Исходная карточка разобрана. 3 165 ₽ с Пэй и 7,6 тыс. покупок относятся к альтернативному предложению с неизвестным артикулом. Китайская цена неизвестна.",
+      "observed_purchases_approx": null,
+      "visible_recommendation": false,
+      "purchase_period_verified": false,
+      "supplier_verified": false,
+      "fallback_image_url": null,
+      "fallback_image_type": null,
+      "image_status": "not_confirmed",
+      "average_sale_price_rub": null,
+      "average_sale_price_currency": "RUB",
+      "average_sale_price_method": null,
+      "average_sale_price_sample_size": 0,
+      "average_sale_price_observed_at": null,
+      "average_sale_price_note": "Нет двух подтверждённых сопоставимых цен.",
+      "price_observations": [],
+      "price_observations_used": [],
+      "retail_offer_price_min_rub": null,
+      "retail_offer_price_max_rub": null,
+      "realized_sale_price_verified": false,
+      "manual_followup": {
+        "checked_at": "2026-11-28",
+        "source_report": "data/research/manual_followup_20261128.json",
+        "summary": "Исходная карточка разобрана. 3 165 ₽ с Пэй и 7,6 тыс. покупок относятся к альтернативному предложению с неизвестным артикулом. Китайская цена неизвестна.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+        },
+        "fx": {
+          "usd_rub": 82.2732,
+          "cny_rub": 12.327,
+          "source": "Gemini report; CBR fetch failed",
+          "verified": false
+        },
+        "observations": {
+          "model": "70mai Midrive TP03",
+          "decision": "hold_find_supplier_and_direct_active_offer",
+          "ru_observations": [
+            {
+              "url": "https://market.yandex.ru/card/kompressor-avtomobilnyy-70mai-air-compressor-lite-midrive-tp03/103536374341",
+              "sku": "103536374341",
+              "index_age": "2 days",
+              "original_out_of_stock": true,
+              "alternative_price_rub": 3165,
+              "price_type": "conditional_yandex_pay",
+              "alternative_cumulative_purchases_display": "7.6K",
+              "alternative_sku": null
+            }
+          ],
+          "china_unit_rub": null,
+          "china_url": null,
+          "scenario_caps": [
+            {
+              "retail_rub": 3165,
+              "max_purchase_rub": 1192.96
+            }
+          ],
+          "approved": false
+        }
+      },
+      "procurement_screen": {
+        "status": "hold_find_supplier_and_direct_active_offer",
+        "public_purchase_shortlist": false,
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "PR-VGR-V256",
+      "name": "VGR V-256 — машинка для стрижки с зарядной базой",
+      "sku": "Market 101329645468",
+      "group": "Красота и уход",
+      "original_category": "Красота и уход",
+      "url": "https://market.yandex.ru/offers/mashinka-dlya-strizhki-vgr-v-256-serebristyy/6026401839?sku=101329645468",
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/5236885/img_id6310431358768635179.jpeg/orig",
+      "image_source_url": "https://market.yandex.ru/offers/mashinka-dlya-strizhki-vgr-v-256-serebristyy/6026401839?sku=101329645468",
+      "priority": 5,
+      "explanation": "Наблюдения 26.11: 4 766 ₽ с Пэй, 376 накопленных покупок, 128 CNY / 1 576,37 ₽, MOQ 20. В новом анализе не перепроверены. При розничной цене 3 840 ₽ сценарный потолок 1 447,38 ₽. Не рекомендация к покупке.",
+      "next_check": "Наблюдения 26.11: 4 766 ₽ с Пэй, 376 накопленных покупок, 128 CNY / 1 576,37 ₽, MOQ 20. В новом анализе не перепроверены. При розничной цене 3 840 ₽ сценарный потолок 1 447,38 ₽. Не рекомендация к покупке.",
+      "evidence": "Неполные наблюдения; подробнее в источниках",
+      "evidence_type": "research_only",
+      "china_url": "https://yiwugo.com/product/detail/933514360.html?loc=35",
+      "china_note": "V-256, зарядная база, USB. Цвет, аккумулятор и комплект не подтверждены. Бесплатная доставка на странице относится к выбранной провинции Китая, не РФ.",
+      "sources": [],
+      "data_sources": [
+        "data/research/manual_followup_20261128.json"
+      ],
+      "last_observed": "2026-11-26",
+      "procurement_ready": false,
+      "demand_review_status": "research_only",
+      "demand_review_note": "Наблюдения 26.11: 4 766 ₽ с Пэй, 376 накопленных покупок, 128 CNY / 1 576,37 ₽, MOQ 20. В новом анализе не перепроверены. При розничной цене 3 840 ₽ сценарный потолок 1 447,38 ₽. Не рекомендация к покупке.",
+      "observed_purchases_approx": null,
+      "visible_recommendation": false,
+      "purchase_period_verified": false,
+      "supplier_verified": false,
+      "fallback_image_url": null,
+      "fallback_image_type": null,
+      "image_status": "not_http_checked",
+      "average_sale_price_rub": null,
+      "average_sale_price_currency": "RUB",
+      "average_sale_price_method": null,
+      "average_sale_price_sample_size": 0,
+      "average_sale_price_observed_at": null,
+      "average_sale_price_note": "Нет двух подтверждённых сопоставимых цен.",
+      "price_observations": [],
+      "price_observations_used": [],
+      "retail_offer_price_min_rub": null,
+      "retail_offer_price_max_rub": null,
+      "realized_sale_price_verified": false,
+      "manual_followup": {
+        "checked_at": "2026-11-28",
+        "source_report": "data/research/manual_followup_20261128.json",
+        "summary": "Наблюдения 26.11: 4 766 ₽ с Пэй, 376 накопленных покупок, 128 CNY / 1 576,37 ₽, MOQ 20. В новом анализе не перепроверены. При розничной цене 3 840 ₽ сценарный потолок 1 447,38 ₽. Не рекомендация к покупке.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+        },
+        "fx": {
+          "usd_rub": 82.2732,
+          "cny_rub": 12.327,
+          "source": "Gemini report; CBR fetch failed",
+          "verified": false
+        },
+        "observations": {
+          "model": "VGR V-256",
+          "decision": "hold_prior_candidate_not_refreshed",
+          "prior_observation": {
+            "source": "https://github.com/irman100/ProductRadar-Data/blob/main/data/procurement/evidence.json",
+            "checked_at": "2026-11-26",
+            "price_rub": 4766,
+            "price_type": "conditional_yandex_pay",
+            "cumulative_purchases": 376,
+            "china_unit_rub": 1576.37,
+            "quote_verified": false,
+            "match_verified": false
+          },
+          "scenario_caps": [
+            {
+              "retail_rub": 4766,
+              "max_purchase_rub": 1796.42
+            },
+            {
+              "retail_rub": 3840,
+              "max_purchase_rub": 1447.38
+            },
+            {
+              "retail_rub": 2978,
+              "max_purchase_rub": 1122.48
+            }
+          ],
+          "approved": false
+        }
+      },
+      "procurement_screen": {
+        "status": "promising_unverified_variant",
+        "public_purchase_shortlist": false,
+        "checked_at": "2026-11-28"
+      }
     }
   ],
   "version_note": "Main storefront only shows dated cumulative purchase counters of at least 100, excluding duplicate model colorways. 100 is an editorial research filter, not a statistical popularity guarantee. Other records remain in research tab.",
-  "reviewed_at": "2026-11-26",
+  "reviewed_at": "2026-11-28",
   "product_count_main": 12,
-  "product_count_research": 30
+  "product_count_research": 34
 }
