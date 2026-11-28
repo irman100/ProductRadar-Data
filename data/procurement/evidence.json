@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "dataset": "procurement_evidence",
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-28",
   "policy": {
     "minimum_purchases": 100,
     "max_age_days": 7,
@@ -16,7 +16,7 @@
     "date": "2026-11-26",
     "source_url": "https://www.rbc.ru/quote/26/11/2026/6b08207a0b8c9f8575a362bf"
   },
-  "archive_catalog_count": 42,
+  "archive_catalog_count": 46,
   "records": [
     {
       "id": "SOURCING-VGR-V256",
@@ -142,7 +142,55 @@
         "Свежая цена с Пэй, один продавец",
         "Предыдущее наблюдение с Пэй",
         "Старая цена — стресс-сценарий"
-      ]
+      ],
+      "manual_followup": {
+        "checked_at": "2026-11-28",
+        "source_report": "data/research/manual_followup_20261128.json",
+        "summary": "Наблюдения 26.11: 4 766 ₽ с Пэй, 376 накопленных покупок, 128 CNY / 1 576,37 ₽, MOQ 20. В новом анализе не перепроверены. При розничной цене 3 840 ₽ сценарный потолок 1 447,38 ₽. Не рекомендация к покупке.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+        },
+        "fx": {
+          "usd_rub": 82.2732,
+          "cny_rub": 12.327,
+          "source": "Gemini report; CBR fetch failed",
+          "verified": false
+        },
+        "observations": {
+          "model": "VGR V-256",
+          "decision": "hold_prior_candidate_not_refreshed",
+          "prior_observation": {
+            "source": "https://github.com/irman100/ProductRadar-Data/blob/main/data/procurement/evidence.json",
+            "checked_at": "2026-11-26",
+            "price_rub": 4766,
+            "price_type": "conditional_yandex_pay",
+            "cumulative_purchases": 376,
+            "china_unit_rub": 1576.37,
+            "quote_verified": false,
+            "match_verified": false
+          },
+          "scenario_caps": [
+            {
+              "retail_rub": 4766,
+              "max_purchase_rub": 1796.42
+            },
+            {
+              "retail_rub": 3840,
+              "max_purchase_rub": 1447.38
+            },
+            {
+              "retail_rub": 2978,
+              "max_purchase_rub": 1122.48
+            }
+          ],
+          "approved": false
+        }
+      }
     },
     {
       "id": "SOURCING-KEMEI-KM2299",
@@ -499,7 +547,58 @@
           "net_margin_pct": null
         }
       ],
-      "source_report": "data/research/procurement_screen_20261126.json"
+      "source_report": "data/research/procurement_screen_20261126.json",
+      "manual_followup": {
+        "checked_at": "2026-11-28",
+        "source_report": "data/research/manual_followup_20261128.json",
+        "summary": "Ориентир категории 1 545 ₽ с Пэй; счётчики других предложений нельзя приписывать этой цене. Прежнее китайское предложение 1 221,52 ₽; сценарный потолок 582,35 ₽. Не закупать по найденной цене.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+        },
+        "fx": {
+          "usd_rub": 82.2732,
+          "cny_rub": 12.327,
+          "source": "Gemini report; CBR fetch failed",
+          "verified": false
+        },
+        "observations": {
+          "model": "Xiaomi MJJXLSD002QW",
+          "decision": "reject_at_prior_supplier_price",
+          "ru_observations": [
+            {
+              "url": "https://market.yandex.ru/category/otvyortki-xiaomi-mjjxlsd002qw",
+              "source_type": "category",
+              "index_age": "today",
+              "price_rub": 1545,
+              "price_type": "conditional_yandex_pay",
+              "sku": null,
+              "other_offers_purchase_counts": [
+                356,
+                358
+              ],
+              "counts_not_attributed_to_lowest_price": true
+            }
+          ],
+          "china_prior_observation": {
+            "source": "https://github.com/irman100/ProductRadar-Data/blob/main/data/procurement/evidence.json",
+            "unit_rub": 1221.52,
+            "checked_at": "2026-11-26",
+            "match_verified": false
+          },
+          "scenario_caps": [
+            {
+              "retail_rub": 1545,
+              "max_purchase_rub": 582.35
+            }
+          ],
+          "approved": false
+        }
+      }
     },
     {
       "id": "RD-CN-RU-005",
@@ -578,6 +677,453 @@
         }
       ],
       "source_report": "data/research/procurement_screen_20261126.json"
+    },
+    {
+      "id": "SOURCING-PETKIT-SOLO-SE",
+      "name": "PETKIT Eversweet Solo SE — автоматическая поилка",
+      "model": "PETKIT Eversweet Solo SE",
+      "category": "Зоотовары",
+      "checked_at": "2026-11-28",
+      "variant_key": null,
+      "decision": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден.",
+      "review_status": "hold_find_supplier",
+      "ru": {
+        "url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/?at=1nms1XjgWCokGISy2U9-lLmVtvQ0KyyF",
+        "image_url": null,
+        "image_status": "not_confirmed",
+        "availability_verified": false,
+        "benchmark_rub": null,
+        "average_offer_rub": null,
+        "demand": {
+          "value": 2500,
+          "type": "cumulative_purchases",
+          "url": "https://market.yandex.ru/card/avtomaticheskaya-poilka-dlya-koshek-i-sobak-petkit-solo-se-belyy/103204001825",
+          "verified": false,
+          "observed_at": null,
+          "note": "Индексированные данные; дата фактического наблюдения не подтверждена."
+        },
+        "offers": [
+          {
+            "platform": "Ozon",
+            "url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/?at=1nms1XjgWCokGISy2U9-lLmVtvQ0KyyF",
+            "sku": "850664536",
+            "seller": "PETKIT",
+            "price_rub": 4041,
+            "price_type": "other_banks",
+            "in_stock": null,
+            "observed_at": null,
+            "available_on_page": false,
+            "source_freshness": "today",
+            "source_access": "search_index",
+            "source_type": "product_page",
+            "match_confidence": "unverified"
+          },
+          {
+            "platform": "Яндекс Маркет",
+            "url": "https://market.yandex.ru/card/avtomaticheskaya-poilka-dlya-koshek-i-sobak-petkit-solo-se-belyy/103204001825",
+            "sku": "103204001825",
+            "seller": "PETKIT",
+            "price_rub": 3887,
+            "price_type": "conditional_yandex_pay",
+            "in_stock": null,
+            "observed_at": null,
+            "available_on_page": false,
+            "source_freshness": "last week",
+            "source_access": "search_index",
+            "source_type": "product_page",
+            "match_confidence": "unverified"
+          },
+          {
+            "platform": "Ozon",
+            "url": "https://www.ozon.ru/product/pitevoy-fontan-petkit-eversweet-solo-se-2049009255/",
+            "sku": "2049009255",
+            "seller": "HUITENGYIHAODIAN",
+            "price_rub": 2296,
+            "price_type": "other_banks",
+            "in_stock": null,
+            "observed_at": null,
+            "available_on_page": false,
+            "source_freshness": "last month",
+            "source_access": "search_index",
+            "source_type": "product_page",
+            "match_confidence": "unverified"
+          }
+        ]
+      },
+      "china": {
+        "url": null,
+        "seller": null,
+        "unit_rub": null,
+        "price_usd": null,
+        "moq": null,
+        "quote_verified": false,
+        "match_verified": false,
+        "supplier_verified": false,
+        "image_url": null,
+        "image_status": "not_confirmed",
+        "public_price_checked_at": null,
+        "quote_date": null,
+        "quote_valid_until": null,
+        "match_note": "Поставщик не найден."
+      },
+      "economics": {
+        "verified": false,
+        "checked_at": null,
+        "source_urls": [],
+        "import_per_unit_rub": null,
+        "sales_fixed_per_unit_rub": null,
+        "sales_pct": null,
+        "taxes_per_unit_rub": null,
+        "other_per_unit_rub": null
+      },
+      "scenarios": [],
+      "scenario_labels": [],
+      "source_report": "data/research/manual_followup_20261128.json",
+      "manual_followup": {
+        "checked_at": "2026-11-28",
+        "source_report": "data/research/manual_followup_20261128.json",
+        "summary": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+        },
+        "fx": {
+          "usd_rub": 82.2732,
+          "cny_rub": 12.327,
+          "source": "Gemini report; CBR fetch failed",
+          "verified": false
+        },
+        "observations": {
+          "model": "PETKIT Eversweet Solo SE",
+          "variant": "white",
+          "decision": "hold_find_supplier",
+          "ru_observations": [
+            {
+              "url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/?at=1nms1XjgWCokGISy2U9-lLmVtvQ0KyyF",
+              "sku": "850664536",
+              "seller": "PETKIT",
+              "index_age": "today",
+              "price_rub": 4041,
+              "price_type": "other_banks",
+              "conditional_price_rub": 3637,
+              "reviews": 2190
+            },
+            {
+              "url": "https://market.yandex.ru/card/avtomaticheskaya-poilka-dlya-koshek-i-sobak-petkit-solo-se-belyy/103204001825",
+              "sku": "103204001825",
+              "seller": "PETKIT",
+              "index_age": "last week",
+              "price_rub": 3887,
+              "price_type": "conditional_yandex_pay",
+              "cumulative_purchases_display": "2.5K",
+              "cumulative_purchases_approx": 2500,
+              "reviews_or_ratings": 515
+            },
+            {
+              "url": "https://www.ozon.ru/product/pitevoy-fontan-petkit-eversweet-solo-se-2049009255/",
+              "sku": "2049009255",
+              "seller": "HUITENGYIHAODIAN",
+              "index_age": "last month",
+              "price_rub": 2296,
+              "price_type": "other_banks",
+              "variant_and_origin_unverified": true
+            }
+          ],
+          "china_unit_rub": null,
+          "china_url": null,
+          "scenario_caps": [
+            {
+              "retail_rub": 3887,
+              "max_purchase_rub": 1465.1
+            },
+            {
+              "retail_rub": 2296,
+              "max_purchase_rub": 865.42
+            }
+          ],
+          "approved": false
+        }
+      }
+    },
+    {
+      "id": "SOURCING-BRS-3000T",
+      "name": "BRS-3000T — туристическая горелка",
+      "model": "BRS-3000T",
+      "category": "Спорт и туризм",
+      "checked_at": "2026-11-28",
+      "variant_key": null,
+      "decision": "1 450 ₽ — копия 7-месячной давности; 875 ₽ с Пэй — ориентир категории, не SKU. Alibaba $7,60 (625,28 ₽ по непроверенному курсу), ценовая ступень от 12 шт. Совпадение и котировка не доказаны. Не закупать по найденной цене.",
+      "review_status": "reject_at_observed_price_pending_freshness_and_match",
+      "ru": {
+        "url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+        "image_url": null,
+        "image_status": "not_confirmed",
+        "availability_verified": false,
+        "benchmark_rub": null,
+        "average_offer_rub": null,
+        "demand": {
+          "value": null,
+          "type": null,
+          "url": null,
+          "verified": false,
+          "observed_at": null,
+          "note": "Индексированные данные; дата фактического наблюдения не подтверждена."
+        },
+        "offers": [
+          {
+            "platform": "Магазин",
+            "url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+            "sku": "20024",
+            "seller": null,
+            "price_rub": 1450,
+            "price_type": "indexed_price_unknown_conditions",
+            "in_stock": null,
+            "observed_at": null,
+            "available_on_page": false,
+            "source_freshness": "7 months",
+            "source_access": "search_index",
+            "source_type": "product_page",
+            "match_confidence": "unverified"
+          },
+          {
+            "platform": "Яндекс Маркет",
+            "url": "https://market.yandex.ru/category/titanovyye-turisticheskiye-gazovyye-gorelki-brs-3000t",
+            "sku": null,
+            "seller": null,
+            "price_rub": 875,
+            "price_type": "conditional_yandex_pay",
+            "in_stock": null,
+            "observed_at": null,
+            "available_on_page": false,
+            "source_freshness": "last month",
+            "source_access": "search_index",
+            "source_type": "category",
+            "match_confidence": "unverified"
+          }
+        ]
+      },
+      "china": {
+        "url": "https://www.alibaba.co.uk/product-detail/3000T-25g-Ultra-light-Outdoor-Portable_60736397845.html",
+        "seller": "Shenzhen Leaftour Travel Products Co., Ltd.",
+        "unit_rub": 625.28,
+        "price_usd": 7.6,
+        "moq": 12,
+        "quote_verified": false,
+        "match_verified": false,
+        "supplier_verified": false,
+        "image_url": null,
+        "image_status": "not_confirmed",
+        "public_price_checked_at": null,
+        "quote_date": null,
+        "quote_valid_until": null,
+        "match_note": "Цена по непроверенному курсу, ценовая ступень не подтверждённая MOQ."
+      },
+      "economics": {
+        "verified": false,
+        "checked_at": null,
+        "source_urls": [],
+        "import_per_unit_rub": null,
+        "sales_fixed_per_unit_rub": null,
+        "sales_pct": null,
+        "taxes_per_unit_rub": null,
+        "other_per_unit_rub": null
+      },
+      "scenarios": [],
+      "scenario_labels": [],
+      "source_report": "data/research/manual_followup_20261128.json",
+      "manual_followup": {
+        "checked_at": "2026-11-28",
+        "source_report": "data/research/manual_followup_20261128.json",
+        "summary": "1 450 ₽ — копия 7-месячной давности; 875 ₽ с Пэй — ориентир категории, не SKU. Alibaba $7,60 (625,28 ₽ по непроверенному курсу), ценовая ступень от 12 шт. Совпадение и котировка не доказаны. Не закупать по найденной цене.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+        },
+        "fx": {
+          "usd_rub": 82.2732,
+          "cny_rub": 12.327,
+          "source": "Gemini report; CBR fetch failed",
+          "verified": false
+        },
+        "observations": {
+          "model": "BRS-3000T",
+          "decision": "reject_at_observed_price_pending_freshness_and_match",
+          "ru_observations": [
+            {
+              "url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+              "sku": "20024",
+              "index_age": "7 months",
+              "price_rub": 1450,
+              "power_w": 1940,
+              "weight_g": 25
+            },
+            {
+              "url": "https://market.yandex.ru/category/titanovyye-turisticheskiye-gazovyye-gorelki-brs-3000t",
+              "source_type": "category",
+              "index_age": "last month",
+              "price_rub": 875,
+              "price_type": "conditional_yandex_pay",
+              "cumulative_purchases_display": 432,
+              "sku": null
+            }
+          ],
+          "china_observation": {
+            "url": "https://www.alibaba.co.uk/product-detail/3000T-25g-Ultra-light-Outdoor-Portable_60736397845.html",
+            "supplier": "Shenzhen Leaftour Travel Products Co., Ltd.",
+            "index_age": "3 weeks",
+            "unit_usd": 7.6,
+            "unit_rub_scenario": 625.28,
+            "min_price_tier_quantity": 12,
+            "tier_max_quantity": 239,
+            "batch_goods_rub_scenario": 7503.32,
+            "gross_weight_g": 60,
+            "package_cm": [
+              10,
+              8,
+              2
+            ],
+            "quote_verified": false,
+            "match_verified": false
+          },
+          "scenario_caps": [
+            {
+              "retail_rub": 1450,
+              "max_purchase_rub": 546.54,
+              "scenario_net_rub": 115.14
+            },
+            {
+              "retail_rub": 875,
+              "max_purchase_rub": 329.81,
+              "scenario_net_rub": -252.86
+            }
+          ],
+          "approved": false
+        }
+      }
+    },
+    {
+      "id": "SOURCING-70MAI-TP03",
+      "name": "70mai Midrive TP03 — автомобильный компрессор",
+      "model": "70mai Midrive TP03",
+      "category": "Автотовары",
+      "checked_at": "2026-11-28",
+      "variant_key": null,
+      "decision": "Исходная карточка разобрана. 3 165 ₽ с Пэй и 7,6 тыс. покупок относятся к альтернативному предложению с неизвестным артикулом. Китайская цена неизвестна.",
+      "review_status": "hold_find_supplier_and_direct_active_offer",
+      "ru": {
+        "url": "https://market.yandex.ru/card/kompressor-avtomobilnyy-70mai-air-compressor-lite-midrive-tp03/103536374341",
+        "image_url": null,
+        "image_status": "not_confirmed",
+        "availability_verified": false,
+        "benchmark_rub": null,
+        "average_offer_rub": null,
+        "demand": {
+          "value": null,
+          "type": null,
+          "url": null,
+          "verified": false,
+          "observed_at": null,
+          "note": "Индексированные данные; дата фактического наблюдения не подтверждена."
+        },
+        "offers": [
+          {
+            "platform": "Яндекс Маркет",
+            "url": "https://market.yandex.ru/card/kompressor-avtomobilnyy-70mai-air-compressor-lite-midrive-tp03/103536374341",
+            "sku": "103536374341",
+            "seller": null,
+            "price_rub": null,
+            "price_type": "conditional_yandex_pay",
+            "in_stock": false,
+            "observed_at": null,
+            "available_on_page": false,
+            "source_freshness": "2 days",
+            "source_access": "search_index",
+            "source_type": "product_page",
+            "match_confidence": "unverified"
+          }
+        ]
+      },
+      "china": {
+        "url": null,
+        "seller": null,
+        "unit_rub": null,
+        "price_usd": null,
+        "moq": null,
+        "quote_verified": false,
+        "match_verified": false,
+        "supplier_verified": false,
+        "image_url": null,
+        "image_status": "not_confirmed",
+        "public_price_checked_at": null,
+        "quote_date": null,
+        "quote_valid_until": null,
+        "match_note": "Поставщик не найден."
+      },
+      "economics": {
+        "verified": false,
+        "checked_at": null,
+        "source_urls": [],
+        "import_per_unit_rub": null,
+        "sales_fixed_per_unit_rub": null,
+        "sales_pct": null,
+        "taxes_per_unit_rub": null,
+        "other_per_unit_rub": null
+      },
+      "scenarios": [],
+      "scenario_labels": [],
+      "source_report": "data/research/manual_followup_20261128.json",
+      "manual_followup": {
+        "checked_at": "2026-11-28",
+        "source_report": "data/research/manual_followup_20261128.json",
+        "summary": "Исходная карточка разобрана. 3 165 ₽ с Пэй и 7,6 тыс. покупок относятся к альтернативному предложению с неизвестным артикулом. Китайская цена неизвестна.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+        },
+        "fx": {
+          "usd_rub": 82.2732,
+          "cny_rub": 12.327,
+          "source": "Gemini report; CBR fetch failed",
+          "verified": false
+        },
+        "observations": {
+          "model": "70mai Midrive TP03",
+          "decision": "hold_find_supplier_and_direct_active_offer",
+          "ru_observations": [
+            {
+              "url": "https://market.yandex.ru/card/kompressor-avtomobilnyy-70mai-air-compressor-lite-midrive-tp03/103536374341",
+              "sku": "103536374341",
+              "index_age": "2 days",
+              "original_out_of_stock": true,
+              "alternative_price_rub": 3165,
+              "price_type": "conditional_yandex_pay",
+              "alternative_cumulative_purchases_display": "7.6K",
+              "alternative_sku": null
+            }
+          ],
+          "china_unit_rub": null,
+          "china_url": null,
+          "scenario_caps": [
+            {
+              "retail_rub": 3165,
+              "max_purchase_rub": 1192.96
+            }
+          ],
+          "approved": false
+        }
+      }
     }
   ],
   "notes": "Витрина вычисляет допуск по фактам, а не по вручную установленному статусу. Сценарий 20% не является подтвержденными расходами. Архив не удалён."
