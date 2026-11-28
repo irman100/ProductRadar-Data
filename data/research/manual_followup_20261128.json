@@ -1,0 +1,236 @@
+{
+  "dataset": "research_only_indexed_observations",
+  "schema_version": "1.0",
+  "checked_at": "2026-11-28",
+  "publication_status": "research_only_not_for_procurement_gate",
+  "approved_count": 0,
+  "source_report": "28_11_2026.md (user supplied Gemini report)",
+  "source_report_audit": {
+    "archetypes_count_reported": 128,
+    "archetypes_count_recomputed": 132,
+    "category_counts": [
+      16,
+      16,
+      14,
+      16,
+      18,
+      20,
+      16,
+      16
+    ],
+    "archetypes_are_not_skus": true,
+    "regulatory_claims_verified": false
+  },
+  "fx": {
+    "usd_rub": 82.2732,
+    "cny_rub": 12.327,
+    "source": "Gemini report; CBR fetch failed",
+    "verified": false
+  },
+  "scenario": {
+    "sales_pct": 30,
+    "revenue_tax_pct": 6,
+    "import_pct_of_goods": 30,
+    "target_net_margin_pct": 15,
+    "verified": false,
+    "formula": "max_purchase=P*(1-0.30-0.06-0.15)/(1+0.30)"
+  },
+  "records": [
+    {
+      "model": "PETKIT Eversweet Solo SE",
+      "variant": "white",
+      "decision": "hold_find_supplier",
+      "ru_observations": [
+        {
+          "url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/?at=1nms1XjgWCokGISy2U9-lLmVtvQ0KyyF",
+          "sku": "850664536",
+          "seller": "PETKIT",
+          "index_age": "today",
+          "price_rub": 4041,
+          "price_type": "other_banks",
+          "conditional_price_rub": 3637,
+          "reviews": 2190
+        },
+        {
+          "url": "https://market.yandex.ru/card/avtomaticheskaya-poilka-dlya-koshek-i-sobak-petkit-solo-se-belyy/103204001825",
+          "sku": "103204001825",
+          "seller": "PETKIT",
+          "index_age": "last week",
+          "price_rub": 3887,
+          "price_type": "conditional_yandex_pay",
+          "cumulative_purchases_display": "2.5K",
+          "cumulative_purchases_approx": 2500,
+          "reviews_or_ratings": 515
+        },
+        {
+          "url": "https://www.ozon.ru/product/pitevoy-fontan-petkit-eversweet-solo-se-2049009255/",
+          "sku": "2049009255",
+          "seller": "HUITENGYIHAODIAN",
+          "index_age": "last month",
+          "price_rub": 2296,
+          "price_type": "other_banks",
+          "variant_and_origin_unverified": true
+        }
+      ],
+      "china_unit_rub": null,
+      "china_url": null,
+      "scenario_caps": [
+        {
+          "retail_rub": 3887,
+          "max_purchase_rub": 1465.1
+        },
+        {
+          "retail_rub": 2296,
+          "max_purchase_rub": 865.42
+        }
+      ],
+      "approved": false
+    },
+    {
+      "model": "BRS-3000T",
+      "decision": "reject_at_observed_price_pending_freshness_and_match",
+      "ru_observations": [
+        {
+          "url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+          "sku": "20024",
+          "index_age": "7 months",
+          "price_rub": 1450,
+          "power_w": 1940,
+          "weight_g": 25
+        },
+        {
+          "url": "https://market.yandex.ru/category/titanovyye-turisticheskiye-gazovyye-gorelki-brs-3000t",
+          "source_type": "category",
+          "index_age": "last month",
+          "price_rub": 875,
+          "price_type": "conditional_yandex_pay",
+          "cumulative_purchases_display": 432,
+          "sku": null
+        }
+      ],
+      "china_observation": {
+        "url": "https://www.alibaba.co.uk/product-detail/3000T-25g-Ultra-light-Outdoor-Portable_60736397845.html",
+        "supplier": "Shenzhen Leaftour Travel Products Co., Ltd.",
+        "index_age": "3 weeks",
+        "unit_usd": 7.6,
+        "unit_rub_scenario": 625.28,
+        "min_price_tier_quantity": 12,
+        "tier_max_quantity": 239,
+        "batch_goods_rub_scenario": 7503.32,
+        "gross_weight_g": 60,
+        "package_cm": [
+          10,
+          8,
+          2
+        ],
+        "quote_verified": false,
+        "match_verified": false
+      },
+      "scenario_caps": [
+        {
+          "retail_rub": 1450,
+          "max_purchase_rub": 546.54,
+          "scenario_net_rub": 115.14
+        },
+        {
+          "retail_rub": 875,
+          "max_purchase_rub": 329.81,
+          "scenario_net_rub": -252.86
+        }
+      ],
+      "approved": false
+    },
+    {
+      "model": "70mai Midrive TP03",
+      "decision": "hold_find_supplier_and_direct_active_offer",
+      "ru_observations": [
+        {
+          "url": "https://market.yandex.ru/card/kompressor-avtomobilnyy-70mai-air-compressor-lite-midrive-tp03/103536374341",
+          "sku": "103536374341",
+          "index_age": "2 days",
+          "original_out_of_stock": true,
+          "alternative_price_rub": 3165,
+          "price_type": "conditional_yandex_pay",
+          "alternative_cumulative_purchases_display": "7.6K",
+          "alternative_sku": null
+        }
+      ],
+      "china_unit_rub": null,
+      "china_url": null,
+      "scenario_caps": [
+        {
+          "retail_rub": 3165,
+          "max_purchase_rub": 1192.96
+        }
+      ],
+      "approved": false
+    },
+    {
+      "model": "Xiaomi MJJXLSD002QW",
+      "decision": "reject_at_prior_supplier_price",
+      "ru_observations": [
+        {
+          "url": "https://market.yandex.ru/category/otvyortki-xiaomi-mjjxlsd002qw",
+          "source_type": "category",
+          "index_age": "today",
+          "price_rub": 1545,
+          "price_type": "conditional_yandex_pay",
+          "sku": null,
+          "other_offers_purchase_counts": [
+            356,
+            358
+          ],
+          "counts_not_attributed_to_lowest_price": true
+        }
+      ],
+      "china_prior_observation": {
+        "source": "https://github.com/irman100/ProductRadar-Data/blob/main/data/procurement/evidence.json",
+        "unit_rub": 1221.52,
+        "checked_at": "2026-11-26",
+        "match_verified": false
+      },
+      "scenario_caps": [
+        {
+          "retail_rub": 1545,
+          "max_purchase_rub": 582.35
+        }
+      ],
+      "approved": false
+    },
+    {
+      "model": "VGR V-256",
+      "decision": "hold_prior_candidate_not_refreshed",
+      "prior_observation": {
+        "source": "https://github.com/irman100/ProductRadar-Data/blob/main/data/procurement/evidence.json",
+        "checked_at": "2026-11-26",
+        "price_rub": 4766,
+        "price_type": "conditional_yandex_pay",
+        "cumulative_purchases": 376,
+        "china_unit_rub": 1576.37,
+        "quote_verified": false,
+        "match_verified": false
+      },
+      "scenario_caps": [
+        {
+          "retail_rub": 4766,
+          "max_purchase_rub": 1796.42
+        },
+        {
+          "retail_rub": 3840,
+          "max_purchase_rub": 1447.38
+        },
+        {
+          "retail_rub": 2978,
+          "max_purchase_rub": 1122.48
+        }
+      ],
+      "approved": false
+    }
+  ],
+  "limitations": [
+    "Indexed copies, not live checkout; page observation date is not crawl date.",
+    "No exact matched supplier quote, full documented costs, two fresh unconditional exact Russian offers or verified paired images. No average offer or confirmed net margin.",
+    "CBR and prior VGR URLs could not be refreshed.",
+    "No edits to procurement evidence, web UI, or server."
+  ]
+}
