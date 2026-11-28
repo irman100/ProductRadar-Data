@@ -11,8 +11,8 @@ from datetime import datetime
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-PAGE_URL = "https://raw.githubusercontent.com/irman100/ProductRadar-Data/e401e113cfc2389d6866c4e4754f2c1a57cb78a1/web/procurement/index.html"
-PAGE_BLOB = "ce4d17cc9dbbadde4e30b7283d7ac93a4e7042e7"
+PAGE_URL = "https://raw.githubusercontent.com/irman100/ProductRadar-Data/e687eeba8b050c79415a1572add1f4b9b3313845/web/procurement/index.html"
+PAGE_BLOB = "bcb151fdbca2865e77a0e3b5caae4b2c4e1bd997"
 MARKER = b"radar-procurement-v1"
 
 def main():
