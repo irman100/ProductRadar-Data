@@ -1,0 +1,380 @@
+{
+  "dataset": "gemini_import_review",
+  "schema_version": "1.0",
+  "checked_at": "2026-11-29",
+  "publication_status": "research_only_not_for_procurement_gate",
+  "input_files": [
+    "market_categories.json",
+    "product_sales_evidence.json",
+    "procurement_evidence.json",
+    "catalog_images.json",
+    "catalog_corrections.json"
+  ],
+  "base_evidence_blob_sha": "d3171982ac499b7d68b28b23e1b0210ae2f092df",
+  "base_evidence_record_count": 9,
+  "quality": {
+    "models": 10,
+    "gemini_group_b": 4,
+    "gemini_group_c": 6,
+    "confirmed_period_sales": 0,
+    "provided_accumulated_purchase_counts": 0,
+    "provided_direct_image_urls": 0,
+    "approved": 0,
+    "existing_procurement_models": 9,
+    "new_procurement_models": 0
+  },
+  "verified_market": {
+    "source_type": "primary_industry_association_report",
+    "geography": "Russia",
+    "metric_scope": "total_online_trade_turnover_not_units",
+    "periods": [
+      {
+        "period_start": "2026-01-01",
+        "period_end": "2026-06-30",
+        "published_at": "2026-08-11",
+        "source_url": "https://www.akit.ru/news/internet-torgovlya-v-pervom-polugodii-2026-7-2-trln-rublej",
+        "total_turnover_bln_rub": 7200,
+        "yoy_growth_pct": 18.7,
+        "retail_share_pct": 22.2,
+        "verification_status": "primary_source_observed",
+        "categories": [
+          {
+            "rank": 1,
+            "category": "Дом и мебель",
+            "turnover_bln_rub": 1130,
+            "share_pct": 15.8,
+            "metric_type": "turnover",
+            "unit": "RUB_billion"
+          },
+          {
+            "rank": 2,
+            "category": "Одежда и обувь",
+            "turnover_bln_rub": 1080,
+            "share_pct": 15.1,
+            "metric_type": "turnover",
+            "unit": "RUB_billion"
+          },
+          {
+            "rank": 3,
+            "category": "Продукты питания",
+            "turnover_bln_rub": 1060,
+            "share_pct": 14.8,
+            "metric_type": "turnover",
+            "unit": "RUB_billion"
+          },
+          {
+            "rank": 4,
+            "category": "Электроника и бытовая техника",
+            "turnover_bln_rub": 931,
+            "share_pct": 13,
+            "metric_type": "turnover",
+            "unit": "RUB_billion"
+          },
+          {
+            "rank": 5,
+            "category": "Красота и здоровье",
+            "turnover_bln_rub": 490,
+            "share_pct": 6.8,
+            "metric_type": "turnover",
+            "unit": "RUB_billion"
+          }
+        ],
+        "additional_category_shares_pct": {
+          "Автозапчасти и автоаксессуары": 6.1,
+          "Инструменты": 5.4,
+          "Цифровые товары": 4.3,
+          "Спорттовары": 3.5,
+          "Товары для детей": 3.5
+        }
+      },
+      {
+        "period_start": "2026-01-01",
+        "period_end": "2026-09-30",
+        "published_at": "2026-11-13",
+        "source_url": "https://akit.ru/news/pochti-11-trln-obyom-internet-torgovli-v-rossii-za-9-mesyatsev-2026-goda",
+        "total_turnover_bln_rub": 10850,
+        "yoy_growth_pct": 16.6,
+        "retail_share_pct": 21.6,
+        "verification_status": "primary_source_observed",
+        "categories": [
+          {
+            "rank": 1,
+            "category": "Дом и мебель",
+            "turnover_bln_rub": 1710,
+            "share_pct": 15.7,
+            "metric_type": "turnover",
+            "unit": "RUB_billion"
+          },
+          {
+            "rank": 2,
+            "category": "Продукты питания",
+            "turnover_bln_rub": 1599,
+            "share_pct": 14.7,
+            "metric_type": "turnover",
+            "unit": "RUB_billion"
+          },
+          {
+            "rank": 3,
+            "category": "Одежда и обувь",
+            "turnover_bln_rub": 1596,
+            "share_pct": 14.7,
+            "metric_type": "turnover",
+            "unit": "RUB_billion"
+          },
+          {
+            "rank": 4,
+            "category": "Цифровая и бытовая техника",
+            "turnover_bln_rub": 1450,
+            "share_pct": 13.3,
+            "metric_type": "turnover",
+            "unit": "RUB_billion"
+          },
+          {
+            "rank": 5,
+            "category": "Красота и здоровье",
+            "turnover_bln_rub": 706,
+            "share_pct": 6.5,
+            "metric_type": "turnover",
+            "unit": "RUB_billion"
+          }
+        ],
+        "growth_pct": {
+          "Цифровые товары": 38.6,
+          "Аптеки": 33,
+          "Зоомагазины": 26.8,
+          "Товары для творчества": 23.9
+        }
+      }
+    ],
+    "methodology_revision_2025": {
+      "initial_turnover_bln_rub": 11500,
+      "initial_source": "https://akit.ru/news/11-5-trln-rublej-akit-podvela-itogi-internet-torgovli-za-2025-god",
+      "initial_published_at": "2026-02-19",
+      "revised_turnover_bln_rub": 13200,
+      "revised_source": "https://www.akit.ru/news/internet-torgovlya-v-pervom-polugodii-2026-7-2-trln-rublej",
+      "revised_published_at": "2026-08-11",
+      "note": "Не сравнивать версии как прирост рынка; категорияльные доли первоначального выпуска не переносить на пересмотренный оборот без таблицы новой методики."
+    }
+  },
+  "unverified_market_claims": [
+    "Moneyplace category and product unit counts: exact source URL, period and SKU missing",
+    "Data Insight figures not independently checked in this review",
+    "Exact 2025 growth percentages not all verified; initial AKIT report confirms only broader ranges",
+    "Marketplace fees, returns and legal classification not independently verified"
+  ],
+  "fx": {
+    "USD_RUB": 82.2732,
+    "CNY_RUB": 12.327,
+    "source_url": "https://www.cbr.ru/currency_base/daily/",
+    "claimed_date": "2026-11-28",
+    "verified": false
+  },
+  "scenario": {
+    "selling_and_tax_pct": 36,
+    "import_overhead_pct_of_goods": 30,
+    "target_margin_pct": 15,
+    "verified": false,
+    "formula": "net=P*0.64-C*1.30; max_C=P*0.49/1.30"
+  },
+  "records": [
+    {
+      "gemini_id": "brs-3000t",
+      "existing_id": "SOURCING-BRS-3000T",
+      "gemini_group": "B",
+      "approved": false,
+      "review_status": "supplier_unverified_and_ru_price_unusable",
+      "ru_observations": [
+        {
+          "url": "https://vgrote.ru/catalog/gazovye_gorelki/gorelka_gazovaya_brs_3000t_25_gr_/",
+          "price_rub": 1040,
+          "in_stock": false,
+          "source_access": "indexed_page",
+          "source_freshness": "4 months",
+          "net_weight_g": 25,
+          "power_w": 2000
+        },
+        {
+          "url": "https://camping-profi.ru/product/gorelka-gazovaya-turisticheskaya-titanovaya-brs-3000t-2",
+          "price_rub": 1290,
+          "in_stock": false,
+          "source_access": "indexed_page",
+          "source_freshness": "4 months",
+          "net_weight_g": 25,
+          "power_w": 2700
+        }
+      ],
+      "gemini_china_observation": {
+        "url": "https://www.made-in-china.com/price/prodetail_Barbecue_HpXYKCUOMMkb.html",
+        "alt_url": "https://ru.made-in-china.com/video-channel/nb-youshine_gpmrFLuUVzcP_New-Portable-Gas-Stove-Outdoor-Camping-Gas-Stove-Burner-for-Campers-and-Hikers.html",
+        "price_usd": 3.2,
+        "moq": 100,
+        "quote_verified": false,
+        "match_verified": false,
+        "source_access": "both_urls_inaccessible_in_review"
+      },
+      "scenario": {
+        "ru_price_rub": 1040,
+        "china_unit_rub": 263.27424,
+        "batch_goods_rub": 26327.424000000003,
+        "net_unit_rub": 323.343488,
+        "net_margin_pct": 31.09072,
+        "verified": false
+      },
+      "note": "Не переносить в актуальную котировку; ориентир 1040/1290 отсутствует в наличии в доступных копиях. Модель и мощность требуют подтверждения."
+    },
+    {
+      "gemini_id": "70mai-midrive-tp03",
+      "existing_id": "SOURCING-70MAI-TP03",
+      "gemini_group": "B",
+      "approved": false,
+      "review_status": "missing_china",
+      "note": "Не считать цены DNS и Ozon сопоставимыми без проверки наличия, условий и варианта; 3490 ВсеИнструменты отмечено как отсутствующее.",
+      "gemini_observations": {
+        "ru_urls": [
+          "https://www.ozon.ru/product/avtomobilnyy-kompressor-70mai-air-compressor-lite-midrive-tp03-1406594432/",
+          "https://www.dns-shop.ru/product/8fe31a85f8b72ff2/kompressor-70mai-air-compressor-lite/"
+        ],
+        "gemini_ru_price_rub": 2990,
+        "gemini_dns_price_rub": 2599,
+        "china_max_scenario_at_dns_rub": 979.6230769230768
+      },
+      "gemini_observations_verified": false,
+      "existing_ru_url": "https://market.yandex.ru/card/kompressor-avtomobilnyy-70mai-air-compressor-lite-midrive-tp03/103536374341",
+      "existing_china_url": null
+    },
+    {
+      "gemini_id": "petkit-eversweet-solo-se",
+      "existing_id": "SOURCING-PETKIT-SOLO-SE",
+      "gemini_group": "B",
+      "approved": false,
+      "review_status": "missing_china",
+      "note": "Сохранить имеющийся индексированный счётчик 2500 с verified=false и справочное изображение производителя. Не подменять цену точного SKU статистикой категории.",
+      "gemini_observations": {
+        "ru_url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/",
+        "gemini_ru_price_rub": 3690,
+        "china_max_scenario_rub": 1390.8461538461538
+      },
+      "gemini_observations_verified": false,
+      "existing_ru_url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/?at=1nms1XjgWCokGISy2U9-lLmVtvQ0KyyF",
+      "existing_china_url": null
+    },
+    {
+      "gemini_id": "xiaomi-mijia-mjjxlsd002qw",
+      "existing_id": "RD-CN-RU-001",
+      "gemini_group": "B",
+      "approved": false,
+      "review_status": "prior_supplier_uncompetitive",
+      "note": "В существующей базе есть TVCMALL; Gemini его не учёл. Не заменять прямую карточку отсутствием поставщика.",
+      "gemini_observations": {
+        "ru_url": "https://www.ozon.ru/product/otvertka-s-nasadkami-xiaomi-mijia-wiha-screwdriver-24-v-1-mjjxlsd002qw-3554317270/",
+        "gemini_ru_price_rub": 1514,
+        "china_max_scenario_rub": 570.6615384615385
+      },
+      "gemini_observations_verified": false,
+      "existing_ru_url": "https://www.ozon.ru/product/nabor-otvertok-xiaomi-mijia-wiha-screwdriver-set-24-v-1-mjjxlsd002qw-dlya-tochnyh-rabot-1584210596/",
+      "existing_china_url": "https://www.tvcmall.com/details/xiaomi-mijia-mjjxlsd002qw-26-in-1-multi-purpose-precision-screwdriver-set-repair-tools-sku644600006a.html"
+    },
+    {
+      "gemini_id": "xiaomi-mijia-mqxjq01kl",
+      "existing_id": "RD-CN-RU-015",
+      "gemini_group": "C",
+      "approved": false,
+      "review_status": "reject_observed_economics",
+      "note": "Отделять поколения и сменные лезвия. Китайская промо-розница не является оптовой котировкой.",
+      "gemini_observations": {
+        "gemini_ru_price_rub": 739,
+        "gemini_cn_price_rub": 491.85
+      },
+      "gemini_observations_verified": false,
+      "existing_ru_url": "https://www.ozon.ru/product/mashinka-dlya-udaleniya-katyshkov-s-odezhdy-xiaomi-mqxjq01kl-1716822851/",
+      "existing_china_url": "https://www.sznewway.com/xiaomi-lint-remover/59890226.html"
+    },
+    {
+      "gemini_id": "kemei-km-2299",
+      "existing_id": "SOURCING-KEMEI-KM2299",
+      "gemini_group": "C",
+      "approved": false,
+      "review_status": "reject_observed_economics",
+      "note": "Страницы продавцов Alibaba не являются карточками товара; сохранить существующую прямую ссылку.",
+      "gemini_observations": {
+        "gemini_ru_price_rub": 911,
+        "gemini_cn_price_rub": 559.46
+      },
+      "gemini_observations_verified": false,
+      "existing_ru_url": "https://www.ozon.ru/product/mashinka-dlya-strizhki-km-2299-chernyy-1646200963/?at=1ias1WmBuRqVdkBH6g_FVPP8aBrKob5i",
+      "existing_china_url": "https://www.alibaba.com/product-introduction/Kemei-Km-2299-1200mah-Professional-Hair_1601061676425.html"
+    },
+    {
+      "gemini_id": "xiaomi-mijia-mjcqb06qw",
+      "existing_id": "RD-CN-RU-005",
+      "gemini_group": "C",
+      "approved": false,
+      "review_status": "reject_observed_economics",
+      "note": "Китайская промо-розница через агрегатор, не котировка; проверять региональную версию и перевозку аккумулятора.",
+      "gemini_observations": {
+        "gemini_ru_price_rub": 2790,
+        "gemini_cn_price_rub": 1858.67
+      },
+      "gemini_observations_verified": false,
+      "existing_ru_url": "https://market.yandex.ru/card/umnyy-nasos-xiaomi-mijia-portable-electric-air-compressor-pump-2/4757812702",
+      "existing_china_url": "https://www.alibaba.co.uk/product-detail/Xiaomi-Mijia-Air-Pump-2-MJCQB06QW_1601003489557.html"
+    },
+    {
+      "gemini_id": "jakemy-jm-8183",
+      "existing_id": "SOURCING-JAKEMY-JM8183",
+      "gemini_group": "C",
+      "approved": false,
+      "review_status": "stale_price_and_unverified",
+      "note": "Архивная цена 1609 ₽ не актуальная; не стирать более свежие исторические наблюдения.",
+      "gemini_observations": {
+        "gemini_ru_price_rub": 1609,
+        "gemini_ru_price_date": "2026-08-11",
+        "gemini_cn_price_rub": 896.78
+      },
+      "gemini_observations_verified": false,
+      "existing_ru_url": "https://market.yandex.ru/card/otvertka-s-naborom-bit-jakemy-precision-screwdriver-145-in-1-jm-8183/103823177595",
+      "existing_china_url": "https://es.made-in-china.com/amp/co_jakemy/product_Jakemy-New-Product-145-in-1-Precision-Hardware-Tools-with-Screwdriver-Set-and-Accessories-for-Electronic-Products-Household-Appliances_uoiognsehg.html"
+    },
+    {
+      "gemini_id": "vgr-v-256",
+      "existing_id": "SOURCING-VGR-V256",
+      "gemini_group": "C",
+      "approved": false,
+      "review_status": "preserve_existing_candidate",
+      "note": "В проверяемой базе имеется конкретная карточка Яндекс, счётчик 376 и предложение Yiwugo. Не затирать их отсутствующими полями в файле Gemini; котировка и совпадение не подтверждены.",
+      "gemini_observations": {
+        "gemini_cn_price_rub": 1762.29,
+        "gemini_ru_price_rub": null
+      },
+      "gemini_observations_verified": false,
+      "existing_ru_url": "https://market.yandex.ru/offers/mashinka-dlya-strizhki-vgr-v-256-serebristyy/6026401839?sku=101329645468",
+      "existing_china_url": "https://yiwugo.com/product/detail/933514360.html?loc=35"
+    },
+    {
+      "gemini_id": "camel-crown-women-winter-jacket",
+      "existing_id": null,
+      "gemini_group": "C",
+      "approved": false,
+      "review_status": "not_a_unified_sku",
+      "note": "Смешаны разные модели одежды. Не добавлять как конкретную модель.",
+      "gemini_observations": {},
+      "gemini_observations_verified": false,
+      "existing_ru_url": null,
+      "existing_china_url": null
+    }
+  ],
+  "next_research": {
+    "status": "hypotheses_not_confirmed_bestsellers",
+    "priority": [
+      "Хранение и органайзеры",
+      "Кухонные принадлежности",
+      "Неэлектрические зоотовары",
+      "Неэлектрические автоаксессуары",
+      "Ручные инструменты",
+      "Спорт и туризм",
+      "Мужская, женская и детская верхняя одежда",
+      "Базовая одежда"
+    ],
+    "required": "Новые SKU, прямые карточки, период и метрика продаж, продавцы, цены, наличие, поставщики, изображения и подтверждение комплектации. Не повторять те же десять моделей."
+  }
+}
