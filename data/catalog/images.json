@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-28T15:43:16+00:00",
+  "updated_at": "2026-11-29T00:00:00Z",
   "description": "Remote primary image URLs from public merchant product metadata. Not a guarantee that hotlinking works or is licensed.",
   "items": {
     "RD-CN-RU-002": {
@@ -463,22 +463,40 @@
       "fallback_image_type": null
     },
     "PR-PETKIT-SOLO-SE": {
-      "image_url": null,
-      "image_source_url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/?at=1nms1XjgWCokGISy2U9-lLmVtvQ0KyyF",
-      "status": "HTTPError",
-      "checked_at": "2026-11-28T15:43:16+00:00"
+      "image_url": "https://www.petkit.com/cdn/shop/products/eversweet-solo-se-pet-water-fountain-product-display.png?v=1766731916&width=1500",
+      "image_source_url": "https://www.petkit.com/products/eversweet-solo-se",
+      "status": "model_reference_photo",
+      "checked_at": "2026-11-29",
+      "image_status": "model_reference_photo",
+      "image_http_status": "image_viewed",
+      "fallback_image_url": "https://www.petkit.com/cdn/shop/products/eversweet-solo-se-pet-water-fountain-product-display.png?v=1766731916&width=1500",
+      "fallback_image_type": "model_reference",
+      "fallback_image_source_url": "https://www.petkit.com/products/eversweet-solo-se",
+      "fallback_note": "Белая P4103S, фото производителя; изображение открыто и визуально просмотрено. Не фото конкретного поставщика."
     },
     "PR-BRS-3000T": {
-      "image_url": "https://www.shibargan.ru/wp-content/uploads/2023/11/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t-1.jpg",
+      "image_url": "https://www.shibargan.ru/wp-content/uploads/2023/11/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t-1-700x700.jpg",
       "image_source_url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
-      "status": "public_metadata",
-      "checked_at": "2026-11-28T15:43:16+00:00"
+      "status": "source_gallery_url_unchecked",
+      "checked_at": "2026-11-29",
+      "image_status": "source_gallery_url_unchecked",
+      "image_http_status": "source_page_observed_image_unchecked",
+      "fallback_image_url": "https://www.shibargan.ru/wp-content/uploads/2023/11/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t-1-700x700.jpg",
+      "fallback_image_type": "merchant_reference",
+      "fallback_image_source_url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+      "fallback_note": "Фотография из галереи точной карточки BRS-3000T; файл отдельно не загрузился."
     },
     "PR-70MAI-TP03": {
-      "image_url": null,
-      "image_source_url": "https://market.yandex.ru/card/kompressor-avtomobilnyy-70mai-air-compressor-lite-midrive-tp03/103536374341",
-      "status": "no_public_image_metadata",
-      "checked_at": "2026-11-28T15:43:16+00:00"
+      "image_url": "https://70mai.eu/wp-content/uploads/2020/08/Midrive-TP03.png",
+      "image_source_url": "https://70mai.eu/product/air-compressor-lite/",
+      "status": "model_reference_photo",
+      "checked_at": "2026-11-29",
+      "image_status": "model_reference_photo",
+      "image_http_status": "source_page_observed_image_unchecked",
+      "fallback_image_url": "https://70mai.eu/wp-content/uploads/2020/08/Midrive-TP03.png",
+      "fallback_image_type": "model_reference",
+      "fallback_image_source_url": "https://70mai.eu/product/air-compressor-lite/",
+      "fallback_note": "Фото со страницы европейского представительства 70mai, указан Midrive TP03; загрузку файла подтвердить не удалось."
     },
     "PR-VGR-V256": {
       "image_url": "https://avatars.mds.yandex.net/get-mpic/5236885/img_id6310431358768635179.jpeg/orig",
