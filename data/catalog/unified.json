@@ -9,7 +9,8 @@
     "data/research/multimarket_opportunities_20261118.json",
     "data/research/multimarket_opportunities_20261126.json",
     "data/research/sourcing_comparisons_20261126.json",
-    "data/research/manual_followup_20261128.json"
+    "data/research/manual_followup_20261128.json",
+    "data/research/category_first_20261129.json"
   ],
   "notes": "No live revalidation of vendors. If image missing/broken show category placeholder and original seller link, not an invented image. Priority is editorial investigation order, not predicted sales.",
   "products": [
@@ -3624,10 +3625,378 @@
         "public_purchase_shortlist": false,
         "checked_at": "2026-11-28"
       }
+    },
+    {
+      "id": "PR-20261129-OZ-1879830394",
+      "name": "Нано-лента двусторонняя 30 мм × 5 м × 1 мм",
+      "sku": "1879830394",
+      "group": "Дом и быт",
+      "original_category": "Дом и быт",
+      "url": "https://www.ozon.ru/product/dvuhstoronniy-skotch-nano-skotch-nano-lenta-dvuhstoronyaya-30-mm-1879830394/?at=1res1YjzegCwt_0f1CuYAal_M5G9qquV",
+      "image_url": "https://ir-20.ozone.ru/s3/multimedia-1-z/wc300/20359090727.jpg",
+      "image_source_url": "https://www.ozon.ru/product/dvuhstoronniy-skotch-nano-skotch-nano-lenta-dvuhstoronyaya-30-mm-1879830394/?at=1res1YjzegCwt_0f1CuYAal_M5G9qquV",
+      "image_status": "report_image_url_unchecked",
+      "image_note": "URL из Gemini; отдельная загрузка не удалась.",
+      "priority": 4,
+      "explanation": "Уточнены размер 30×5000×1 мм, продавец Упаковкин, 220 ₽ с другими банками / 199 ₽ с банками. Отзывы могут объединять варианты; продаж нет. На Яндекс Маркете сопоставимые размеры от 146 ₽ с Пэй; не тот же SKU. Дешёвые оптовые цены не привязаны к размеру. Точный поставщик не найден.",
+      "next_check": "Установить точный SKU, продажи, вторую площадку, поставщика, фото и полные затраты.",
+      "evidence": "114474 отзывов (не продажи)",
+      "evidence_type": "research_only",
+      "china_url": null,
+      "china_note": "Поставщик не подтверждён.",
+      "sources": [
+        {
+          "platform": "Ozon",
+          "url": "https://www.ozon.ru/product/dvuhstoronniy-skotch-nano-skotch-nano-lenta-dvuhstoronyaya-30-mm-1879830394/?at=1res1YjzegCwt_0f1CuYAal_M5G9qquV",
+          "signal_type": "indexed_reviews",
+          "claim": "114474 отзывов",
+          "note": "Отзывы, не продажи; карточка может объединять варианты."
+        }
+      ],
+      "data_sources": [
+        "data/research/category_first_20261129.json"
+      ],
+      "last_observed": "2026-11-29",
+      "procurement_ready": false,
+      "demand_review_status": "research_only",
+      "demand_review_note": "Уточнены размер 30×5000×1 мм, продавец Упаковкин, 220 ₽ с другими банками / 199 ₽ с банками. Отзывы могут объединять варианты; продаж нет. На Яндекс Маркете сопоставимые размеры от 146 ₽ с Пэй; не тот же SKU. Дешёвые оптовые цены не привязаны к размеру. Точный поставщик не найден.",
+      "observed_purchases_approx": null,
+      "visible_recommendation": false,
+      "purchase_period_verified": false,
+      "supplier_verified": false,
+      "fallback_image_url": null,
+      "fallback_image_type": null,
+      "average_sale_price_rub": null,
+      "average_sale_price_currency": "RUB",
+      "average_sale_price_method": null,
+      "average_sale_price_sample_size": 0,
+      "average_sale_price_note": "Нет двух проверенных цен.",
+      "price_observations": [
+        {
+          "platform": "Ozon",
+          "seller": "Упаковкин",
+          "url": "https://www.ozon.ru/product/dvuhstoronniy-skotch-nano-skotch-nano-lenta-dvuhstoronyaya-30-mm-1879830394/?at=1res1YjzegCwt_0f1CuYAal_M5G9qquV",
+          "price_rub": 220,
+          "currency": "RUB",
+          "price_type": "other_banks",
+          "in_stock": null,
+          "available_on_page": false,
+          "observed_at": "2026-11-29",
+          "index_age": "today",
+          "source_access": "search_index",
+          "match_confidence": "single_card_only",
+          "note": "Дата проверки индекса, не подтверждение актуальной цены/наличия."
+        }
+      ],
+      "price_observations_used": [],
+      "retail_offer_price_min_rub": null,
+      "retail_offer_price_max_rub": null,
+      "realized_sale_price_verified": false,
+      "manual_followup": {
+        "checked_at": "2026-11-29",
+        "source_report": "data/research/category_first_20261129.json",
+        "summary": "Уточнены размер 30×5000×1 мм, продавец Упаковкин, 220 ₽ с другими банками / 199 ₽ с банками. Отзывы могут объединять варианты; продаж нет. На Яндекс Маркете сопоставимые размеры от 146 ₽ с Пэй; не тот же SKU. Дешёвые оптовые цены не привязаны к размеру. Точный поставщик не найден.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "P*0.49/1.30"
+        },
+        "observations": {
+          "ru_observations": [
+            {
+              "sku": "1879830394",
+              "url": "https://www.ozon.ru/product/dvuhstoronniy-skotch-nano-skotch-nano-lenta-dvuhstoronyaya-30-mm-1879830394/?at=1res1YjzegCwt_0f1CuYAal_M5G9qquV",
+              "price_rub": 220,
+              "price_type": "other_banks",
+              "conditional_price_rub": 199,
+              "index_age": "today",
+              "reviews": 114474,
+              "cumulative_purchases_approx": null,
+              "source_type": "indexed_card",
+              "seller": "Упаковкин",
+              "rating": 4.9
+            }
+          ],
+          "related_sources": [
+            {
+              "url": "https://market.yandex.ru/category/nano-skotch-prozrachniy-5-m",
+              "note": "Конкуренты: Айрис 146 ₽ с Пэй, 2K купили; ЭРА 233 ₽ с Пэй, 4.4K купили. Не переносить счётчики на Ozon."
+            },
+            {
+              "url": "https://www.alibaba.com/wholesale/clear-nano-tape.html",
+              "note": "Shanghai Vaneter, 30mm 5m 1mm, $1.98–2.08 MOQ500, только листинг категории; слишком дорого при сценарном потолке, не точная поставка."
+            },
+            {
+              "url": "https://www.alibaba.com/wholesale/nano-tape-5m.html",
+              "note": "Другие диапазоны цен и размеров, нет привязки цены к точному варианту."
+            }
+          ],
+          "scenario_caps": [
+            {
+              "retail_rub": 220,
+              "max_purchase_rub": 82.92
+            },
+            {
+              "retail_rub": 199,
+              "max_purchase_rub": 75.01
+            },
+            {
+              "retail_rub": 146,
+              "max_purchase_rub": 55.03
+            }
+          ],
+          "approved": false
+        }
+      },
+      "procurement_screen": {
+        "status": "research_only_indexed_unverified",
+        "public_purchase_shortlist": false,
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "id": "PR-20261129-OZ-4020335290",
+      "name": "Очиститель стиральных машин TM04N92, 190 г",
+      "sku": "TM04N92 / 4020335290",
+      "group": "Дом и быт",
+      "original_category": "Дом и быт",
+      "url": "https://www.ozon.ru/product/ochistitel-dlya-stiralnyh-mashin-tm04n92-4020335290/?at=1pas1-FVADG2_RD_kvtATao6KHJpomDD",
+      "image_url": "https://ir-20.ozone.ru/s3/multimedia-1-o/wc300/10730726880.jpg",
+      "image_source_url": "https://www.ozon.ru/product/ochistitel-dlya-stiralnyh-mashin-tm04n92-4020335290/?at=1pas1-FVADG2_RD_kvtATao6KHJpomDD",
+      "image_status": "report_image_url_unchecked",
+      "image_note": "URL из Gemini; отдельная загрузка не удалась.",
+      "priority": 4,
+      "explanation": "Уточнены вес и продавец. 210 ₽ с другими банками / 189 ₽ с банками; другие снимки выдачи показывают 216/194 ₽. Продажи не установлены. Бытовая химия: отложить до проверки состава, документов и маркировки; цена и поставщик КНР неизвестны.",
+      "next_check": "Установить точный SKU, продажи, вторую площадку, поставщика, фото и полные затраты.",
+      "evidence": "136721 отзывов (не продажи)",
+      "evidence_type": "research_only",
+      "china_url": null,
+      "china_note": "Поставщик не подтверждён.",
+      "sources": [
+        {
+          "platform": "Ozon",
+          "url": "https://www.ozon.ru/product/ochistitel-dlya-stiralnyh-mashin-tm04n92-4020335290/?at=1pas1-FVADG2_RD_kvtATao6KHJpomDD",
+          "signal_type": "indexed_reviews",
+          "claim": "136721 отзывов",
+          "note": "Отзывы, не продажи; карточка может объединять варианты."
+        }
+      ],
+      "data_sources": [
+        "data/research/category_first_20261129.json"
+      ],
+      "last_observed": "2026-11-29",
+      "procurement_ready": false,
+      "demand_review_status": "research_only",
+      "demand_review_note": "Уточнены вес и продавец. 210 ₽ с другими банками / 189 ₽ с банками; другие снимки выдачи показывают 216/194 ₽. Продажи не установлены. Бытовая химия: отложить до проверки состава, документов и маркировки; цена и поставщик КНР неизвестны.",
+      "observed_purchases_approx": null,
+      "visible_recommendation": false,
+      "purchase_period_verified": false,
+      "supplier_verified": false,
+      "fallback_image_url": null,
+      "fallback_image_type": null,
+      "average_sale_price_rub": null,
+      "average_sale_price_currency": "RUB",
+      "average_sale_price_method": null,
+      "average_sale_price_sample_size": 0,
+      "average_sale_price_note": "Нет двух проверенных цен.",
+      "price_observations": [
+        {
+          "platform": "Ozon",
+          "seller": "NCIQ_Company",
+          "url": "https://www.ozon.ru/product/ochistitel-dlya-stiralnyh-mashin-tm04n92-4020335290/?at=1pas1-FVADG2_RD_kvtATao6KHJpomDD",
+          "price_rub": 210,
+          "currency": "RUB",
+          "price_type": "other_banks",
+          "in_stock": null,
+          "available_on_page": false,
+          "observed_at": "2026-11-29",
+          "index_age": "today",
+          "source_access": "search_index",
+          "match_confidence": "single_card_only",
+          "note": "Дата проверки индекса, не подтверждение актуальной цены/наличия."
+        }
+      ],
+      "price_observations_used": [],
+      "retail_offer_price_min_rub": null,
+      "retail_offer_price_max_rub": null,
+      "realized_sale_price_verified": false,
+      "manual_followup": {
+        "checked_at": "2026-11-29",
+        "source_report": "data/research/category_first_20261129.json",
+        "summary": "Уточнены вес и продавец. 210 ₽ с другими банками / 189 ₽ с банками; другие снимки выдачи показывают 216/194 ₽. Продажи не установлены. Бытовая химия: отложить до проверки состава, документов и маркировки; цена и поставщик КНР неизвестны.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "P*0.49/1.30"
+        },
+        "observations": {
+          "ru_observations": [
+            {
+              "sku": "TM04N92 / 4020335290",
+              "url": "https://www.ozon.ru/product/ochistitel-dlya-stiralnyh-mashin-tm04n92-4020335290/?at=1pas1-FVADG2_RD_kvtATao6KHJpomDD",
+              "price_rub": 210,
+              "price_type": "other_banks",
+              "conditional_price_rub": 189,
+              "index_age": "today",
+              "reviews": 136721,
+              "cumulative_purchases_approx": null,
+              "source_type": "indexed_card",
+              "seller": "NCIQ_Company",
+              "rating": 4.8
+            }
+          ],
+          "related_sources": [],
+          "scenario_caps": [
+            {
+              "retail_rub": 210,
+              "max_purchase_rub": 79.15
+            },
+            {
+              "retail_rub": 189,
+              "max_purchase_rub": 71.24
+            }
+          ],
+          "approved": false
+        }
+      },
+      "procurement_screen": {
+        "status": "research_only_indexed_unverified",
+        "public_purchase_shortlist": false,
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "id": "PR-20261129-YM-103213828630",
+      "name": "Набор кистей для детейлинга автомобиля, 3 шт.",
+      "sku": "103213828630",
+      "group": "Автотовары",
+      "original_category": "Автотовары",
+      "url": "https://market.yandex.ru/card/nabor-kistey-dlya-deteylinga-avtomobilya-shchetka-dlya-chistki-salona-avto-3-sht-sinteticheskiy-vors/103213828630",
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/12382441/2a00000191990cf84fe542bd97f5dea1d6d5/orig",
+      "image_source_url": "https://market.yandex.ru/card/nabor-kistey-dlya-deteylinga-avtomobilya-shchetka-dlya-chistki-salona-avto-3-sht-sinteticheskiy-vors/103213828630",
+      "image_status": "source_gallery_url_unchecked",
+      "image_note": "URL из галереи точного ID, старый снимок страницы (1,4 года); файл не проверен.",
+      "priority": 7,
+      "explanation": "Найден после анализа автоотрасли: 4,1 тыс. накопленных покупок на индексированной карточке Яндекс Маркета, 233–242 ₽ с Пэй; категория показывает 235 ₽. Период и точный охват счётчика неизвестны, живой снимок свежих условий не получен. Точного второго предложения и китайского поставщика нет.",
+      "next_check": "Установить точный SKU, продажи, вторую площадку, поставщика, фото и полные затраты.",
+      "evidence": "4.1K купили (индекс, период неизвестен)",
+      "evidence_type": "research_only",
+      "china_url": null,
+      "china_note": "Поставщик не подтверждён.",
+      "sources": [
+        {
+          "platform": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/card/nabor-kistey-dlya-deteylinga-avtomobilya-shchetka-dlya-chistki-salona-avto-3-sht-sinteticheskiy-vors/103213828630",
+          "signal_type": "indexed_cumulative_purchase_counter",
+          "claim": "4.1K купили",
+          "note": "Приблизительный счётчик на индексированной карточке, период/охват неизвестны; не допуск к закупке."
+        }
+      ],
+      "data_sources": [
+        "data/research/category_first_20261129.json"
+      ],
+      "last_observed": "2026-11-29",
+      "procurement_ready": false,
+      "demand_review_status": "research_only",
+      "demand_review_note": "Найден после анализа автоотрасли: 4,1 тыс. накопленных покупок на индексированной карточке Яндекс Маркета, 233–242 ₽ с Пэй; категория показывает 235 ₽. Период и точный охват счётчика неизвестны, живой снимок свежих условий не получен. Точного второго предложения и китайского поставщика нет.",
+      "observed_purchases_approx": null,
+      "visible_recommendation": false,
+      "purchase_period_verified": false,
+      "supplier_verified": false,
+      "fallback_image_url": null,
+      "fallback_image_type": null,
+      "average_sale_price_rub": null,
+      "average_sale_price_currency": "RUB",
+      "average_sale_price_method": null,
+      "average_sale_price_sample_size": 0,
+      "average_sale_price_note": "Нет двух проверенных цен.",
+      "price_observations": [
+        {
+          "platform": "Яндекс Маркет",
+          "seller": "VasVas",
+          "url": "https://market.yandex.ru/card/nabor-kistey-dlya-deteylinga-avtomobilya-shchetka-dlya-chistki-salona-avto-3-sht-sinteticheskiy-vors/103213828630",
+          "price_rub": 233,
+          "currency": "RUB",
+          "price_type": "conditional_yandex_pay",
+          "in_stock": null,
+          "available_on_page": false,
+          "observed_at": "2026-11-29",
+          "index_age": "last week",
+          "source_access": "search_index",
+          "match_confidence": "single_card_only",
+          "note": "Дата проверки индекса, не подтверждение актуальной цены/наличия."
+        }
+      ],
+      "price_observations_used": [],
+      "retail_offer_price_min_rub": null,
+      "retail_offer_price_max_rub": null,
+      "realized_sale_price_verified": false,
+      "manual_followup": {
+        "checked_at": "2026-11-29",
+        "source_report": "data/research/category_first_20261129.json",
+        "summary": "Найден после анализа автоотрасли: 4,1 тыс. накопленных покупок на индексированной карточке Яндекс Маркета, 233–242 ₽ с Пэй; категория показывает 235 ₽. Период и точный охват счётчика неизвестны, живой снимок свежих условий не получен. Точного второго предложения и китайского поставщика нет.",
+        "scenario": {
+          "sales_pct": 30,
+          "revenue_tax_pct": 6,
+          "import_pct_of_goods": 30,
+          "target_net_margin_pct": 15,
+          "verified": false,
+          "formula": "P*0.49/1.30"
+        },
+        "observations": {
+          "ru_observations": [
+            {
+              "sku": "103213828630",
+              "url": "https://market.yandex.ru/card/nabor-kistey-dlya-deteylinga-avtomobilya-shchetka-dlya-chistki-salona-avto-3-sht-sinteticheskiy-vors/103213828630",
+              "price_rub": 233,
+              "price_type": "conditional_yandex_pay",
+              "conditional_price_rub": null,
+              "index_age": "last week",
+              "reviews": null,
+              "cumulative_purchases_approx": 4100,
+              "source_type": "indexed_card",
+              "seller": "VasVas",
+              "rating": 4.9
+            }
+          ],
+          "related_sources": [
+            {
+              "url": "https://market.yandex.ru/catalog--nimtom/71493995/list",
+              "note": "Выдача «Популярные», 4.1K купили и 235 ₽ с Пэй — не независимая площадка."
+            }
+          ],
+          "scenario_caps": [
+            {
+              "retail_rub": 233,
+              "max_purchase_rub": 87.82
+            },
+            {
+              "retail_rub": 235,
+              "max_purchase_rub": 88.58
+            },
+            {
+              "retail_rub": 242,
+              "max_purchase_rub": 91.22
+            }
+          ],
+          "approved": false
+        }
+      },
+      "procurement_screen": {
+        "status": "research_only_indexed_unverified",
+        "public_purchase_shortlist": false,
+        "checked_at": "2026-11-29"
+      }
     }
   ],
   "version_note": "Main storefront only shows dated cumulative purchase counters of at least 100, excluding duplicate model colorways. 100 is an editorial research filter, not a statistical popularity guarantee. Other records remain in research tab.; 2026-11-29: фото PETKIT, BRS, 70mai; справочные фото не подтверждают SKU поставщика.",
-  "reviewed_at": "2026-11-28",
+  "reviewed_at": "2026-11-29",
   "product_count_main": 12,
-  "product_count_research": 34
+  "product_count_research": 37
 }
