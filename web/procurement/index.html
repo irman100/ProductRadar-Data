@@ -51,13 +51,26 @@ const el=(tag,cls,txt)=>{const a=document.createElement(tag);if(cls)a.className=
 const add=(parent,...children)=>{parent.append(...children);return parent};
 const safe=v=>{try{const u=new URL(v);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null}catch{return null}};
 function link(url,label,cls){const u=safe(url);if(!u)return el("small",null,"Прямая ссылка не подтверждена");const a=el("a",cls,label);a.href=u;a.target="_blank";a.rel="noopener noreferrer";return a}
-function photo(url,alt,backup,backupType){const u=safe(url),b=safe(backup);const placeholder=()=>el("div","photo-missing","Фото точного товара не подтверждено");if(!u&&!b)return placeholder();const wrap=el("div");const i=el("img","photo");const note=el("small",null,"");const fallback=()=>{if(b&&i.src!==b){i.src=b;note.textContent=backupType==="synthetic_backup"?"Иллюстрация, не оригинальное фото":"Резервное фото";}else i.replaceWith(placeholder());};i.addEventListener("error",fallback);i.alt=alt;i.loading="lazy";i.referrerPolicy="no-referrer";i.src=u||b;if(!u)note.textContent=backupType==="synthetic_backup"?"Иллюстрация, не оригинальное фото":"Резервное фото";return add(wrap,i,note)}
+function photo(side,alt){
+ const u=safe(side.image_url),b=safe(side.fallback_image_url),primarySource=safe(side.image_source_url||side.url),backupSource=safe(side.fallback_image_source_url);
+ const wrap=el("div"),note=el("small",null,""),sources=el("div"),i=el("img","photo");
+ const labels={synthetic_backup:"Иллюстрация, не оригинальное фото",model_reference:"Фото модели, не фото продавца",cross_market_reference:"Фото модели с другой площадки, не фото этого продавца",variant_reference:"Фото другой версии модели, цвет/комплект не сверены",merchant_reference:"Резервное фото продавца"};
+ const primaryLabel=side.image_status==="exact_photo_verified"?"Проверенное фото SKU":side.image_status==="source_gallery_url_unchecked"?"Фото из галереи; загрузка не проверена":side.image_status==="merchant_photo_observed"?"Фото из карточки продавца":"Фото из каталога; совпадение не подтверждено";
+ let usingBackup=false;
+ const caption=(backup)=>{note.textContent=backup?(labels[side.fallback_image_type]||"Резервное фото"):primaryLabel;sources.replaceChildren();const source=backup?backupSource:primarySource;if(source)add(sources,link(source,"Источник фото","source"));if(backup&&side.fallback_note)note.title=side.fallback_note;};
+ const unavailable=()=>{i.replaceWith(el("div","photo-missing","Фото не загрузилось"));note.textContent="Откройте источник для просмотра фотографии";};
+ if(!u&&!b){add(wrap,el("div","photo-missing","Фото точного товара не подтверждено"));if(primarySource)add(wrap,link(primarySource,"Открыть карточку и фото","source"));return wrap;}
+ add(wrap,i,note,sources);
+ i.alt=alt;i.loading="lazy";i.referrerPolicy="no-referrer";
+ i.addEventListener("error",()=>{if(!usingBackup&&b&&b!==u){usingBackup=true;caption(true);i.src=b;}else unavailable();});
+ usingBackup=!u;caption(usingBackup);i.src=u||b;return wrap;
+}
 function cell(label,value,extra){return add(el("div","cell"),el("small",null,label),el("strong",null,value),el("small",null,extra))}
 function card(r,x,p){
  const approved=x.status==="approved",ru=r.ru||{},cn=r.china||{},d=ru.demand||{};
  const a=el("article","card");add(a,el("span",approved?"tag good":"tag",approved?"Экономика прошла фильтр":"Кандидат · не закупать до сверки"),el("h3",null,r.name),el("small",null,"Артикул: "+r.model+" · "+r.checked_at),el("p",null,d.value+" накопленных покупок · период неизвестен"));
- const rp=cell("Россия",fmt(approved?x.benchmark_rub:ru.benchmark_rub),approved?"Конкурентная цена без спецусловий":"Наблюдаемая цена; условия в источнике");add(rp,photo(ru.image_url,"Фото российской карточки",ru.fallback_image_url,ru.fallback_image_type),el("small",null,"Средняя цена: "+fmt(x.average_offer_rub)),link(d.url,"Источник спроса","source"));
- const cp=cell("Китай",fmt(cn.unit_rub),cn.price_cny?cn.price_cny+" CNY / шт.":cn.price_usd?cn.price_usd+" USD / шт.":"Цена за единицу");add(cp,photo(cn.image_url,"Фото китайской карточки",cn.fallback_image_url,cn.fallback_image_type),el("small",null,"MOQ: "+(cn.moq??"не подтверждено")+" шт."),el("small",null,cn.seller||"Поставщик уточняется"),el("small",null,"Стоимость товара в минимальной партии: "+fmt(Number.isFinite(cn.unit_rub)&&Number.isInteger(cn.moq)?cn.unit_rub*cn.moq:null)));
+ const rp=cell("Россия",fmt(approved?x.benchmark_rub:ru.benchmark_rub),approved?"Конкурентная цена без спецусловий":"Наблюдаемая цена; условия в источнике");add(rp,photo(ru,"Фото товара / Россия"),el("small",null,"Средняя цена: "+fmt(x.average_offer_rub)),link(d.url,"Источник спроса","source"));
+ const cp=cell("Китай",fmt(cn.unit_rub),cn.price_cny?cn.price_cny+" CNY / шт.":cn.price_usd?cn.price_usd+" USD / шт.":"Цена за единицу");add(cp,photo(cn,"Фото товара / Китай"),el("small",null,"MOQ: "+(cn.moq??"не подтверждено")+" шт."),el("small",null,cn.seller||"Поставщик уточняется"),el("small",null,"Стоимость товара в минимальной партии: "+fmt(Number.isFinite(cn.unit_rub)&&Number.isInteger(cn.moq)?cn.unit_rub*cn.moq:null)));
  add(a,add(el("div","pair"),rp,cp));
  const res=el("div","result");
  if(approved){add(res,el("small",null,"Чистая расчётная прибыль / шт."),el("div","metric",fmt(x.net_profit_rub)),el("p",null,"Маржа: "+x.net_margin_pct+"% · партия с импортом "+fmt(x.batch_rub)));}
@@ -72,7 +85,7 @@ function researchCard(r){
  const a=el("article","card"),bad=String(r.review_status||"").startsWith("reject");
  add(a,el("span","tag",bad?"Не закупать по найденной цене":"На проверке · не закупать"),el("h3",null,r.name),el("small",null,"Модель: "+r.model+" · анализ "+m.checked_at));
  const left=el("div","cell"),right=el("div","cell");
- add(left,el("small",null,"Россия · наблюдения"),photo(ru.image_url,"Фото российской карточки",ru.fallback_image_url,ru.fallback_image_type));
+ add(left,el("small",null,"Россия · наблюдения"),photo(ru,"Фото товара / Россия"));
  const priceType=t=>t==="conditional_yandex_pay"?"с Яндекс Пэй":t==="other_banks"?"без спецкарты Ozon":t==="indexed_price_unknown_conditions"?"условия неизвестны":t||"условия неизвестны";
  const age=t=>({"today":"сегодня на дату анализа","last week":"за неделю до анализа","last month":"за месяц до анализа","7 months":"около 7 месяцев до анализа","2 days":"за 2 дня до анализа","3 weeks":"за 3 недели до анализа"}[t]||t||"неизвестно");
  for(const v of o.ru_observations||[]){
@@ -87,7 +100,7 @@ function researchCard(r){
  }
  if(o.prior_observation){add(left,el("strong",null,fmt(old.price_rub)),el("small",null,"Прежнее наблюдение "+old.checked_at+" · "+priceType(old.price_type)),el("small",null,old.cumulative_purchases+" накопленных покупок, период неизвестен"));}
  add(left,el("small",null,"Средняя сопоставимая цена: не подтверждена"));
- add(right,el("small",null,"Китай · поставщик"),photo(c.image_url,"Фото китайской карточки",c.fallback_image_url,c.fallback_image_type),el("strong",null,fmt(cn.unit_rub_scenario??old.unit_rub??old.china_unit_rub??c.unit_rub)),el("small",null,cn.supplier||c.seller||"Поставщик не найден"));
+ add(right,el("small",null,"Китай · поставщик"),photo(c,"Фото товара / Китай"),el("strong",null,fmt(cn.unit_rub_scenario??old.unit_rub??old.china_unit_rub??c.unit_rub)),el("small",null,cn.supplier||c.seller||"Поставщик не найден"));
  if(cn.unit_usd!=null)add(right,el("small",null,"$"+cn.unit_usd+" / шт. · индекс: "+age(cn.index_age)+" · курс не подтверждён"),el("small",null,"Ценовая ступень от "+cn.min_price_tier_quantity+" шт. · товар в партии "+fmt(cn.batch_goods_rub_scenario)+" (без доставки)"));
  else if(c.moq!=null)add(right,el("small",null,"Прежнее наблюдение: MOQ "+c.moq+" шт."+(c.price_cny?" · "+c.price_cny+" CNY / шт.":"")));
  add(right,el("small",null,"Точное совпадение и действующая котировка не подтверждены"));
@@ -112,7 +125,7 @@ function render(data){
  by("research").replaceChildren(...(recent.length?recent.map(z=>researchCard(z.r)):[el("div","notice","Новых исследований пока нет.")]));
  by("candidates").replaceChildren(...(candidates.length?candidates.map(z=>card(z.r,z.x,policy)):[el("div","notice","Нет свежих кандидатов, отвечающих минимальным требованиям.")]));
  by("archive-title").textContent="Отклонённые и неполные сравнения ("+archive.length+")";
- by("archive").replaceChildren(...archive.map(({r,x})=>{const a=el("div","archive-item");add(a,el("b",null,r.name),el("p",null,r.decision||"Недостаточно данных"),el("small",null,x.reasons.join("; ")));return a}));
+ by("archive").replaceChildren(...archive.map(({r,x})=>{const a=el("div","archive-item");add(a,el("b",null,r.name),el("p",null,r.decision||"Недостаточно данных"),add(el("div","pair"),add(el("div","cell"),el("small",null,"Россия"),photo(r.ru,"Фото товара / Россия")),add(el("div","cell"),el("small",null,"Китай"),photo(r.china,"Фото товара / Китай"))),el("small",null,x.reasons.join("; ")),add(el("div","actions"),link(r.ru.url,"Открыть товар в России","btn"),link(r.china.url,"Карточка поставщика в Китае","btn secondary")));return a}));
  by("status").textContent="Исследование: "+data.checked_at+" · архив прежнего каталога: "+data.archive_catalog_count+" карточек. Проверка свежести на "+today+".";
 }
 let busy=false;
