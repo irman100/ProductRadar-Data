@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T00:00:00Z",
+  "updated_at": "2026-11-29",
   "description": "Remote primary image URLs from public merchant product metadata. Not a guarantee that hotlinking works or is licensed.",
   "items": {
     "RD-CN-RU-002": {
@@ -503,6 +503,36 @@
       "image_source_url": "https://market.yandex.ru/offers/mashinka-dlya-strizhki-vgr-v-256-serebristyy/6026401839?sku=101329645468",
       "status": "catalog_image_url",
       "checked_at": "2026-11-28T15:43:16+00:00"
+    },
+    "PR-20261129-OZ-1879830394": {
+      "image_url": "https://ir-20.ozone.ru/s3/multimedia-1-z/wc300/20359090727.jpg",
+      "image_source_url": "https://www.ozon.ru/product/dvuhstoronniy-skotch-nano-skotch-nano-lenta-dvuhstoronyaya-30-mm-1879830394/?at=1res1YjzegCwt_0f1CuYAal_M5G9qquV",
+      "status": "report_image_url_unchecked",
+      "image_status": "report_image_url_unchecked",
+      "checked_at": "2026-11-29",
+      "fallback_image_url": null,
+      "fallback_image_type": null,
+      "fallback_note": "URL из Gemini; отдельная загрузка не удалась."
+    },
+    "PR-20261129-OZ-4020335290": {
+      "image_url": "https://ir-20.ozone.ru/s3/multimedia-1-o/wc300/10730726880.jpg",
+      "image_source_url": "https://www.ozon.ru/product/ochistitel-dlya-stiralnyh-mashin-tm04n92-4020335290/?at=1pas1-FVADG2_RD_kvtATao6KHJpomDD",
+      "status": "report_image_url_unchecked",
+      "image_status": "report_image_url_unchecked",
+      "checked_at": "2026-11-29",
+      "fallback_image_url": null,
+      "fallback_image_type": null,
+      "fallback_note": "URL из Gemini; отдельная загрузка не удалась."
+    },
+    "PR-20261129-YM-103213828630": {
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/12382441/2a00000191990cf84fe542bd97f5dea1d6d5/orig",
+      "image_source_url": "https://market.yandex.ru/card/nabor-kistey-dlya-deteylinga-avtomobilya-shchetka-dlya-chistki-salona-avto-3-sht-sinteticheskiy-vors/103213828630",
+      "status": "source_gallery_url_unchecked",
+      "image_status": "source_gallery_url_unchecked",
+      "checked_at": "2026-11-29",
+      "fallback_image_url": null,
+      "fallback_image_type": null,
+      "fallback_note": "URL из галереи точного ID, старый снимок страницы (1,4 года); файл не проверен."
     }
   }
 }
