@@ -3146,8 +3146,8 @@
       "group": "Зоотовары",
       "original_category": "Зоотовары",
       "url": "https://www.ozon.ru/product/poilka-fontan-dlya-koshek-i-sobak-avtomaticheskaya-eversweet-solo-se-850664536/?at=1nms1XjgWCokGISy2U9-lLmVtvQ0KyyF",
-      "image_url": null,
-      "image_source_url": null,
+      "image_url": "https://www.petkit.com/cdn/shop/products/eversweet-solo-se-pet-water-fountain-product-display.png?v=1766731916&width=1500",
+      "image_source_url": "https://www.petkit.com/products/eversweet-solo-se",
       "priority": 5,
       "explanation": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден.",
       "next_check": "Индексированные цены 4 041 ₽ без банковской скидки, 3 887 ₽ с Пэй, старое предложение 2 296 ₽. Около 2 500 накопленных покупок по карточке Яндекс Маркета; период неизвестен. Поставщик не найден.",
@@ -3189,9 +3189,9 @@
       "visible_recommendation": false,
       "purchase_period_verified": false,
       "supplier_verified": false,
-      "fallback_image_url": null,
-      "fallback_image_type": null,
-      "image_status": "not_confirmed",
+      "fallback_image_url": "https://www.petkit.com/cdn/shop/products/eversweet-solo-se-pet-water-fountain-product-display.png?v=1766731916&width=1500",
+      "fallback_image_type": "model_reference",
+      "image_status": "model_reference_photo",
       "average_sale_price_rub": null,
       "average_sale_price_currency": "RUB",
       "average_sale_price_method": null,
@@ -3276,7 +3276,12 @@
         "status": "hold_find_supplier",
         "public_purchase_shortlist": false,
         "checked_at": "2026-11-28"
-      }
+      },
+      "image_discovery_date": "2026-11-29",
+      "image_http_status": "image_viewed",
+      "image_note": "Белая P4103S, фото производителя; изображение открыто и визуально просмотрено. Не фото конкретного поставщика.",
+      "fallback_image_source_url": "https://www.petkit.com/products/eversweet-solo-se",
+      "fallback_note": "Белая P4103S, фото производителя; изображение открыто и визуально просмотрено. Не фото конкретного поставщика."
     },
     {
       "id": "PR-BRS-3000T",
@@ -3285,8 +3290,8 @@
       "group": "Спорт и туризм",
       "original_category": "Спорт и туризм",
       "url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
-      "image_url": null,
-      "image_source_url": null,
+      "image_url": "https://www.shibargan.ru/wp-content/uploads/2023/11/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t-1-700x700.jpg",
+      "image_source_url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
       "priority": 5,
       "explanation": "1 450 ₽ — копия 7-месячной давности; 875 ₽ с Пэй — ориентир категории, не SKU. Alibaba $7,60 (625,28 ₽ по непроверенному курсу), ценовая ступень от 12 шт. Совпадение и котировка не доказаны. Не закупать по найденной цене.",
       "next_check": "1 450 ₽ — копия 7-месячной давности; 875 ₽ с Пэй — ориентир категории, не SKU. Alibaba $7,60 (625,28 ₽ по непроверенному курсу), ценовая ступень от 12 шт. Совпадение и котировка не доказаны. Не закупать по найденной цене.",
@@ -3321,9 +3326,9 @@
       "visible_recommendation": false,
       "purchase_period_verified": false,
       "supplier_verified": false,
-      "fallback_image_url": null,
-      "fallback_image_type": null,
-      "image_status": "not_confirmed",
+      "fallback_image_url": "https://www.shibargan.ru/wp-content/uploads/2023/11/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t-1-700x700.jpg",
+      "fallback_image_type": "merchant_reference",
+      "image_status": "source_gallery_url_unchecked",
       "average_sale_price_rub": null,
       "average_sale_price_currency": "RUB",
       "average_sale_price_method": null,
@@ -3412,7 +3417,12 @@
         "status": "reject_at_observed_price_pending_freshness_and_match",
         "public_purchase_shortlist": false,
         "checked_at": "2026-11-28"
-      }
+      },
+      "image_discovery_date": "2026-11-29",
+      "image_http_status": "source_page_observed_image_unchecked",
+      "image_note": "Фотография из галереи точной карточки BRS-3000T; файл отдельно не загрузился.",
+      "fallback_image_source_url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+      "fallback_note": "Фотография из галереи точной карточки BRS-3000T; файл отдельно не загрузился."
     },
     {
       "id": "PR-70MAI-TP03",
@@ -3421,8 +3431,8 @@
       "group": "Автотовары",
       "original_category": "Автотовары",
       "url": "https://market.yandex.ru/card/kompressor-avtomobilnyy-70mai-air-compressor-lite-midrive-tp03/103536374341",
-      "image_url": null,
-      "image_source_url": null,
+      "image_url": "https://70mai.eu/wp-content/uploads/2020/08/Midrive-TP03.png",
+      "image_source_url": "https://70mai.eu/product/air-compressor-lite/",
       "priority": 5,
       "explanation": "Исходная карточка разобрана. 3 165 ₽ с Пэй и 7,6 тыс. покупок относятся к альтернативному предложению с неизвестным артикулом. Китайская цена неизвестна.",
       "next_check": "Исходная карточка разобрана. 3 165 ₽ с Пэй и 7,6 тыс. покупок относятся к альтернативному предложению с неизвестным артикулом. Китайская цена неизвестна.",
@@ -3450,9 +3460,9 @@
       "visible_recommendation": false,
       "purchase_period_verified": false,
       "supplier_verified": false,
-      "fallback_image_url": null,
-      "fallback_image_type": null,
-      "image_status": "not_confirmed",
+      "fallback_image_url": "https://70mai.eu/wp-content/uploads/2020/08/Midrive-TP03.png",
+      "fallback_image_type": "model_reference",
+      "image_status": "model_reference_photo",
       "average_sale_price_rub": null,
       "average_sale_price_currency": "RUB",
       "average_sale_price_method": null,
@@ -3512,7 +3522,12 @@
         "status": "hold_find_supplier_and_direct_active_offer",
         "public_purchase_shortlist": false,
         "checked_at": "2026-11-28"
-      }
+      },
+      "image_discovery_date": "2026-11-29",
+      "image_http_status": "source_page_observed_image_unchecked",
+      "image_note": "Фото со страницы европейского представительства 70mai, указан Midrive TP03; загрузку файла подтвердить не удалось.",
+      "fallback_image_source_url": "https://70mai.eu/product/air-compressor-lite/",
+      "fallback_note": "Фото со страницы европейского представительства 70mai, указан Midrive TP03; загрузку файла подтвердить не удалось."
     },
     {
       "id": "PR-VGR-V256",
@@ -3611,7 +3626,7 @@
       }
     }
   ],
-  "version_note": "Main storefront only shows dated cumulative purchase counters of at least 100, excluding duplicate model colorways. 100 is an editorial research filter, not a statistical popularity guarantee. Other records remain in research tab.",
+  "version_note": "Main storefront only shows dated cumulative purchase counters of at least 100, excluding duplicate model colorways. 100 is an editorial research filter, not a statistical popularity guarantee. Other records remain in research tab.; 2026-11-29: фото PETKIT, BRS, 70mai; справочные фото не подтверждают SKU поставщика.",
   "reviewed_at": "2026-11-28",
   "product_count_main": 12,
   "product_count_research": 34
