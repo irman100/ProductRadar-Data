@@ -1,0 +1,153 @@
+{
+  "dataset": "photo_coverage_audit",
+  "checked_at": "2026-11-29",
+  "before": {
+    "catalog": 27,
+    "ru": 4,
+    "china": 2
+  },
+  "after": {
+    "catalog": 30,
+    "ru": 9,
+    "china": 9
+  },
+  "touched_procurement": [
+    "SOURCING-VGR-V256",
+    "SOURCING-KEMEI-KM2299",
+    "SOURCING-JAKEMY-JM8183",
+    "RD-CN-RU-005",
+    "SOURCING-PETKIT-SOLO-SE",
+    "SOURCING-BRS-3000T",
+    "SOURCING-70MAI-TP03"
+  ],
+  "unresolved_catalog": [
+    {
+      "id": "RD-MR-004",
+      "name": "Органайзер в багажник / автомобильная сумка",
+      "url": "https://www.ozon.ru/product/organayzer-v-bagazhnik-sumka-v-bagazhnik-dlya-avtomobilya-3189390009/"
+    },
+    {
+      "id": "RD-OZON-1313640836",
+      "name": "Регулируемая шлейка-жилет для собак",
+      "url": "https://www.ozon.ru/product/shleyka-dlya-sobak-reguliruemyy-zhilet-troynoy-protivopobeg-progulki-dlya-malenkih-srednih-i-1313640836/"
+    },
+    {
+      "id": "RD-OZON-1962683054",
+      "name": "Интерактивный мячик с хвостом для кошек, серый",
+      "url": "https://www.ozon.ru/product/interaktivnaya-igrushka-dlya-koshek-umnyy-myachik-s-hvostom-serogo-tsveta-1962683054/"
+    },
+    {
+      "id": "RD-OZON-5761260692",
+      "name": "Кормушка с резервуаром 3,8 л для кошек",
+      "url": "https://www.ozon.ru/product/avtomaticheskaya-kormushka-dlya-koshek-3-8l-neoprokidyvaemaya-miska-s-rezervuarom-dlya-suhogo-5761260692/"
+    },
+    {
+      "id": "RD-MR-002",
+      "name": "ANTA ODP A-PROTECTION — мужской чёрный пуховик",
+      "url": "https://www.lamoda.ru/p/mp002xm0c9xk/clothes-anta-pukhovik/"
+    },
+    {
+      "id": "RD-MR-003",
+      "name": "ANTA ODP Winter Vibes — женский чёрный пуховик",
+      "url": "https://www.lamoda.ru/p/mp002xw1cqrn/clothes-anta-pukhovik/"
+    },
+    {
+      "id": "OUT-RU-ANTA-103594293902",
+      "name": "ANTA — короткий чёрный пуховик",
+      "url": "https://market.yandex.ru/card/pukhovik-korotkiy-chernyy/103594293902"
+    },
+    {
+      "id": "OUT-RU-ANTA-5025032654",
+      "name": "ANTA Basic — пуховик унисекс, чёрный, 4XL",
+      "url": "https://market.yandex.ru/card/anta-down-jacket-unisex-basic-black-4xl/5025032654"
+    },
+    {
+      "id": "OUT-RU-ANTA-5650132137",
+      "name": "ANTA Irving Collection — пуховик унисекс, чёрный, L",
+      "url": "https://market.yandex.ru/card/anta-irving-collection-pukhovik-uniseks-chernyy-l/5650132137"
+    },
+    {
+      "id": "OUT-RU-ANTA-103719112751",
+      "name": "ANTA KT Down Jacket — чёрный пуховик, размер S",
+      "url": "https://market.yandex.ru/card/pukhovik-anta-kt-down-jacket-tsvet-chernyy-razmer-s-int/103719112751"
+    },
+    {
+      "id": "OUT-RU-LINING-4716227508",
+      "name": "Li-Ning AFDVC10-4 — спортивная куртка Essentials, синяя, S",
+      "url": "https://market.yandex.ru/card/afdvc10-4-kurtka-essentials-siniy/4716227508"
+    },
+    {
+      "id": "MULTI-MR-006",
+      "name": "ANTA ODP — женский чёрный пуховик",
+      "url": "https://www.lamoda.ru/p/mp002xw1c99l/clothes-anta-pukhovik/"
+    },
+    {
+      "id": "MULTI-MR-007",
+      "name": "ANTA ODP A-PROTECTION — бежевый пуховик",
+      "url": "https://www.lamoda.ru/p/mp002xm0c9xf/clothes-anta-pukhovik/"
+    },
+    {
+      "id": "MULTI-MR-008",
+      "name": "ANTA ODP A-PROTECTION — женский бежевый пуховик",
+      "url": "https://www.lamoda.ru/p/mp002xw1cqrp/clothes-anta-pukhovik/"
+    },
+    {
+      "id": "MULTI-MR-009",
+      "name": "ANTA ODP A-PROTECTION — женский чёрный пуховик",
+      "url": "https://www.lamoda.ru/p/mp002xw1cqru/clothes-anta-pukhovik/"
+    },
+    {
+      "id": "MULTI-MR-001",
+      "name": "Xiaomi Mijia — машинка для удаления катышков",
+      "url": "https://www.ozon.ru/product/mashinka-dlya-udaleniya-katyshkov-xiaomi-mijia-rechargeable-lint-remover-1582928123/"
+    }
+  ],
+  "photo_sources": {
+    "pet": {
+      "u": "https://www.petkit.com/cdn/shop/products/eversweet-solo-se-pet-water-fountain-product-display.png?v=1766731916&width=1500",
+      "s": "https://www.petkit.com/products/eversweet-solo-se",
+      "note": "Белая P4103S, фото производителя; изображение открыто и визуально просмотрено. Не фото конкретного поставщика.",
+      "http": "image_viewed"
+    },
+    "tp": {
+      "u": "https://70mai.eu/wp-content/uploads/2020/08/Midrive-TP03.png",
+      "s": "https://70mai.eu/product/air-compressor-lite/",
+      "note": "Фото со страницы европейского представительства 70mai, указан Midrive TP03; загрузку файла подтвердить не удалось.",
+      "http": "source_page_observed_image_unchecked"
+    },
+    "brs": {
+      "u": "https://www.shibargan.ru/wp-content/uploads/2023/11/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t-1-700x700.jpg",
+      "s": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+      "note": "Фотография из галереи точной карточки BRS-3000T; файл отдельно не загрузился.",
+      "http": "source_page_observed_image_unchecked"
+    },
+    "km": {
+      "u": "https://sc04.alicdn.com/kf/H35383f8f1cba46a495a3f68ea89f23a0b.jpg",
+      "s": "https://www.alibaba.com/product-introduction/Kemei-Km-2299-1200mah-Professional-Hair_1601061676425.html",
+      "note": "Галерея карточки KM2299 на Alibaba; цвет и комплект не сверены, файл отдельно не загрузился.",
+      "http": "source_page_observed_image_unchecked"
+    },
+    "jm": {
+      "u": "https://akstel.ru/upload/iblock/z0f/z0fpmgmdstyhy1ib556imrxrensp4m7i.jpg",
+      "s": "https://akstel.ru/catalog/otvertki_oborudovanie/otvertki_v_naborakh/nabor_otvertok_jakemy_jm_8183_145_v_1/",
+      "note": "Галерея российского магазина, JM-8183 145 в 1; наличие не подтверждено, файл отдельно не загрузился.",
+      "http": "source_page_observed_image_unchecked"
+    },
+    "air": {
+      "u": "https://s.alicdn.com/%40sc04/kf/H8de358dc11684b3da2a0d30538db5a60P.jpg_960x960q80.jpg",
+      "s": "https://www.alibaba.co.uk/product-detail/Xiaomi-Mijia-Air-Pump-2-MJCQB06QW_1601003489557.html",
+      "note": "Галерея указанной карточки Alibaba, MJCQB06QW; файл отдельно не загрузился.",
+      "http": "source_page_observed_image_unchecked"
+    },
+    "vgr": {
+      "u": "https://vgrofficial.in/cdn/shop/files/256_1_1.webp?v=1740985912&width=1500",
+      "s": "https://vgrofficial.in/products/vgr-v-256-hair-clipper-for-men-black",
+      "note": "Официальная карточка V-256, чёрная версия; не подтверждает серебристый вариант или комплект Yiwugo. Файл отдельно не загрузился.",
+      "http": "source_page_observed_image_unchecked"
+    }
+  },
+  "limitations": [
+    "Only PETKIT image actually rendered by web tool; other source-gallery URLs were extracted but image fetch failed (cache miss).",
+    "No images copied; no license confirmed. No live browser or Orange Pi access. No price, demand, match or procurement gate changes. Reference photos may show other variants."
+  ]
+}
