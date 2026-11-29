@@ -102,7 +102,13 @@
         "supplier_verified": false,
         "match_note": "V-256, зарядная база, USB. Цвет, аккумулятор и комплект не подтверждены. Бесплатная доставка на странице относится к выбранной провинции Китая, не РФ.",
         "public_price_checked_at": "2026-11-26",
-        "public_price_source_updated_at": "2026-11-26 09:32:45 China local time"
+        "public_price_source_updated_at": "2026-11-26 09:32:45 China local time",
+        "fallback_image_url": "https://vgrofficial.in/cdn/shop/files/256_1_1.webp?v=1740985912&width=1500",
+        "fallback_image_type": "variant_reference",
+        "fallback_image_source_url": "https://vgrofficial.in/products/vgr-v-256-hair-clipper-for-men-black",
+        "fallback_image_checked_at": "2026-11-29",
+        "fallback_image_http_status": "source_page_observed_image_unchecked",
+        "fallback_note": "Официальная карточка V-256, чёрная версия; не подтверждает серебристый вариант или комплект Yiwugo. Файл отдельно не загрузился. Не доказательство совпадения закупаемого SKU."
       },
       "economics": {
         "verified": false,
@@ -236,7 +242,13 @@
           "url": null,
           "verified": false,
           "observed_at": null
-        }
+        },
+        "fallback_image_url": "https://sc04.alicdn.com/kf/H35383f8f1cba46a495a3f68ea89f23a0b.jpg",
+        "fallback_image_type": "cross_market_reference",
+        "fallback_image_source_url": "https://www.alibaba.com/product-introduction/Kemei-Km-2299-1200mah-Professional-Hair_1601061676425.html",
+        "fallback_image_checked_at": "2026-11-29",
+        "fallback_image_http_status": "source_page_observed_image_unchecked",
+        "fallback_note": "Галерея карточки KM2299 на Alibaba; цвет и комплект не сверены, файл отдельно не загрузился. Не доказательство совпадения закупаемого SKU."
       },
       "china": {
         "url": "https://www.alibaba.com/product-introduction/Kemei-Km-2299-1200mah-Professional-Hair_1601061676425.html",
@@ -245,14 +257,18 @@
         "price_cny": null,
         "price_usd": 8.41,
         "moq": 10,
-        "image_url": null,
-        "image_status": "not_http_checked",
+        "image_url": "https://sc04.alicdn.com/kf/H35383f8f1cba46a495a3f68ea89f23a0b.jpg",
+        "image_status": "source_gallery_url_unchecked",
         "match_verified": false,
         "quote_verified": false,
         "quote_date": null,
         "quote_valid_until": null,
         "supplier_verified": false,
-        "match_note": "Цена публичной страницы introduction, detail не отдал данные, комплект не подтвержден."
+        "match_note": "Цена публичной страницы introduction, detail не отдал данные, комплект не подтвержден.",
+        "image_source_url": "https://www.alibaba.com/product-introduction/Kemei-Km-2299-1200mah-Professional-Hair_1601061676425.html",
+        "image_discovery_date": "2026-11-29",
+        "image_http_status": "source_page_observed_image_unchecked",
+        "image_note": "Галерея карточки KM2299 на Alibaba; цвет и комплект не сверены, файл отдельно не загрузился."
       },
       "economics": {
         "verified": false,
@@ -326,7 +342,13 @@
           "url": "https://market.yandex.ru/card/nabor-pretsizionnykh-otvertok-jakemy-jm-8183-145-v-1-s-aksessuarami-instrumenty-dlya-remonta-elektronnykh-izdeliy/5873120046",
           "verified": false,
           "observed_at": null
-        }
+        },
+        "fallback_image_url": "https://akstel.ru/upload/iblock/z0f/z0fpmgmdstyhy1ib556imrxrensp4m7i.jpg",
+        "fallback_image_type": "model_reference",
+        "fallback_image_source_url": "https://akstel.ru/catalog/otvertki_oborudovanie/otvertki_v_naborakh/nabor_otvertok_jakemy_jm_8183_145_v_1/",
+        "fallback_image_checked_at": "2026-11-29",
+        "fallback_image_http_status": "source_page_observed_image_unchecked",
+        "fallback_note": "Галерея российского магазина, JM-8183 145 в 1; наличие не подтверждено, файл отдельно не загрузился. Не доказательство совпадения закупаемого SKU."
       },
       "china": {
         "url": "https://es.made-in-china.com/amp/co_jakemy/product_Jakemy-New-Product-145-in-1-Precision-Hardware-Tools-with-Screwdriver-Set-and-Accessories-for-Electronic-Products-Household-Appliances_uoiognsehg.html",
@@ -342,7 +364,13 @@
         "quote_date": null,
         "quote_valid_until": null,
         "supplier_verified": false,
-        "match_note": "Модель JM-8183 145 предметов, чёрный; прямое предложение."
+        "match_note": "Модель JM-8183 145 предметов, чёрный; прямое предложение.",
+        "fallback_image_url": "https://akstel.ru/upload/iblock/z0f/z0fpmgmdstyhy1ib556imrxrensp4m7i.jpg",
+        "fallback_image_type": "cross_market_reference",
+        "fallback_image_source_url": "https://akstel.ru/catalog/otvertki_oborudovanie/otvertki_v_naborakh/nabor_otvertok_jakemy_jm_8183_145_v_1/",
+        "fallback_image_checked_at": "2026-11-29",
+        "fallback_image_http_status": "source_page_observed_image_unchecked",
+        "fallback_note": "Галерея российского магазина, JM-8183 145 в 1; наличие не подтверждено, файл отдельно не загрузился. Не доказательство совпадения закупаемого SKU."
       },
       "economics": {
         "verified": false,
@@ -644,14 +672,18 @@
         "price_cny": null,
         "price_usd": 32,
         "moq": 2,
-        "image_url": null,
-        "image_status": "not_http_checked",
+        "image_url": "https://s.alicdn.com/%40sc04/kf/H8de358dc11684b3da2a0d30538db5a60P.jpg_960x960q80.jpg",
+        "image_status": "source_gallery_url_unchecked",
         "match_verified": false,
         "quote_verified": false,
         "quote_date": null,
         "quote_valid_until": null,
         "supplier_verified": false,
-        "match_note": "MJCQB06QW, чёрный, 2000 мА·ч, USB-C, 490 г, 150 PSI. Региональная упаковка CN/Global не подтверждена; карточка поставщика указывает отсутствие гарантии. Фото CDN не удалось открыть."
+        "match_note": "MJCQB06QW, чёрный, 2000 мА·ч, USB-C, 490 г, 150 PSI. Региональная упаковка CN/Global не подтверждена; карточка поставщика указывает отсутствие гарантии. Фото CDN не удалось открыть.",
+        "image_source_url": "https://www.alibaba.co.uk/product-detail/Xiaomi-Mijia-Air-Pump-2-MJCQB06QW_1601003489557.html",
+        "image_discovery_date": "2026-11-29",
+        "image_http_status": "source_page_observed_image_unchecked",
+        "image_note": "Галерея указанной карточки Alibaba, MJCQB06QW; файл отдельно не загрузился."
       },
       "economics": {
         "verified": false,
@@ -748,7 +780,13 @@
             "source_type": "product_page",
             "match_confidence": "unverified"
           }
-        ]
+        ],
+        "fallback_image_url": "https://www.petkit.com/cdn/shop/products/eversweet-solo-se-pet-water-fountain-product-display.png?v=1766731916&width=1500",
+        "fallback_image_type": "model_reference",
+        "fallback_image_source_url": "https://www.petkit.com/products/eversweet-solo-se",
+        "fallback_image_checked_at": "2026-11-29",
+        "fallback_image_http_status": "image_viewed",
+        "fallback_note": "Белая P4103S, фото производителя; изображение открыто и визуально просмотрено. Не фото конкретного поставщика. Не доказательство совпадения закупаемого SKU."
       },
       "china": {
         "url": null,
@@ -764,7 +802,13 @@
         "public_price_checked_at": null,
         "quote_date": null,
         "quote_valid_until": null,
-        "match_note": "Поставщик не найден."
+        "match_note": "Поставщик не найден.",
+        "fallback_image_url": "https://www.petkit.com/cdn/shop/products/eversweet-solo-se-pet-water-fountain-product-display.png?v=1766731916&width=1500",
+        "fallback_image_type": "model_reference",
+        "fallback_image_source_url": "https://www.petkit.com/products/eversweet-solo-se",
+        "fallback_image_checked_at": "2026-11-29",
+        "fallback_image_http_status": "image_viewed",
+        "fallback_note": "Белая P4103S, фото производителя; изображение открыто и визуально просмотрено. Не фото конкретного поставщика. Не доказательство совпадения закупаемого SKU."
       },
       "economics": {
         "verified": false,
@@ -860,8 +904,8 @@
       "review_status": "reject_at_observed_price_pending_freshness_and_match",
       "ru": {
         "url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
-        "image_url": null,
-        "image_status": "not_confirmed",
+        "image_url": "https://www.shibargan.ru/wp-content/uploads/2023/11/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t-1-700x700.jpg",
+        "image_status": "source_gallery_url_unchecked",
         "availability_verified": false,
         "benchmark_rub": null,
         "average_offer_rub": null,
@@ -904,7 +948,11 @@
             "source_type": "category",
             "match_confidence": "unverified"
           }
-        ]
+        ],
+        "image_source_url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+        "image_discovery_date": "2026-11-29",
+        "image_http_status": "source_page_observed_image_unchecked",
+        "image_note": "Фотография из галереи точной карточки BRS-3000T; файл отдельно не загрузился."
       },
       "china": {
         "url": "https://www.alibaba.co.uk/product-detail/3000T-25g-Ultra-light-Outdoor-Portable_60736397845.html",
@@ -920,7 +968,13 @@
         "public_price_checked_at": null,
         "quote_date": null,
         "quote_valid_until": null,
-        "match_note": "Цена по непроверенному курсу, ценовая ступень не подтверждённая MOQ."
+        "match_note": "Цена по непроверенному курсу, ценовая ступень не подтверждённая MOQ.",
+        "fallback_image_url": "https://www.shibargan.ru/wp-content/uploads/2023/11/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t-1-700x700.jpg",
+        "fallback_image_type": "cross_market_reference",
+        "fallback_image_source_url": "https://www.shibargan.ru/product/turisticheskaja-gazovaja-gorelka-titanovaja-brs-3000t/",
+        "fallback_image_checked_at": "2026-11-29",
+        "fallback_image_http_status": "source_page_observed_image_unchecked",
+        "fallback_note": "Фотография из галереи точной карточки BRS-3000T; файл отдельно не загрузился. Не доказательство совпадения закупаемого SKU."
       },
       "economics": {
         "verified": false,
@@ -1049,7 +1103,13 @@
             "source_type": "product_page",
             "match_confidence": "unverified"
           }
-        ]
+        ],
+        "fallback_image_url": "https://70mai.eu/wp-content/uploads/2020/08/Midrive-TP03.png",
+        "fallback_image_type": "model_reference",
+        "fallback_image_source_url": "https://70mai.eu/product/air-compressor-lite/",
+        "fallback_image_checked_at": "2026-11-29",
+        "fallback_image_http_status": "source_page_observed_image_unchecked",
+        "fallback_note": "Фото со страницы европейского представительства 70mai, указан Midrive TP03; загрузку файла подтвердить не удалось. Не доказательство совпадения закупаемого SKU."
       },
       "china": {
         "url": null,
@@ -1065,7 +1125,13 @@
         "public_price_checked_at": null,
         "quote_date": null,
         "quote_valid_until": null,
-        "match_note": "Поставщик не найден."
+        "match_note": "Поставщик не найден.",
+        "fallback_image_url": "https://70mai.eu/wp-content/uploads/2020/08/Midrive-TP03.png",
+        "fallback_image_type": "model_reference",
+        "fallback_image_source_url": "https://70mai.eu/product/air-compressor-lite/",
+        "fallback_image_checked_at": "2026-11-29",
+        "fallback_image_http_status": "source_page_observed_image_unchecked",
+        "fallback_note": "Фото со страницы европейского представительства 70mai, указан Midrive TP03; загрузку файла подтвердить не удалось. Не доказательство совпадения закупаемого SKU."
       },
       "economics": {
         "verified": false,
