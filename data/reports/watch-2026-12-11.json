@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-11",
+  "status": "watch_only",
+  "items": [
+    {
+      "id": "20261211-1",
+      "category": "Организация пространства",
+      "name": "Раздвижные разделители для ящиков",
+      "query_cn": "抽屉分隔板",
+      "scenario": {
+        "buy": 140,
+        "sale": 899,
+        "import": 50,
+        "local": 95
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-2",
+      "category": "Организация пространства",
+      "name": "Подвесная корзина под полку",
+      "query_cn": "橱柜挂篮",
+      "scenario": {
+        "buy": 170,
+        "sale": 890,
+        "import": 90,
+        "local": 120
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-3",
+      "category": "Организация пространства",
+      "name": "Вакуумные пакеты с насосом",
+      "query_cn": "真空压缩袋",
+      "scenario": {
+        "buy": 140,
+        "sale": 799,
+        "import": 50,
+        "local": 90
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-4",
+      "category": "Организация пространства",
+      "name": "Полка для ванной без сверления",
+      "query_cn": "免打孔浴室置物架",
+      "scenario": {
+        "buy": 190,
+        "sale": 990,
+        "import": 80,
+        "local": 110
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-5",
+      "category": "Организация пространства",
+      "name": "Складной органайзер для белья",
+      "query_cn": "内衣收纳盒",
+      "scenario": {
+        "buy": 115,
+        "sale": 640,
+        "import": 45,
+        "local": 90
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-6",
+      "category": "Организация пространства",
+      "name": "Набор держателей проводов",
+      "query_cn": "理线器",
+      "scenario": {
+        "buy": 50,
+        "sale": 390,
+        "import": 25,
+        "local": 70
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-7",
+      "category": "Кухня",
+      "name": "Силиконовая форма для аэрогриля",
+      "query_cn": "空气炸锅硅胶盘",
+      "scenario": {
+        "buy": 100,
+        "sale": 649,
+        "import": 40,
+        "local": 90
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-8",
+      "category": "Кухня",
+      "name": "Распылитель масла 2 в 1",
+      "query_cn": "喷油壶",
+      "scenario": {
+        "buy": 140,
+        "sale": 740,
+        "import": 80,
+        "local": 110
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-9",
+      "category": "Кухня",
+      "name": "Универсальные силиконовые крышки",
+      "query_cn": "硅胶保鲜盖",
+      "scenario": {
+        "buy": 75,
+        "sale": 490,
+        "import": 35,
+        "local": 80
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-10",
+      "category": "Кухня",
+      "name": "Органайзер для кухонной мойки",
+      "query_cn": "水槽置物架",
+      "scenario": {
+        "buy": 155,
+        "sale": 840,
+        "import": 70,
+        "local": 100
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-11",
+      "category": "Кухня",
+      "name": "Держатель крышек и сковородок",
+      "query_cn": "锅盖收纳架",
+      "scenario": {
+        "buy": 200,
+        "sale": 1090,
+        "import": 100,
+        "local": 130
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-12",
+      "category": "Кухня",
+      "name": "Многоразовые пакеты для продуктов",
+      "query_cn": "食品保鲜袋",
+      "scenario": {
+        "buy": 125,
+        "sale": 740,
+        "import": 45,
+        "local": 90
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-13",
+      "category": "Аксессуары",
+      "name": "Дорожная шкатулка для украшений",
+      "query_cn": "便携首饰盒",
+      "scenario": {
+        "buy": 110,
+        "sale": 799,
+        "import": 45,
+        "local": 90
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-14",
+      "category": "Аксессуары",
+      "name": "Косметичка с широким раскрытием",
+      "query_cn": "大容量化妆包",
+      "scenario": {
+        "buy": 170,
+        "sale": 999,
+        "import": 60,
+        "local": 100
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-15",
+      "category": "Аксессуары",
+      "name": "Набор для завивки без нагрева",
+      "query_cn": "无热卷发带",
+      "scenario": {
+        "buy": 75,
+        "sale": 540,
+        "import": 35,
+        "local": 80
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-16",
+      "category": "Аксессуары",
+      "name": "Вкладыш-органайзер для сумки",
+      "query_cn": "包中包收纳",
+      "scenario": {
+        "buy": 125,
+        "sale": 740,
+        "import": 50,
+        "local": 90
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-17",
+      "category": "Аксессуары",
+      "name": "Набор заколок-крабов",
+      "query_cn": "抓夹套装",
+      "scenario": {
+        "buy": 65,
+        "sale": 490,
+        "import": 30,
+        "local": 80
+      },
+      "image": null,
+      "sales": null
+    },
+    {
+      "id": "20261211-18",
+      "category": "Аксессуары",
+      "name": "Подвесной дорожный несессер",
+      "query_cn": "挂式洗漱包",
+      "scenario": {
+        "buy": 180,
+        "sale": 1040,
+        "import": 65,
+        "local": 110
+      },
+      "image": null,
+      "sales": null
+    }
+  ]
+}
