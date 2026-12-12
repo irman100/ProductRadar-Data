@@ -19,6 +19,7 @@ const fixture={id:"test",name:"TEST ONLY",model:"TEST",variant_key:variant,check
 const ok=evaluate(fixture,policy,day);
 assert.equal(ok.status,"approved");assert.equal(ok.market.min_price_rub,4000);assert.equal(ok.market.median_price_rub,4200);assert.equal(ok.market.max_price_rub,4300);assert.equal(ok.market.target_price_rub,3920);assert.equal(ok.economics.net_profit_per_unit_rub,1736);assert.equal(ok.economics.goods_and_import_batch_rub,24000);
 const onePlatform=structuredClone(fixture);onePlatform.ru.offers=onePlatform.ru.offers.slice(0,1);assert.equal(evaluate(onePlatform,policy,day).market.target_price_rub,null);
+const aliases=structuredClone(fixture);["Ozon.ru","OZON","Ozon"].forEach((name,i)=>aliases.ru.offers[i].platform=name);assert.equal(evaluate(aliases,policy,day).market.platform_count,1);
 const twoPlatforms=structuredClone(fixture);twoPlatforms.ru.offers=twoPlatforms.ru.offers.slice(0,2);const twoResult=evaluate(twoPlatforms,policy,day);assert.equal(twoResult.market.median_price_rub,4100);assert.equal(twoResult.market.target_price_rub,3920);
 const priceOutlier=structuredClone(fixture);priceOutlier.ru.offers[0].price_rub=100;assert.equal(evaluate(priceOutlier,policy,day).market.price_anomaly,true);assert.notEqual(evaluate(priceOutlier,policy,day).status,"approved");
 const mutations=[
