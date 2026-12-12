@@ -178,7 +178,8 @@ const searchLinks=(name,cn=name)=>add(el("div","quicklinks"),link("https://www.o
 const fields=[["buy","Закупка в Китае, ₽/шт.","",0],["sale","Целевая цена продажи, ₽/шт.","",0],["import","Ввоз до склада РФ, ₽/шт.","",0],["local","Логистика РФ и упаковка, ₽/шт.","",0],["budget","Бюджет партии, ₽",30000,5000,300000],["commission","Комиссия маркетплейса, %","",0,100],["ads","Реклама, %","",0,100],["tax","Налог с выручки, %","",0,100],["reserve","Возвраты/брак, %","",0,100],["other","Прочие расходы, ₽/шт.","",0]];
 function calculate(){
  const v={},missing=[];
- for(const [id,label,initial,min,max] of fields){const input=by("calc-"+id);v[id]=input.value===""?NaN:input.valueAsNumber;if(!Number.isFinite(v[id])||v[id]<min||(max!=null&&v[id]>max)){if(id!=="budget")missing.push(label);}}
+ for(const [id,label,initial,min,max] of fields){const input=by("calc-"+id);v[id]=input.value===""?NaN:input.valueAsNumber;if(!Number.isFinite(v[id])||v[id]<min||(max!=null&&v[id]>max)){missing.push(label);}}
+ if(v.buy<=0||v.sale<=0)missing.push("Положительная закупочная и продажная цена");
  if(missing.length){by("calc-result").replaceChildren();by("calc-note").textContent="Заполните исходные цены и расходы вручную либо подставьте подтверждённые данные товара. Неизвестные затраты нельзя считать нулевыми.";return;}
  const rate=(v.commission+v.ads+v.tax+v.reserve)/100,cost=v.buy+v.import,fixed=cost+v.local+v.other,profit=v.sale*(1-rate)-fixed,qty=cost>0?Math.floor(v.budget/cost):0,breakEven=rate<1?fixed/(1-rate):null,maxBuy=v.sale*(1-rate-POLICY.target_net_margin_pct/100)-v.import-v.local-v.other;
  by("calc-result").replaceChildren(cell("Прибыль / шт.",fmt(profit),"Расчётный сценарий"),cell("Чистая маржа",(profit/v.sale*100).toFixed(1)+"%","От целевой цены"),cell("Размер партии",cost>0?qty+" шт.":"—","Бюджет на товар и ввоз"),cell("Прибыль партии",cost>0?fmt(qty*profit):"—","При полной реализации"),cell("Безубыточная цена",breakEven!==null?fmt(breakEven):"—","Минимум для покрытия затрат"),cell("Максимальная закупка",fmt(maxBuy),"При целевой марже 15%"));
@@ -234,7 +235,7 @@ async function loadWatch(path){
 }
 async function loadWatchIndex(){try{const d=await reportJSON("watch-index.json");const reports=d.reports.filter(x=>/^watch-\d{4}-\d{2}-\d{2}\.json$/.test(x.path)).sort((a,b)=>b.date.localeCompare(a.date));if(!reports.length)throw Error("Нет выпусков");const select=by("watch-report"),old=select.value;select.replaceChildren(...reports.map(x=>{const o=el("option",null,x.date);o.value=x.path;return o;}));if(reports.some(x=>x.path===old))select.value=old;select.onchange=()=>loadWatch(select.value);await loadWatch(select.value);}catch(e){by("watch-status").textContent="Не удалось загрузить список выпусков: "+e.message;}}
 let busy=false;
-async function load(){await loadWatchIndex();by("status").textContent="Подборка и фотографии загружены из версионируемых данных. Продажи SKU пока не подтверждены."; }
+async function load(){await loadWatchIndex();by("status").textContent="Список загружен. Цены, продажи и прибыль отображаются только при наличии проверяемых доказательств."; }
 by("refresh").addEventListener("click",load);load();
 })();
 </script></body></html>
