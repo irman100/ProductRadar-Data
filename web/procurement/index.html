@@ -49,6 +49,7 @@ if(typeof module!=='undefined')module.exports={evaluate};
 
 (function dashboard(){
 "use strict";
+if("serviceWorker" in navigator){navigator.serviceWorker.getRegistrations().then(registrations=>registrations.forEach(registration=>registration.unregister())).catch(()=>{});}
 const by=id=>document.getElementById(id);
 const fmt=n=>typeof n==="number"&&Number.isFinite(n)?Math.round(n).toLocaleString("ru-RU")+" ₽":"Не подтверждено";
 const el=(tag,cls,txt)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(txt!==undefined)a.textContent=String(txt);return a};
