@@ -43,7 +43,7 @@ function evaluate(record, policy, asOf) {
   if(market.price_anomaly)reasons.push("Минимальная цена аномально ниже медианы: проверить комплект, продавца и ошибку цены");
   if(!market.platform_count)reasons.push("Нет подтверждённых рыночных предложений; цена продажи неизвестна");
   const sales=r.sales||{};
-  const periodSalesValid=sales.verified===true&&sales.metric_type==="units_sold_period"&&finite(sales.units_sold)&&sales.units_sold>=0&&[7,30,90].includes(sales.period_days)&&sales.variant_key===variant&&validUrl(sales.source_url)&&fresh(sales.observed_at)&&typeof sales.platform==="string"&&sales.platform.trim();
+  const periodSalesValid=sales.verified===true&&sales.metric_type==="units_sold_period"&&Number.isInteger(sales.units_sold)&&sales.units_sold>=0&&[7,30,90].includes(sales.period_days)&&sales.variant_key===variant&&validUrl(sales.source_url)&&fresh(sales.observed_at)&&typeof sales.platform==="string"&&sales.platform.trim();
   if(!periodSalesValid)reasons.push("Нет подтверждённых продаж точного SKU за период 7 / 30 / 90 дней; отзывы и накопительные счётчики не подходят");
   else if(sales.units_sold===0)reasons.push("За подтверждённый период продаж не было");
   if(!validUrl(r.image_url)||r.image_status!=="exact_photo_verified"||!validUrl(c.image_url)||c.image_status!=="exact_photo_verified")reasons.push("Нет проверенных фотографий точного варианта на российской и китайской стороне");
