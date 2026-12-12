@@ -193,6 +193,19 @@ function selectWatch(i){
  for(const [k,v] of Object.entries(values))by("calc-"+k).value=v===""?"":String(v);by("calc-budget").value=30000;by("calc-product").value=String(i);calculate();
 }
 function buttonToCalculator(i){const b=el("button","secondary","Оценить в калькуляторе");b.type="button";b.onclick=()=>{selectWatch(i);by("calculator").scrollIntoView({block:"start"});};return b;}
+function observedPanel(item){
+ const rows=Array.isArray(item.observations)?item.observations:[],panel=el("div","cell");
+ add(panel,el("strong",null,"Рыночные наблюдения"));
+ if(!rows.length){add(panel,el("small",null,"Пока не найдено наблюдений по этому товару."));return panel;}
+ for(const o of rows){if(!safe(o.url))continue;const line=el("div");
+ add(line,link(o.url,o.platform+" · "+o.label,"source"));
+ if(Number.isFinite(o.price_rub))add(line,el("strong",null,fmt(o.price_rub)),el("small",null,o.price_condition||"Условия цены не установлены"));
+ if(o.metric_type==="cumulative_purchases"&&o.purchases_display)add(line,el("small",null,o.purchases_display+" купили · накопительный счётчик, период неизвестен"));
+ add(line,el("small",null,"Проверка источника: "+o.checked_at+" · индекс: "+o.index_age+" · "+(o.scope==="category_tile_not_exact_sku"?"плитка категории":"аналог, точный SKU не сверён")));
+ add(panel,line);}
+ add(panel,el("small",null,"Не используется для подтверждённой целевой цены или автоматического расчёта прибыли."));
+ return panel;
+}
 function renderWatchCards(){
  by("watch-grid").replaceChildren();const today=new Date().toISOString().slice(0,10);
  for(const [i,item] of watch.entries()){
@@ -202,7 +215,7 @@ function renderWatchCards(){
   const prices=el("div","pair");
   add(prices,cell("Минимальная цена",x.market.min_price_rub!==null?fmt(x.market.min_price_rub):"Не подтверждена","По точному SKU"),cell("Медианная цена",x.market.median_price_rub!==null?fmt(x.market.median_price_rub):"Не подтверждена","По площадкам"));
   add(prices,cell("Целевая цена",x.market.target_price_rub!==null?fmt(x.market.target_price_rub):"Не рассчитывается","Минимальная цена минус 2%"),cell("Максимальная цена",x.market.max_price_rub!==null?fmt(x.market.max_price_rub):"Не подтверждена","По площадкам"),cell("Продажи за период",x.sales?x.sales.units_sold+" шт. / "+x.sales.period_days+" дней":"Не подтверждены","Не отзывы и не накопительный счётчик"));
-  add(card,prices);
+  add(card,prices,observedPanel(item));
   const links=el("div");for(const p of x.market.platforms)add(links,link(p.url,p.platform+" · "+fmt(p.price_rub),"source"));if(!x.market.platform_count)add(links,el("small",null,"Нет сопоставимых предложений с подтверждённым наличием."));
   add(card,links,el("small",null,item.china?.quote_verified===true?"Проверенная котировка поставщика: "+fmt(item.china.unit_rub):"Закупочная цена и котировка поставщика не подтверждены"));
   if(x.reasons.length){const details=el("details");add(details,el("summary",null,"Что ещё нужно проверить ("+x.reasons.length+")"));for(const reason of x.reasons)add(details,el("small",null,"• "+reason));add(card,details);}
@@ -211,8 +224,8 @@ function renderWatchCards(){
  const pricesCount=watch.filter(x=>evaluate(x,POLICY,today).market.platform_count>=POLICY.minimum_marketplaces).length;
  const salesCount=watch.filter(x=>evaluate(x,POLICY,today).sales!==null).length;
  const approvedCount=watch.filter(x=>evaluate(x,POLICY,today).status==="approved").length;
- by("stats").replaceChildren(...[[watch.length,"Товаров в списке"],[pricesCount,"Сопоставимых цен"],[salesCount,"Продажи за период подтверждены"],[approvedCount,"Готовы к закупке"]].map(([n,l])=>add(el("div","stat"),el("strong",null,n),el("small",null,l))));
- by("watch-status").textContent="Показаны только доказанные цены и продажи. Пустые показатели означают отсутствие подтверждений, а не нулевые значения.";
+ by("stats").replaceChildren(...[[watch.length,"Товаров в списке"],[watch.filter(i=>i.observations?.length).length,"Товаров с наблюдениями"],[pricesCount,"Подтверждённых сравнений цен"],[salesCount,"Продажи за период подтверждены"],[approvedCount,"Готовы к закупке"]].map(([n,l])=>add(el("div","stat"),el("strong",null,n),el("small",null,l))));
+ by("watch-status").textContent="Наблюдения показаны отдельно от подтверждённых цен и продаж. Отсутствие подтверждения не означает нулевой спрос.";
 }
 function initCalculator(){
  if(!by("calc-fields").children.length)for(const [id,label,initial,min,max] of fields){const input=el("input");input.id="calc-"+id;input.type="number";input.min=min;if(max!=null)input.max=max;input.step="any";input.value=initial===""?"":initial;input.addEventListener("input",calculate);add(by("calc-fields"),add(el("label",null,label),input));}
