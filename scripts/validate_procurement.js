@@ -22,7 +22,7 @@ const mutations=[
  r=>r.economics.import_per_unit_rub=null,
  r=>r.economics.commission_pct=100,
  r=>r.ru.offers.forEach(o=>o.platform="Ozon"),
- r=>r.ru.offers[0].price_type="coupon_price",
+ r=>r.ru.offers.forEach(o=>o.price_type="coupon_price"),
  r=>r.china.variant_key="wrong",
  r=>r.ru.sales.metric_type="reviews",
  r=>r.ru.sales.period_days=14,
@@ -31,9 +31,9 @@ const mutations=[
  r=>r.china.unit_rub=3500,
  r=>r.china.image_url=null,
  r=>r.china.quote_quantity=1000,
- r=>r.ru.offers[0].observed_at="2000-01-01",
- r=>r.ru.offers[0].in_stock=false,
- r=>r.ru.offers[0].variant_key="different"
+ r=>r.ru.offers.forEach(o=>o.observed_at="2000-01-01"),
+ r=>r.ru.offers.forEach(o=>o.in_stock=false),
+ r=>r.ru.offers.forEach(o=>o.variant_key="different")
 ];
 for(const mutate of mutations){const copy=structuredClone(fixture);mutate(copy);assert.notEqual(evaluate(copy,policy,day).status,"approved");}
 const anomalous=structuredClone(fixture);anomalous.ru.offers[0].price_rub=100;assert.equal(evaluate(anomalous,policy,day).market.price_anomaly,true);assert.notEqual(evaluate(anomalous,policy,day).status,"approved");
