@@ -19,12 +19,14 @@ const fixture={id:"test",name:"TEST ONLY",model:"TEST",variant_key:variant,check
 const ok=evaluate(fixture,policy,day);
 assert.equal(ok.status,"approved");assert.equal(ok.market.min_price_rub,4000);assert.equal(ok.market.median_price_rub,4200);assert.equal(ok.market.max_price_rub,4300);assert.equal(ok.market.target_price_rub,3920);assert.equal(ok.economics.net_profit_per_unit_rub,1736);assert.equal(ok.economics.goods_and_import_batch_rub,24000);
 const mutations=[
- r=>r.economics.import_per_unit_rub=null,\n r=>r.economics.commission_pct=100,
+ r=>r.economics.import_per_unit_rub=null,
+ r=>r.economics.commission_pct=100,
  r=>r.ru.offers[1].platform="Ozon",
  r=>r.ru.offers[0].price_type="coupon_price",
  r=>r.china.variant_key="wrong",
  r=>r.ru.sales.metric_type="reviews",
- r=>r.ru.sales.period_days=14,\n r=>r.ru.sales.units_sold=0,
+ r=>r.ru.sales.period_days=14,
+ r=>r.ru.sales.units_sold=0,
  r=>r.china.quote_valid_until="2000-01-01",
  r=>r.china.unit_rub=3500,
  r=>r.china.image_url=null,
