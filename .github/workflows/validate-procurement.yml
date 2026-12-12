@@ -6,6 +6,8 @@ on:
       - 'data/reports/watch-*.json'
       - 'scripts/procurement_gate.js'
       - 'scripts/validate_procurement.js'
+      - 'scripts/install_procurement.py'
+      - 'scripts/install_practical_preview.py'
       - 'web/procurement/index.html'
       - 'README.md'
       - '.github/workflows/validate-procurement.yml'
@@ -30,3 +32,8 @@ jobs:
           node-version: '22'
       - name: Validate exact-SKU prices, period sales and economics
         run: node scripts/validate_procurement.js
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check installer syntax
+        run: python -m py_compile scripts/install_procurement.py scripts/install_practical_preview.py
