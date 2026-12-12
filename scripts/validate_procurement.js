@@ -21,7 +21,7 @@ assert.equal(ok.status,"approved");assert.equal(ok.market.min_price_rub,4000);as
 const mutations=[
  r=>r.economics.import_per_unit_rub=null,
  r=>r.economics.commission_pct=100,
- r=>r.ru.offers[1].platform="Ozon",
+ r=>r.ru.offers.forEach(o=>o.platform="Ozon"),
  r=>r.ru.offers[0].price_type="coupon_price",
  r=>r.china.variant_key="wrong",
  r=>r.ru.sales.metric_type="reviews",
