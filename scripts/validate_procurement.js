@@ -15,16 +15,16 @@ const report=JSON.parse(read("data/reports/watch-2026-12-11.json"));
 assert.equal(report.schema_version,"2.0");assert.ok(Array.isArray(report.items));
 for(const item of report.items){assert.ok(item.ru&&Array.isArray(item.ru.offers));assert.equal(item.ru.offers.length,0);assert.equal(item.ru.sales,null);assert.equal(item.china.quote_verified,false);assert.equal(item.economics.verified,false);assert.ok(!("scenario" in item),"Speculative scenario prices must not be published");assert.equal(evaluate(item,policy,day).market.target_price_rub,null);}
 const url="https://example.com/product/1",variant="fixture-exact-sku";
-const fixture={id:"test",name:"TEST ONLY",model:"TEST",variant_key:variant,checked_at:day,review_status:"verified",ru:{url,image_url:url,image_status:"exact_photo_verified",availability_verified:true,sales:{metric_type:"units_sold_period",units_sold:250,period_days:30,platform:"Ozon",variant_key:variant,source_url:url,verified:true,observed_at:day},offers:["Ozon","Wildberries","Yandex Market"].map((platform,i)=>({platform,url:url+"?p="+i,price_rub:[4000,4200,4300][i],currency:"RUB",price_type:"public_unconditional_retail_offer",in_stock:true,match_confidence:"exact_sku",variant_key:variant,observed_at:day}))},china:{url,image_url:url,image_status:"exact_photo_verified",variant_key:variant,match_verified:true,match_source_url:url,unit_rub:1000,moq:20,quote_quantity:20,quote_verified:true,quote_date:day,quote_valid_until:day,quote_source_url:url,supplier_verified:true},economics:{verified:true,checked_at:day,source_urls:[url],import_per_unit_rub:200,sales_fixed_per_unit_rub:100,sales_pct:20,taxes_per_unit_rub:100,other_per_unit_rub:100}};
+const fixture={id:"test",name:"TEST ONLY",model:"TEST",variant_key:variant,checked_at:day,review_status:"verified",ru:{url,image_url:url,image_status:"exact_photo_verified",availability_verified:true,sales:{metric_type:"units_sold_period",units_sold:250,period_days:30,platform:"Ozon",variant_key:variant,source_url:url,verified:true,observed_at:day},offers:["Ozon","Wildberries","Yandex Market"].map((platform,i)=>({platform,url:url+"?p="+i,price_rub:[4000,4200,4300][i],currency:"RUB",price_type:"public_unconditional_retail_offer",in_stock:true,match_confidence:"exact_sku",variant_key:variant,observed_at:day}))},china:{url,image_url:url,image_status:"exact_photo_verified",variant_key:variant,match_verified:true,match_source_url:url,unit_rub:1000,moq:20,quote_quantity:20,quote_verified:true,quote_date:day,quote_valid_until:day,quote_source_url:url,supplier_verified:true},economics:{verified:true,checked_at:day,source_urls:[url],import_per_unit_rub:200,sales_fixed_per_unit_rub:100,commission_pct:10,advertising_pct:3,tax_pct:6,returns_pct:1,other_per_unit_rub:100}};
 const ok=evaluate(fixture,policy,day);
-assert.equal(ok.status,"approved");assert.equal(ok.market.min_price_rub,4000);assert.equal(ok.market.median_price_rub,4200);assert.equal(ok.market.max_price_rub,4300);assert.equal(ok.market.target_price_rub,3920);assert.equal(ok.economics.net_profit_per_unit_rub,1636);assert.equal(ok.economics.goods_and_import_batch_rub,24000);
+assert.equal(ok.status,"approved");assert.equal(ok.market.min_price_rub,4000);assert.equal(ok.market.median_price_rub,4200);assert.equal(ok.market.max_price_rub,4300);assert.equal(ok.market.target_price_rub,3920);assert.equal(ok.economics.net_profit_per_unit_rub,1736);assert.equal(ok.economics.goods_and_import_batch_rub,24000);
 const mutations=[
- r=>r.economics.import_per_unit_rub=null,
+ r=>r.economics.import_per_unit_rub=null,\n r=>r.economics.commission_pct=100,
  r=>r.ru.offers[1].platform="Ozon",
  r=>r.ru.offers[0].price_type="coupon_price",
  r=>r.china.variant_key="wrong",
  r=>r.ru.sales.metric_type="reviews",
- r=>r.ru.sales.period_days=14,
+ r=>r.ru.sales.period_days=14,\n r=>r.ru.sales.units_sold=0,
  r=>r.china.quote_valid_until="2000-01-01",
  r=>r.china.unit_rub=3500,
  r=>r.china.image_url=null,
