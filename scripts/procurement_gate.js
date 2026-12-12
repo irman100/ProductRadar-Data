@@ -8,7 +8,7 @@ function evaluate(record, policy, asOf) {
   const round=v=>Math.round((v+Number.EPSILON)*100)/100;
   const median=values=>{const a=[...values].sort((x,y)=>x-y),n=a.length;return n?(n%2?a[(n-1)/2]:(a[n/2-1]+a[n/2])/2):null;};
   const reasons=[], warnings=[], variant=typeof record.variant_key==="string"?record.variant_key.trim():"";
-  const platformKey=v=>{const s=String(v||"").trim().toLowerCase();if(s.includes("ozon"))return "ozon";if(s==="wb"||s.includes("wildberries"))return "wildberries";if(s.includes("yandex")||s.includes("яндекс"))return "yandex_market";return s.replace(/\\s+/g," ");};
+  const platformKey=v=>{const s=String(v||"").trim().toLowerCase();if(s.includes("ozon"))return "ozon";if(s==="wb"||s.includes("wildberries"))return "wildberries";if(s.includes("yandex")||s.includes("яндекс"))return "yandex_market";return s.replace(/\s+/g," ");};
   const rawOffers=Array.isArray(r.offers)?r.offers:[];
   const validOffers=rawOffers.filter(o=>o&&validUrl(o.url)&&positive(o.price_rub)&&o.currency==="RUB"&&o.price_type==="public_unconditional_retail_offer"&&o.in_stock===true&&o.match_confidence==="exact_sku"&&variant&&o.variant_key===variant&&fresh(o.observed_at)&&typeof o.platform==="string"&&o.platform.trim());
   const platformMap=new Map();
