@@ -14,8 +14,8 @@ function evaluate(record, policy, asOf) {
   for(const o of validOffers){const key=o.platform.trim().toLowerCase();const current=platformMap.get(key);if(!current||o.price_rub<current.price_rub)platformMap.set(key,o);}
   const platformOffers=[...platformMap.values()].sort((a,b)=>a.price_rub-b.price_rub);
   const prices=platformOffers.map(o=>o.price_rub);
-  const minPrice=prices.length?prices[0]:null, medianPrice=median(prices), maxPrice=prices.length?prices[prices.length-1]:null;
-  const targetPrice=positive(minPrice)?round(minPrice*(1-(p.target_undercut_pct||0)/100)):null;
+  const minPrice=prices.length?prices[0]:null, medianPrice=prices.length>=p.minimum_marketplaces?median(prices):null, maxPrice=prices.length?prices[prices.length-1]:null;
+  const targetPrice=platformOffers.length>=p.minimum_marketplaces&&positive(minPrice)?round(minPrice*(1-(p.target_undercut_pct||0)/100)):null;
   const market={offers_count:validOffers.length,platform_count:platformOffers.length,platforms:platformOffers.map(o=>({platform:o.platform,price_rub:o.price_rub,url:o.url,observed_at:o.observed_at})),min_price_rub:minPrice,median_price_rub:medianPrice,max_price_rub:maxPrice,target_price_rub:targetPrice,price_anomaly:positive(minPrice)&&positive(medianPrice)&&minPrice<medianPrice*(p.minimum_to_median_ratio||0.7)};
   if(!variant)reasons.push("Не задан идентификатор точного SKU / варианта");
   if(!fresh(record.checked_at))reasons.push("Исследование товара устарело");
@@ -24,17 +24,18 @@ function evaluate(record, policy, asOf) {
   if(market.price_anomaly)reasons.push("Минимальная цена аномально ниже медианы: проверить комплект, продавца и ошибку цены");
   if(!market.platform_count)reasons.push("Нет подтверждённых рыночных предложений; цена продажи неизвестна");
   const sales=r.sales||{};
-  const periodSalesValid=sales.verified===true&&sales.metric_type==="units_sold_period"&&positive(sales.units_sold)&&[7,30,90].includes(sales.period_days)&&sales.variant_key===variant&&validUrl(sales.source_url)&&fresh(sales.observed_at)&&typeof sales.platform==="string"&&sales.platform.trim();
+  const periodSalesValid=sales.verified===true&&sales.metric_type==="units_sold_period"&&finite(sales.units_sold)&&sales.units_sold>=0&&[7,30,90].includes(sales.period_days)&&sales.variant_key===variant&&validUrl(sales.source_url)&&fresh(sales.observed_at)&&typeof sales.platform==="string"&&sales.platform.trim();
   if(!periodSalesValid)reasons.push("Нет подтверждённых продаж точного SKU за период 7 / 30 / 90 дней; отзывы и накопительные счётчики не подходят");
+  else if(sales.units_sold===0)reasons.push("За подтверждённый период продаж не было");
   if(!validUrl(r.image_url)||r.image_status!=="exact_photo_verified"||!validUrl(c.image_url)||c.image_status!=="exact_photo_verified")reasons.push("Нет проверенных фотографий точного варианта на российской и китайской стороне");
   if(!validUrl(r.url)||!validUrl(c.url)||!validUrl(c.quote_source_url)||!validUrl(c.match_source_url)||!positive(c.unit_rub)||!Number.isInteger(c.moq)||c.moq<1||c.variant_key!==variant||c.match_verified!==true||c.quote_verified!==true||!fresh(c.quote_date)||!Number.isFinite(day(c.quote_valid_until))||day(c.quote_valid_until)<day(asOf)||c.supplier_verified!==true||!Number.isInteger(c.quote_quantity)||c.quote_quantity<c.moq)reasons.push("Нет точного и действующего предложения поставщика с проверенной комплектацией, MOQ и объёмом партии");
-  const costKeys=["import_per_unit_rub","sales_fixed_per_unit_rub","sales_pct","taxes_per_unit_rub","other_per_unit_rub"];
-  const costs=e.verified===true&&fresh(e.checked_at)&&Array.isArray(e.source_urls)&&e.source_urls.length>0&&e.source_urls.every(validUrl)&&costKeys.every(k=>finite(e[k])&&e[k]>=0)&&e.sales_pct<100;
+  const costKeys=["import_per_unit_rub","sales_fixed_per_unit_rub","other_per_unit_rub","commission_pct","advertising_pct","tax_pct","returns_pct"];
+  const costs=e.verified===true&&fresh(e.checked_at)&&Array.isArray(e.source_urls)&&e.source_urls.length>0&&e.source_urls.every(validUrl)&&costKeys.every(k=>finite(e[k])&&e[k]>=0&&(!k.endsWith("_pct")||e[k]<=100))&&(e.commission_pct+e.advertising_pct+e.tax_pct+e.returns_pct)<100;
   if(!costs)reasons.push("Полная себестоимость, комиссии, логистика, реклама, налоги и возвраты не подтверждены");
   let economics=null;
   if(costs&&positive(c.unit_rub)&&positive(targetPrice)&&Number.isInteger(c.quote_quantity)){
-    const deductions=e.sales_pct/100;
-    const profit=round(targetPrice*(1-deductions)-c.unit_rub-e.import_per_unit_rub-e.sales_fixed_per_unit_rub-e.taxes_per_unit_rub-e.other_per_unit_rub);
+    const deductions=(e.commission_pct+e.advertising_pct+e.tax_pct+e.returns_pct)/100;
+    const profit=round(targetPrice*(1-deductions)-c.unit_rub-e.import_per_unit_rub-e.sales_fixed_per_unit_rub-e.other_per_unit_rub);
     const margin=round(profit/targetPrice*100);
     const batch=round((c.unit_rub+e.import_per_unit_rub)*c.quote_quantity);
     economics={target_price_rub:targetPrice,net_profit_per_unit_rub:profit,net_margin_pct:margin,goods_and_import_batch_rub:batch,quantity:c.quote_quantity};
