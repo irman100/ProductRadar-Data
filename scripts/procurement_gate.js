@@ -43,7 +43,7 @@ function evaluate(record, policy, asOf) {
     if(batch<p.budget_min_rub||batch>p.budget_max_rub)reasons.push("Стоимость проверенной партии вне бюджета 5 000–300 000 ₽");
   }
   if(String(record.review_status||"").startsWith("reject"))reasons.push("Товар отклонён исследователем");
-  const demandReady=periodSalesValid&&market.platform_count>=p.minimum_marketplaces&&!market.price_anomaly;
+  const demandReady=periodSalesValid&&sales.units_sold>0&&market.platform_count>=p.minimum_marketplaces&&!market.price_anomaly;
   const supplierReady=c.match_verified===true&&c.variant_key===variant&&validUrl(c.url);
   const candidate=demandReady&&supplierReady&&!reasons.some(x=>x.includes("устарело")||x.includes("аномально")||x.includes("отклонён"));
   const approved=reasons.length===0&&economics!==null;
