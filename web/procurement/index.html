@@ -228,7 +228,7 @@ let reportSequence=0;
 async function loadWatch(path){
  const seq=++reportSequence;by("watch-status").textContent="Загружаем исследование…";
  try{
-  if(!/^watch-\\d{4}-\\d{2}-\\d{2}\\.json$/.test(path))throw Error("Некорректный путь");
+  if(!/^watch-\d{4}-\d{2}-\d{2}\.json$/.test(path))throw Error("Некорректный путь");
   const d=await reportJSON(path);if(seq!==reportSequence)return;
   if(d.schema_version!=="2.0"||d.status!=="watch_only"||!Array.isArray(d.items)||new Set(d.items.map(x=>x.id)).size!==d.items.length||d.items.some(x=>!x.id||!x.name||!x.category||!x.ru||!Array.isArray(x.ru.offers)||!x.china||!x.economics))throw Error("Структура отчёта не соответствует схеме оценки 2.0");
   watch=d.items;initCalculator();
