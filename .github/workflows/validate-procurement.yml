@@ -17,6 +17,9 @@ on:
       - 'data/reports/watch-*.json'
       - 'scripts/procurement_gate.js'
       - 'scripts/validate_procurement.js'
+      - 'scripts/install_procurement.py'
+      - 'scripts/install_practical_preview.py'
+      - 'README.md'
       - 'web/procurement/index.html'
       - '.github/workflows/validate-procurement.yml'
   workflow_dispatch:
