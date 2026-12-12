@@ -1,0 +1,31 @@
+name: Validate Product Radar procurement economics
+on:
+  push:
+    paths:
+      - 'data/procurement/evidence.json'
+      - 'data/reports/watch-*.json'
+      - 'scripts/procurement_gate.js'
+      - 'scripts/validate_procurement.js'
+      - 'web/procurement/index.html'
+      - '.github/workflows/validate-procurement.yml'
+  pull_request:
+    paths:
+      - 'data/procurement/evidence.json'
+      - 'data/reports/watch-*.json'
+      - 'scripts/procurement_gate.js'
+      - 'scripts/validate_procurement.js'
+      - 'web/procurement/index.html'
+      - '.github/workflows/validate-procurement.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate exact-SKU prices, period sales and economics
+        run: node scripts/validate_procurement.js
