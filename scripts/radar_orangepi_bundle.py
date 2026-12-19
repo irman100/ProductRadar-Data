@@ -158,7 +158,8 @@ def release_files(repo, commit, page, require_profit=False):
         html = legacy.single(html, "</head>", '<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg"></head>')
     release_label = (f'<p id="radar-release-version" style="padding:.5rem 1rem;margin:0;font:small system-ui;overflow-wrap:anywhere">'
                      f'Релиз Product Radar от {dated} · <code>{commit}</code></p>')
-    html = legacy.single(html, "</body>", release_label + MIGRATION + "</body>")
+    html = legacy.single(html, "</header>", "</header>" + release_label)
+    html = legacy.single(html, "</body>", MIGRATION + "</body>")
     payload = {"index.html": html.encode("utf-8"), "manifest.webmanifest": json_bytes(manifest), "sw.js": SW}
     payload.update({icon[2:]: raw["docs/" + icon[2:]] for icon in icons})
     payload.update({f"radar-releases/{commit}/{name}": raw[f"docs/assets/{name}"] for name in names})

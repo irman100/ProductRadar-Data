@@ -110,7 +110,10 @@ class BundleTests(unittest.TestCase):
         self.assertIn(f"./radar-releases/{self.head}/radar-research.js".encode(),files["index.html"])
         self.assertIn(b"./catalog-archive.html",files["index.html"])
         self.assertNotIn(b"serviceWorker.register",files["index.html"])
-        self.assertNotIn(b"fetch(",files["index.html"].split(b"radar-release-version")[1])
+        version = files["index.html"].split(b"radar-release-version",1)[1].split(b"</p>",1)[0]
+        self.assertNotIn(b"fetch(",version)
+        migration = files["index.html"].split(b"/* Update only a known existing worker.",1)[1]
+        self.assertNotIn(b"fetch(",migration)
         self.assertIn(b"self.registration.unregister()",files["sw.js"])
         self.assertIn(b"product-radar-shell-v4",files["sw.js"])
         self.assertIn(b"navigator.serviceWorker.getRegistration(radarOldScope)",files["index.html"])

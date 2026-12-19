@@ -66,6 +66,8 @@ async function examine(page,dir,view,screenshot){
   await page.goto(localOrigin+'/',{waitUntil:'networkidle'});
   await page.locator('#radar-release-version').getByText(manifest.commit,{exact:true}).waitFor();
   assert.ok((await page.locator('#radar-release-version').innerText()).includes(manifest.commit_at.slice(0,10)));
+  const label=await page.locator('#radar-release-version').boundingBox();
+  assert.ok(label && label.y >= 0 && label.y + label.height < page.viewportSize().height, 'release stamp must be visible without scrolling');
   await page.locator('#radar-result-status').getByText(/Показано 20 из 20/).waitFor();
   const pn=page.locator('#radar-profit');
   assert.equal(await pn.locator('input[type=file]').count(),1);
