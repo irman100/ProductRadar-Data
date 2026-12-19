@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Profit Radar result v1",
+  "type": "object",
+  "required": ["schema_version", "dataset_kind", "as_of", "target_margin_pct", "results", "budgets", "notice"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "dataset_kind": {"enum": ["research_inputs", "synthetic_test"]},
+    "as_of": {"type": "string", "format": "date"},
+    "target_margin_pct": {"type": "string"},
+    "notice": {"type": "string"},
+    "results": {"type": "array", "items": {"$ref": "#/$defs/result"}},
+    "budgets": {
+      "type": "array", "minItems": 5, "maxItems": 5,
+      "items": {"$ref": "#/$defs/budget"}
+    }
+  },
+  "$defs": {
+    "money": {"type": "string", "pattern": "^-?[0-9]+\\.[0-9]{2}$"},
+    "nullableMoney": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/money"}]},
+    "state": {"enum": ["incomplete", "assumptions_present", "inputs_documented"]},
+    "scenario": {
+      "type": "object",
+      "required": ["status", "missing", "basis", "metrics"],
+      "properties": {
+        "status": {"enum": ["needs_inputs", "scenario"]},
+        "missing": {"type": "array", "items": {"type": "string"}},
+        "basis": {
+          "type": "object",
+          "required": ["confirmed", "assumptions", "fx", "assumptions_note", "full_lot_sell_through", "warnings"],
+          "properties": {
+            "confirmed": {"type": "object"},
+            "assumptions": {"type": "object"},
+            "fx": {"type": ["object", "null"]},
+            "full_lot_sell_through": {"const": true}
+          }
+        },
+        "metrics": {
+          "type": ["object", "null"],
+          "required": ["profit_per_unit_rub", "profit_lot_rub", "margin_pct", "roi_pct", "startup_capital_rub", "break_even_price_rub", "max_purchase_cny_for_target_margin"],
+          "properties": {
+            "profit_per_unit_rub": {"$ref": "#/$defs/money"},
+            "profit_lot_rub": {"$ref": "#/$defs/money"},
+            "margin_pct": {"$ref": "#/$defs/money"},
+            "roi_pct": {"$ref": "#/$defs/money"},
+            "startup_capital_rub": {"$ref": "#/$defs/money"},
+            "break_even_price_rub": {"$ref": "#/$defs/money"},
+            "max_purchase_cny_for_target_margin": {"$ref": "#/$defs/nullableMoney"}
+          }
+        }
+      },
+      "if": {"properties": {"status": {"const": "needs_inputs"}}},
+      "then": {"properties": {"metrics": {"type": "null"}}},
+      "else": {"properties": {"metrics": {"type": "object"}}}
+    },
+    "result": {
+      "type": "object",
+      "required": ["id", "name", "marketplace", "quantity", "status", "evidence_state", "scenarios", "worst_profit_lot_rub", "max_startup_capital_rub"],
+      "properties": {
+        "id": {"type": "string"},
+        "marketplace": {"enum": ["wildberries", "ozon"]},
+        "quantity": {"type": "integer"},
+        "status": {"enum": ["needs_inputs", "scenario"]},
+        "evidence_state": {"$ref": "#/$defs/state"},
+        "worst_profit_lot_rub": {"$ref": "#/$defs/nullableMoney"},
+        "max_startup_capital_rub": {"$ref": "#/$defs/nullableMoney"},
+        "scenarios": {
+          "type": "object",
+          "required": ["optimistic", "base", "pessimistic"],
+          "properties": {
+            "optimistic": {"$ref": "#/$defs/scenario"},
+            "base": {"$ref": "#/$defs/scenario"},
+            "pessimistic": {"$ref": "#/$defs/scenario"}
+          }
+        }
+      }
+    },
+    "row": {
+      "type": "object",
+      "required": ["id", "marketplace", "quantity", "evidence_state", "reason", "max_purchase_cny_budget_and_margin", "max_startup_capital_rub"],
+      "properties": {
+        "id": {"type": "string"},
+        "reason": {"type": ["string", "null"]},
+        "evidence_state": {"$ref": "#/$defs/state"},
+        "max_purchase_cny_budget_and_margin": {"$ref": "#/$defs/nullableMoney"},
+        "max_startup_capital_rub": {"$ref": "#/$defs/nullableMoney"}
+      }
+    },
+    "bucket": {"type": "array", "items": {"$ref": "#/$defs/row"}},
+    "budget": {
+      "type": "object",
+      "required": ["budget_rub", "screening", "watchlist", "over_budget", "negative_or_zero_profit", "needs_inputs"],
+      "properties": {
+        "budget_rub": {"enum": [5000, 10000, 20000, 50000, 100000]},
+        "screening": {"$ref": "#/$defs/bucket"},
+        "watchlist": {"$ref": "#/$defs/bucket"},
+        "over_budget": {"$ref": "#/$defs/bucket"},
+        "negative_or_zero_profit": {"$ref": "#/$defs/bucket"},
+        "needs_inputs": {"$ref": "#/$defs/bucket"}
+      }
+    }
+  }
+}
