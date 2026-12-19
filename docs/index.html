@@ -77,13 +77,19 @@
 .catalog-stat{display:inline-block;border-radius:10px;background:#eaf1e9;padding:8px 10px;font-size:12px;color:#365b49}
 @media(max-width:900px){.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.catalog-grid{grid-template-columns:1fr}.catalog-photo{height:220px}.catalog-shell{margin-top:15px}}
+@media(max-width:650px){.nav{padding-inline:3px;gap:0}.nav a{flex:1 1 0;min-width:0;padding:5px 2px;font-size:clamp(8px,2.4vw,11px);white-space:nowrap}.nav span{font-size:17px}}
 .catalog-modes{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0 4px}.catalog-modes button{background:#e6efe9;color:#2e6552}.catalog-modes button[aria-pressed="true"]{background:#145f4d;color:#fff}.catalog-scope{margin:10px 0;padding:12px 14px;border-left:3px solid #bc9957;background:#fff9ee;border-radius:8px;font-size:12px;color:#684f23}
-</style></head><body>
+</style><link rel="stylesheet" href="./assets/radar-research.css">
+<link rel="stylesheet" href="./assets/radar-calculator.css">
+<script defer src="./assets/radar-calculator.js"></script>
+<script defer src="./assets/radar-research.js" data-radar-assets="./assets/"></script>
+</head><body>
 <header><strong>◈ Product Radar</strong><small>Наблюдаемые покупки • Китай → Россия</small></header>
 <main>
 <section class="hero"><small>ПОДБОР ДЛЯ ИМПОРТА ИЗ КИТАЯ</small><h1>Product Radar — товары и рынок</h1><p class="hint">Исследования российского спроса, конкретные товарные карточки и поиск закупки в Китае. Отчёты содержат источники и дату; прибыльность не обещается без расчёта полной себестоимости.</p>
-<div class="actions"><button id="refresh">Загрузить свежие данные</button><a href="https://github.com/irman100/ProductRadar-Data" rel="noopener noreferrer" target="_blank">Данные и методика ↗</a></div><div id="status" role="status">Загрузка подтверждённых данных…</div>
+<div class="actions"><button id="refresh">Загрузить свежие данные</button><a href="#radar-research">Открыть исследование WB ↔ Китай</a><a href="https://github.com/irman100/ProductRadar-Data" rel="noopener noreferrer" target="_blank">Данные и методика ↗</a></div><div id="status" role="status">Загрузка подтверждённых данных…</div>
 <div class="summary"><div class="stat"><small>Категорий в статистике</small><b id="cat-count">—</b></div><div class="stat"><small>Моделей с открытыми наблюдениями</small><b id="item-count">—</b></div><div class="stat"><small>Период данных</small><b id="period" style="font-size:14px">—</b></div></div></section>
+<div id="radar-research" aria-label="Исследовательская панель Product Radar"><p class="hint">Загружаем исследование Wildberries и Alibaba…</p><noscript>Для интерактивного исследования нужен JavaScript.</noscript></div>
 <section id="catalog" class="catalog-shell" aria-labelledby="catalog-title">
 <div class="catalog-header"><div><small class="tag">ЕДИНАЯ ТОВАРНАЯ ВИТРИНА</small><h2 id="catalog-title">Товары с наблюдаемыми покупками</h2><p class="catalog-sub">Одна карточка на оригинальное предложение продавца. По умолчанию — только модели со счётчиком от 100 накопленных покупок и без повторения цветовых вариантов. Это редакционный порог отбора, а не доказательство высоких текущих продаж. Остальные товары хранятся отдельно как исследовательские предложения.</p></div><span id="catalog-count" class="catalog-stat">Загрузка каталога…</span></div>
 <div class="catalog-modes" role="group" aria-label="Уровень проверки товаров"><button type="button" id="catalog-mode-evidence" aria-pressed="true">С наблюдаемыми покупками</button><button type="button" id="catalog-mode-research" aria-pressed="false">Требуют проверки спроса</button></div>
@@ -108,7 +114,7 @@
 <div id="priority-list" class="radar-board-grid"></div>
 <div class="radar-warning">Шкала 0–10 — только приоритет исследования (спрос, логистика, требования, источники). Не прогноз продаж. Для всех позиций закупочная цена с доставкой и чистая прибыль ещё требуют проверки.</div>
 </section>
-<section id="economics" class="report">
+<section id="economics" class="report" hidden>
 <h2>Калькулятор: есть ли смысл в закупке?</h2>
 <p class="hint">Введи реальные суммы из предложения поставщика и расчёта логистики. Без этих данных сайт не должен обещать прибыль. Все значения ниже — ввод пользователя, а не подтверждённые рыночные цены.</p>
 <div class="calc-grid"><label>Цена закупки за шт., ₽<input type="number" min="0" step="1" id="calc-buy" placeholder="из 1688/Alibaba"></label><label>Доставка, пошлины и документы на шт., ₽<input type="number" min="0" step="1" id="calc-landed" placeholder="после расчёта"></label><label>Продажная цена в России, ₽<input type="number" min="0" step="1" id="calc-sell" placeholder="из карточки товара"></label><label>Комиссии, реклама и возвраты, %<input type="number" min="0" max="100" step="0.1" id="calc-fee" placeholder="введи расходы"></label></div>
@@ -139,7 +145,7 @@
 <section id="categories"><h2>Рынок по категориям</h2><p class="hint">Общий оборот онлайн-торговли по АКИТ: это контекст российского спроса, а не рейтинг товаров китайского происхождения и не прогноз прибыльности импорта.</p><div id="cat-list" class="table"></div><p class="hint" id="cat-source"></p></section>
 <section id="fashion"><h2>Статистика категории верхней одежды</h2><p class="hint">Отдельная статистика по продажам в России. Не путайте рост подкатегории с продажами конкретной куртки.</p><div id="fashion-list" class="cards"></div></section>
 <footer class="foot">Product Radar • Рынок России: АКИТ • Конкретные модели: страницы продавцов и открытые наблюдения • Фабрика, себестоимость и документы ввоза ещё не проверены.</footer>
-</main><nav class="nav"><a href="#catalog"><span>▦</span>Каталог</a><a href="#research-report"><span>◉</span>Обзор</a><a href="#categories"><span>◈</span>Рынок</a><a href="#refresh"><span>↻</span>Обновить</a></nav>
+</main><nav class="nav"><a href="#radar-research"><span>⌕</span>Исследование</a><a href="#catalog"><span>▦</span>Каталог</a><a href="#research-report"><span>◉</span>Обзор</a><a href="#categories"><span>◈</span>Рынок</a><a href="#refresh"><span>↻</span>Обновить</a></nav>
 <script>
 (()=>{'use strict';
 const BASE='https://raw.githubusercontent.com/irman100/ProductRadar-Data/main/data/verified/';

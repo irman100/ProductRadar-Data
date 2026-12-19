@@ -1,0 +1,2186 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "schema_version": 1,
+      "marketplace": "wildberries",
+      "query": "органайзер для кухни",
+      "region": "Москва",
+      "sort": "По популярности",
+      "researched_at": "2026-12-19",
+      "source_url": "https://www.wildberries.ru/catalog/0/search.aspx?search=%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B0%D0%B9%D0%B7%D0%B5%D1%80+%D0%B4%D0%BB%D1%8F+%D0%BA%D1%83%D1%85%D0%BD%D0%B8",
+      "collector": "embedded_browser",
+      "status": "ok",
+      "observations": [
+        {
+          "sku": "40827252",
+          "name": "DArHome / Полка раздвижная для кухни настольная",
+          "price_minor": 57900,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.8,
+          "rating_count": 34975,
+          "position": 1,
+          "source_url": "https://www.wildberries.ru/catalog/40827252/detail.aspx"
+        },
+        {
+          "sku": "181892945",
+          "name": "SKYPHOS / Подставка для крышек и разделочных досок металлическая",
+          "price_minor": 48800,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 448,
+          "position": 2,
+          "source_url": "https://www.wildberries.ru/catalog/181892945/detail.aspx"
+        },
+        {
+          "sku": "1209850766",
+          "name": "INHOMEKA / Органайзер для кухонных принадлежностей с крючком для тряпок",
+          "price_minor": 28500,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.7,
+          "rating_count": 208,
+          "position": 3,
+          "source_url": "https://www.wildberries.ru/catalog/1209850766/detail.aspx"
+        },
+        {
+          "sku": "343487878",
+          "name": "Органайзер держатель для кухни",
+          "price_minor": 28600,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 524,
+          "position": 4,
+          "source_url": "https://www.wildberries.ru/catalog/343487878/detail.aspx"
+        },
+        {
+          "sku": "1210316045",
+          "name": "Лоток длинный для столовых приборов раздвижной в ящик",
+          "price_minor": 94400,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 135,
+          "position": 5,
+          "source_url": "https://www.wildberries.ru/catalog/1210316045/detail.aspx"
+        },
+        {
+          "sku": "482044289",
+          "name": "OKSÍ HOME / Органайзер для зубочисток груша, серебристый",
+          "price_minor": 43900,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.8,
+          "rating_count": 170,
+          "position": 6,
+          "source_url": "https://www.wildberries.ru/catalog/482044289/detail.aspx"
+        },
+        {
+          "sku": "454919256",
+          "name": "Диспенсер держатель для пищевой пленки фольги с резаком",
+          "price_minor": 159100,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.7,
+          "rating_count": 395,
+          "position": 7,
+          "source_url": "https://www.wildberries.ru/catalog/454919256/detail.aspx"
+        },
+        {
+          "sku": "2235937152",
+          "name": "Nytta / Органайзер для пакетов",
+          "price_minor": 30500,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 70,
+          "position": 8,
+          "source_url": "https://www.wildberries.ru/catalog/2235937152/detail.aspx"
+        },
+        {
+          "sku": "1097793978",
+          "name": "Lara / Подставка для ножей и столовых приборов LR05-107 Black",
+          "price_minor": 125300,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 353,
+          "position": 9,
+          "source_url": "https://www.wildberries.ru/catalog/1097793978/detail.aspx"
+        },
+        {
+          "sku": "1939318716",
+          "name": "Conflate / Органайзер плетеный для хранения 3 отсека",
+          "price_minor": 90600,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 5.0,
+          "rating_count": 13,
+          "position": 10,
+          "source_url": "https://www.wildberries.ru/catalog/1939318716/detail.aspx"
+        },
+        {
+          "sku": "504956065",
+          "name": "Органайзер О / Дуршлаг для круп рисомойка",
+          "price_minor": 29100,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 5669,
+          "position": 11,
+          "source_url": "https://www.wildberries.ru/catalog/504956065/detail.aspx"
+        },
+        {
+          "sku": "711810773",
+          "name": "Хао-Донси / Баночки для специй 12 штук с дозатором",
+          "price_minor": 154700,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 5.0,
+          "rating_count": 152,
+          "position": 12,
+          "source_url": "https://www.wildberries.ru/catalog/711810773/detail.aspx"
+        },
+        {
+          "sku": "420634331",
+          "name": "Lara / Подставка для ножей LR05-106 White",
+          "price_minor": 67500,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 1099,
+          "position": 13,
+          "source_url": "https://www.wildberries.ru/catalog/420634331/detail.aspx"
+        },
+        {
+          "sku": "1011819323",
+          "name": "Поряд_ОК дома / Банки для сыпучих и круп набор контейнер 6 шт 1 л черные",
+          "price_minor": 58800,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 275,
+          "position": 14,
+          "source_url": "https://www.wildberries.ru/catalog/1011819323/detail.aspx"
+        },
+        {
+          "sku": "428496492",
+          "name": "Eclair Home / Набор банок для сыпучих продуктов",
+          "price_minor": 312100,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 872,
+          "position": 15,
+          "source_url": "https://www.wildberries.ru/catalog/428496492/detail.aspx"
+        },
+        {
+          "sku": "1358038241",
+          "name": "Навесной крючок для полотенец на шкаф",
+          "price_minor": 34000,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.4,
+          "rating_count": 182,
+          "position": 16,
+          "source_url": "https://www.wildberries.ru/catalog/1358038241/detail.aspx"
+        },
+        {
+          "sku": "431991869",
+          "name": "INHOMEKA / Сушилка для кухонных принадлежностей на мойку",
+          "price_minor": 38900,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.8,
+          "rating_count": 4525,
+          "position": 17,
+          "source_url": "https://www.wildberries.ru/catalog/431991869/detail.aspx"
+        },
+        {
+          "sku": "431991871",
+          "name": "INHOMEKA / Органайзер для кухни на мойку",
+          "price_minor": 37700,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 3773,
+          "position": 18,
+          "source_url": "https://www.wildberries.ru/catalog/431991871/detail.aspx"
+        },
+        {
+          "sku": "283861888",
+          "name": "ho'me / Ящик для хранения овощей на кухне, набор 3 шт по 14 л",
+          "price_minor": 141300,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 5.0,
+          "rating_count": 1603,
+          "position": 19,
+          "source_url": "https://www.wildberries.ru/catalog/283861888/detail.aspx"
+        },
+        {
+          "sku": "283861889",
+          "name": "ho'me / Ящик для хранения овощей на кухне, набор 3 шт по 14 л",
+          "price_minor": 146600,
+          "currency": "RUB",
+          "price_type": "wb_wallet",
+          "rating": 4.9,
+          "rating_count": 5785,
+          "position": 20,
+          "source_url": "https://www.wildberries.ru/catalog/283861889/detail.aspx"
+        }
+      ]
+    }
+  ],
+  "research": {
+    "schema_version": 1,
+    "researched_at": "2026-12-19",
+    "wb_observation": "2026-12-19-wildberries-f6d1bf7f812a6de0.json",
+    "market_1688_access": {
+      "state": "cloud_browser_policy_block",
+      "source_url": "https://www.1688.com/",
+      "note": "Политика облачного браузера не открыла главную. Веб-поиск не вернул прямую карточку поставщика для пробных запросов. Это ограничение сеанса, а не утверждение, что у 1688 отсутствуют предложения. Обход не предпринимался."
+    },
+    "photo_search": {
+      "state": "documented_available_in_extension_not_executed",
+      "source_url": "https://microsoftedge.microsoft.com/addons/detail/1688%E5%AE%98%E6%96%B9%E9%87%87%E8%B4%AD%E5%8A%A9%E6%89%8B/pmboidfffhijmecmhpmgpmnkjamipkdo?gl=CN&hl=zh",
+      "note": "Карточка официального расширения описывает поиск по скриншоту или загруженному изображению. Расширение не подключалось, изображения не отправлялись, бесплатность отдельных функций не проверялась."
+    },
+    "reference_fx": {
+      "CNY": {
+        "rate_rub_per_unit": 12.3702,
+        "effective_date": "2026-12-19",
+        "source_file": "data/market/cny_rub.json",
+        "source_url": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=19.12.2026"
+      },
+      "USD": {
+        "rate_rub_per_unit": 83.4458,
+        "effective_date": "2026-12-19",
+        "source_url": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=19.12.2026"
+      },
+      "EUR": {
+        "rate_rub_per_unit": 89.3788,
+        "effective_date": "2026-12-19",
+        "source_url": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=19.12.2026"
+      }
+    },
+    "reverse_examples": [
+      {
+        "state": "public_wb_card_observed",
+        "source_url": "https://www.alibaba.co.uk/product-detail/Bathroom-Kitchen-Accessories-Storage-Makeup-Sink_1601297544462.html",
+        "query_ru": "настольный металлический органайзер для мойки губки моющего тряпки перекладина",
+        "wb_sku": "507210215",
+        "wb_source_url": "https://www.wildberries.ru/catalog/507210215/detail.aspx",
+        "wb_specs": [
+          "Настольный, углеродистая сталь, съёмный кронштейн для тряпки.",
+          "Упаковка WB: 24×10×12 см, 0,4 кг."
+        ],
+        "match_status": "functional_analog",
+        "match_note": "Одно назначение и тип установки. Общая заводская модель и комплектация не подтверждены."
+      }
+    ],
+    "items": [
+      {
+        "wb_sku": "40827252",
+        "wb_position": 1,
+        "wb_source_url": "https://www.wildberries.ru/catalog/40827252/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/40827252/detail.aspx",
+        "wb_context": "Карточка WB: пластиковая полка на металлических ножках, упаковка 21×36×3 см и 0,25 кг. Китайская упаковка не подтверждена.",
+        "query_zh": "厨房桌面伸缩置物架 ABS塑料 金属脚",
+        "alternate_queries_zh": [
+          "橱柜分层架 台面 可伸缩 35厘米",
+          "厨房台面伸缩置物架 可调宽度"
+        ],
+        "query_ru": "раздвижная настольная полка для кухни",
+        "match_checks": "Проверить диапазон ширины, высоту, материал и нагрузку.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Kitchen-Rack-Extendable-Cabinet-Tiered-Storage_1601724653986.html",
+                "evidence_url": "https://www.alibaba.com/picks/shelf-for-kitchen-cupboard.html",
+                "evidence_kind": "marketplace_catalog_card",
+                "title": null,
+                "supplier_name": "Yiwu Xunqu International Trade Co., Ltd.",
+                "supplier_url": "https://ywsxunqu.en.alibaba.com",
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "functional_analog",
+                "match_note": "Похожая раздвижная настольная полка; карточка Alibaba указывает металлическую конструкцию, пластик и габариты WB не подтверждены.",
+                "specifications": [
+                  "Раздвижная металлическая кухонная полка настольного типа."
+                ],
+                "moq": 20,
+                "moq_unit": "piece",
+                "price_evidence": "marketplace_catalog_card",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 2.76,
+                    "price_max": 3.41
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "181892945",
+        "wb_position": 2,
+        "wb_source_url": "https://www.wildberries.ru/catalog/181892945/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/181892945/detail.aspx",
+        "wb_context": "Точный вариант SKYPHOS не подтверждён.",
+        "query_zh": "厨房砧板锅盖金属收纳架 台面",
+        "alternate_queries_zh": [
+          "锅盖切菜板置物架 不锈钢",
+          "厨房锅盖砧板收纳架 金属 多槽"
+        ],
+        "query_ru": "металлическая подставка для крышек и разделочных досок",
+        "match_checks": "Сверить число и ширину пазов, габариты, металл, покрытие.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.co.uk/product-detail/Stainless-Steel-Expandable-Pot-Lid-Organizer_1601782023277.html",
+                "evidence_url": "https://www.alibaba.co.uk/product-detail/Stainless-Steel-Expandable-Pot-Lid-Organizer_1601782023277.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "EGO Sourcing Hangzhou Co., Ltd.",
+                "supplier_url": "https://egosourcing.m.en.alibaba.com",
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "functional_analog",
+                "match_note": "Та же функция хранения крышек, но 7 перегородок и выдвижная конструкция не подтверждены у WB; хранение досок в оффере не гарантировано.",
+                "specifications": [
+                  "Модель EG-SNJ-402, металл, 7 перегородок, размер товара 30–56×22×15 см."
+                ],
+                "moq": 100,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 100,
+                    "quantity_max": 499,
+                    "price_min": 3.42,
+                    "price_max": 3.42
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 500,
+                    "quantity_max": 999,
+                    "price_min": 3.2,
+                    "price_max": 3.2
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 1000,
+                    "quantity_max": null,
+                    "price_min": 2.99,
+                    "price_max": 2.99
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "1209850766",
+        "wb_position": 3,
+        "wb_source_url": "https://www.wildberries.ru/catalog/1209850766/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/1209850766/detail.aspx",
+        "wb_context": "На WB указаны пластик, высота 10,5 см и ширина 9 см. У китайского аналога подтверждено назначение, а не идентичность.",
+        "query_zh": "厨房水槽塑料台面沥水收纳架 抹布挂杆",
+        "alternate_queries_zh": [
+          "水槽海绵收纳盒 抹布挂钩 台面",
+          "厨房水槽置物架 抹布挂杆 海绵收纳"
+        ],
+        "query_ru": "органайзер для мойки для губки и тряпки с перекладиной",
+        "match_checks": "Сверить наличие крючка или перекладины, поддона и способ крепления.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.co.uk/product-detail/2024-Kitchen-Sponge-Holder-Dishcloth-Hanger_1601102543303.html",
+                "evidence_url": "https://www.alibaba.co.uk/product-detail/2024-Kitchen-Sponge-Holder-Dishcloth-Hanger_1601102543303.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Taizhou WOKA Plastic Co., Ltd.",
+                "supplier_url": "https://cnwoka.m.en.alibaba.com",
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Настольный пластиковый держатель губки и тряпки с поддоном. Форма крючка и размер варианта не подтверждены.",
+                "specifications": [
+                  "ABS/PP, отсек для губок и держатель тряпки, поддон для стока."
+                ],
+                "moq": 3000,
+                "moq_unit": "set",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_single",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "set",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 0.76,
+                    "price_max": 0.76
+                  }
+                ],
+                "package": {
+                  "gross_kg": 0.5,
+                  "length_cm": 26,
+                  "width_cm": 8,
+                  "height_cm": 20,
+                  "basis": "Опубликованные габариты единичной упаковки; принадлежность варианту требует сверки."
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "343487878",
+        "wb_position": 4,
+        "wb_source_url": "https://www.wildberries.ru/catalog/343487878/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/343487878/detail.aspx",
+        "wb_context": "Карточка WB показывает четыре наклеиваемые опоры для рулонов, ABS, 6,5×4×7 см на держатель. Это не органайзер для губок. На Alibaba точного или достаточно близкого оптового предложения не проверено; похожие настенные держатели-кассеты другого формата исключены.",
+        "query_zh": "厨房保鲜膜锡纸卷收纳架 自粘免打孔 分体支架",
+        "alternate_queries_zh": [
+          "垃圾袋卷收纳架 四件套 卡扣 6.5 4 7厘米"
+        ],
+        "query_ru": "самоклеящиеся держатели рулонов настенные комплект 4 шт",
+        "match_checks": "Сверить 4 детали, липкое крепление, ABS и размер 6,5×4×7 см.",
+        "platforms": {
+          "alibaba": {
+            "status": "not_found",
+            "note": "Карточка WB показывает четыре наклеиваемые опоры для рулонов, ABS, 6,5×4×7 см на держатель. Это не органайзер для губок. На Alibaba точного или достаточно близкого оптового предложения не проверено; похожие настенные держатели-кассеты другого формата исключены.",
+            "search_lead": null,
+            "offers": []
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "1210316045",
+        "wb_position": 5,
+        "wb_source_url": "https://www.wildberries.ru/catalog/1210316045/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/1210316045/detail.aspx",
+        "wb_context": "Габариты и материал WB-варианта не подтверждены отдельной карточкой; сравнение по типу товара.",
+        "query_zh": "加长可伸缩餐具收纳托盘 厨房抽屉",
+        "alternate_queries_zh": [
+          "可调节刀叉勺收纳盒 大号塑料",
+          "抽屉伸缩餐具收纳盒 加长 刀叉分隔托盘"
+        ],
+        "query_ru": "длинный раздвижной лоток для столовых приборов в ящик",
+        "match_checks": "Сверить внутренние и максимальные размеры, число секций, материал.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.co.uk/product-detail/Kitchen-Storage-Divider-Adjustable-Silverware-Organizer_1601443450173.html",
+                "evidence_url": "https://www.alibaba.co.uk/product-detail/Kitchen-Storage-Divider-Adjustable-Silverware-Organizer_1601443450173.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Luoyang Yanhua International Trade Co., Ltd.",
+                "supplier_url": "https://cnluoyangyanhua.m.en.alibaba.com",
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Раздвижной лоток для приборов большого размера; неизвестны точная ширина, длина и число секций WB.",
+                "specifications": [
+                  "Пластик, модель HS-98, габарит товара 39×36×6 см, масса товара 800 г; на странице базовая зачёркнутая цена $2,26 и промо $2,03."
+                ],
+                "moq": 5,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "promotional_listing",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 2.03,
+                    "price_max": 2.03
+                  }
+                ],
+                "package": {
+                  "gross_kg": 1.6,
+                  "length_cm": 45,
+                  "width_cm": 15,
+                  "height_cm": 45,
+                  "basis": "Опубликованные габариты единичной упаковки; принадлежность варианту требует сверки."
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "482044289",
+        "wb_position": 6,
+        "wb_source_url": "https://www.wildberries.ru/catalog/482044289/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/482044289/detail.aspx",
+        "wb_context": "Подтверждён только функциональный заменитель. Форма груши у найденной карточки не подтверждена.",
+        "query_zh": "银色梨形牙签盒 锌合金",
+        "alternate_queries_zh": [
+          "梨形牙签筒 银色 金属牙签收纳盒",
+          "梨形牙签盒 银色 按压式"
+        ],
+        "query_ru": "серебристый органайзер для зубочисток груша",
+        "match_checks": "Сверить грушевидную форму, цвет, механизм и отделку; слово 按压式 — поисковая гипотеза.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/1pcs-Stainless-Steel-Metal-Toothpick-Holder_1601626283540.html",
+                "evidence_url": "https://www.alibaba.com/pla/1pcs-Stainless-Steel-Metal-Toothpick-Holder_1601626283540.html?biz=pla&mark=google_shopping&pcy=gb_en&product_id=1601626283540&searchText=toothpick+holders",
+                "evidence_kind": "marketplace_catalog_card",
+                "title": null,
+                "supplier_name": "Guangzhou Chenxuan Technology Co., Ltd.",
+                "supplier_url": "https://gzchenxuan.en.alibaba.com",
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "functional_analog",
+                "match_note": "Металлическая ёмкость для зубочисток; форма груши и отделка не подтверждены.",
+                "specifications": [
+                  "Нержавеющая сталь заявлена в заголовке карточки."
+                ],
+                "moq": 26,
+                "moq_unit": "piece",
+                "price_evidence": "marketplace_catalog_card",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 1.29,
+                    "price_max": 1.7
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "454919256",
+        "wb_position": 7,
+        "wb_source_url": "https://www.wildberries.ru/catalog/454919256/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/454919256/detail.aspx",
+        "wb_context": "Ширина рулона, способ монтажа и конструкция WB-варианта не подтверждены отдельной карточкой.",
+        "query_zh": "厨房保鲜膜锡纸切割器 磁吸 滑刀",
+        "alternate_queries_zh": [
+          "保鲜膜铝箔分配器 2合1 带切刀",
+          "保鲜膜锡纸收纳切割器 双卷 厨房"
+        ],
+        "query_ru": "держатель для пищевой плёнки и фольги с резаком",
+        "match_checks": "Число рулонов не подтверждено; сравнить ширину и устройство резака.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Aluminum-Foil-amp-Plastic-Wrap-Dispenser_1601777147959.html",
+                "evidence_url": "https://www.alibaba.com/pla/Aluminum-Foil-Plastic-Wrap-Dispenser-with_1601777147959.html?biz=pla&mark=google_shopping&pcy=nl_en&product_id=1601777147959&searchText=storage+holders+racks",
+                "evidence_kind": "marketplace_catalog_card",
+                "title": null,
+                "supplier_name": "Dongguan Homi E-Commerce Co., Ltd.",
+                "supplier_url": "https://homi-intl.en.alibaba.com",
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Назначение совпадает: режет плёнку и фольгу; ширина рулона и совместимость монтажа не сверены.",
+                "specifications": [
+                  "Магнитное крепление и встроенный резак заявлены в заголовке."
+                ],
+                "moq": 10,
+                "moq_unit": "piece",
+                "price_evidence": "marketplace_catalog_card",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 1.36,
+                    "price_max": 2.27
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "2235937152",
+        "wb_position": 8,
+        "wb_source_url": "https://www.wildberries.ru/catalog/2235937152/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.by/catalog/2235937152/detail.aspx",
+        "wb_context": "The advertised shape is similar, but title says plastic wall mount while live attributes say Stainless, Standing Type and Beverage. Seller lists 2×2×2 cm per item; inconsistent with a mounted dispenser, not usable for freight without confirmation.",
+        "query_zh": "塑料袋收纳盒 壁挂 免打孔 自粘 抽取",
+        "alternate_queries_zh": [
+          "厨房塑料袋收纳盒 抽取式 垃圾袋整理"
+        ],
+        "query_ru": "органайзер для пакетов",
+        "match_checks": "Проверить тип пакетов, механизм выдачи, материал и крепление.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/1PC-Kitchen-Grocery-Bag-Wall-Mount_1600894775075.html",
+                "evidence_url": "https://www.alibaba.com/product-detail/1PC-Kitchen-Grocery-Bag-Wall-Mount_1600894775075.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Yiwu Junnuo Electronic Technology Co., Ltd.",
+                "supplier_url": "https://lvbady.en.alibaba.com",
+                "supplier_region": null,
+                "observed_at": "2026-12-19",
+                "match_status": "contradictory_listing",
+                "match_note": "The advertised shape is similar, but title says plastic wall mount while live attributes say Stainless, Standing Type and Beverage. Seller lists 2×2×2 cm per item; inconsistent with a mounted dispenser, not usable for freight without confirmation.",
+                "specifications": [
+                  "listing_title_material: plastic",
+                  "attributes_material: Stainless",
+                  "listing_title_installation: wall-mounted",
+                  "attributes_installation: Standing Type",
+                  "model: shounajia",
+                  "packaging: oppbag"
+                ],
+                "moq": 10,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 10,
+                    "quantity_max": 99,
+                    "price_min": 0.3293,
+                    "price_max": 0.3293
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 100,
+                    "quantity_max": 499,
+                    "price_min": 0.3199,
+                    "price_max": 0.3199
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 500,
+                    "quantity_max": 4999,
+                    "price_min": 0.2917,
+                    "price_max": 0.2917
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 5000,
+                    "quantity_max": null,
+                    "price_min": 0.2541,
+                    "price_max": 0.2541
+                  }
+                ],
+                "package": {
+                  "gross_kg": 0.05,
+                  "length_cm": 2,
+                  "width_cm": 2,
+                  "height_cm": 2,
+                  "basis": "single item as shown by seller; packaging not independently verified Не использовать для расчёта доставки: несоответствие карточки или единица упаковки не сверена.",
+                  "not_usable": true
+                },
+                "purchase_quote_confirmed": false,
+                "separate_display_context": {
+                  "evidence_url": "https://www.alibaba.com/pla/1PC-Kitchen-Grocery-Bag-Wall-Mount_1600894775075.html?biz=pla&mark=google_shopping&pcy=de_en&product_id=1600894775075&searchText=storage+holders+racks",
+                  "evidence_level": "public_product_ad",
+                  "price_currency": "USD",
+                  "price_min": "0.27",
+                  "price_max": "0.35",
+                  "price_unit": "piece",
+                  "moq": 10,
+                  "moq_unit": "piece"
+                }
+              },
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Household-Wall-Mounted-Punch-Free-Adhesive_1601359218941.html",
+                "evidence_url": "https://www.alibaba.com/product-detail/Household-Wall-Mounted-Punch-Free-Adhesive_1601359218941.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Yongkang Xinyue Imp And Exp Co., Ltd.",
+                "supplier_url": "https://yongkangxinyue.en.alibaba.com",
+                "supplier_region": null,
+                "observed_at": "2026-12-19",
+                "match_status": "functional_analog",
+                "match_note": "Closer functional match, adhesive plastic. Exact dimensions and mounting capacity not matched. Seller specifies 0.6 kg net but 0.5 kg gross; record both with contradiction and do not estimate freight.",
+                "specifications": [
+                  "material: plastic",
+                  "shape: rectangular",
+                  "model: 01",
+                  "mount: adhesive wall mounted (title)",
+                  "product_size_claims_cm: [[18, 6, 6.3], [13.5, 5.5, 5.7]]",
+                  "net_weight_claim_kg: 0.6"
+                ],
+                "moq": 10,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 0.4705,
+                    "price_max": 0.5175
+                  }
+                ],
+                "package": {
+                  "gross_kg": 0.5,
+                  "length_cm": 30,
+                  "width_cm": 15,
+                  "height_cm": 10,
+                  "basis": "single item Не использовать для расчёта доставки: несоответствие карточки или единица упаковки не сверена.",
+                  "not_usable": true
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "1097793978",
+        "wb_position": 9,
+        "wb_source_url": "https://www.wildberries.ru/catalog/1097793978/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/1097793978/detail.aspx",
+        "wb_context": "A standing knife/fork/chopstick rack in plastic. Live listing offers cream white and grey only, so cannot match black Lara LR05-107 by color or model.",
+        "query_zh": "黑色 厨房 刀架 筷子 叉勺 收纳架 台面",
+        "alternate_queries_zh": [
+          "厨房刀具餐具收纳筒 刀架 筷子沥水 黑色"
+        ],
+        "query_ru": "чёрная подставка для ножей и столовых приборов",
+        "match_checks": "LR05-107 искать отдельно; чёрная подставка похожего назначения не идентична модели.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Knife-Block-Holder-with-Chopsticks-Fork_1601358015237.html?priceId=ef9cd5eec9274f15b0a703775e1f8dc9",
+                "evidence_url": "https://www.alibaba.com/product-detail/Knife-Block-Holder-with-Chopsticks-Fork_1601358015237.html?priceId=ef9cd5eec9274f15b0a703775e1f8dc9",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Huizhou Jamie Technology Co., Ltd.",
+                "supplier_url": "https://hzjamie.en.alibaba.com",
+                "supplier_region": null,
+                "observed_at": "2026-12-19",
+                "match_status": "functional_analog",
+                "match_note": "A standing knife/fork/chopstick rack in plastic. Live listing offers cream white and grey only, so cannot match black Lara LR05-107 by color or model.",
+                "specifications": [
+                  "material: plastic",
+                  "type: single-tier standing rack",
+                  "model: JM-122820222",
+                  "colors: ['Cream White', 'Grey']"
+                ],
+                "moq": 5,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 5,
+                    "quantity_max": 499,
+                    "price_min": 2.52,
+                    "price_max": 2.52
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 500,
+                    "quantity_max": 999,
+                    "price_min": 2.33,
+                    "price_max": 2.33
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 1000,
+                    "quantity_max": null,
+                    "price_min": 2.14,
+                    "price_max": 2.14
+                  }
+                ],
+                "package": {
+                  "gross_kg": 0.8,
+                  "length_cm": 33,
+                  "width_cm": 18,
+                  "height_cm": 31,
+                  "basis": "single item as shown by seller; packaging not independently verified"
+                },
+                "purchase_quote_confirmed": false,
+                "separate_display_context": {
+                  "evidence_url": "https://www.alibaba.com/discover/knife-kitchen-storage.html",
+                  "evidence_level": "public_catalogue",
+                  "price_currency": "USD",
+                  "price_min": "2.27",
+                  "price_max": "2.67",
+                  "price_unit": "piece",
+                  "moq": 5,
+                  "moq_unit": "piece"
+                }
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "1939318716",
+        "wb_position": 10,
+        "wb_source_url": "https://www.wildberries.ru/catalog/1939318716/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.uz/catalog/1939318716/detail.aspx",
+        "wb_context": "Rectangular three-compartment seagrass organizer, sold for desk use with wooden handles. Chinese package measures 21×10×14 cm; the Russian package 35×21×11 cm, so size is not a match. Price €2.81 publicly displayed at MOQ 10; no other tiers shown.",
+        "query_zh": "海草 编织 收纳篮 长方形 三格 三隔",
+        "alternate_queries_zh": [
+          "编织收纳篮 三格 桌面分隔整理盒"
+        ],
+        "query_ru": "плетёный органайзер для хранения с тремя отсеками",
+        "match_checks": "Сверить три отсека, плетение/имитацию плетения, внутренние размеры.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Wholesale-3-Compartment-Woven-Multifunction-Desk_1601962676292.html?selectedCarrierCode=SEMI_MANAGED_STANDARD%40%40STANDARD&priceId=397925c19969446989b1e477771c71ef",
+                "evidence_url": "https://www.alibaba.com/product-detail/Wholesale-3-Compartment-Woven-Multifunction-Desk_1601962676292.html?selectedCarrierCode=SEMI_MANAGED_STANDARD%40%40STANDARD&priceId=397925c19969446989b1e477771c71ef",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Zhenghe Sincere Houseware Co., Ltd.",
+                "supplier_url": "https://zhsincere.en.alibaba.com",
+                "supplier_region": null,
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Rectangular three-compartment seagrass organizer, sold for desk use with wooden handles. Chinese package measures 21×10×14 cm; the Russian package 35×21×11 cm, so size is not a match. Price €2.81 publicly displayed at MOQ 10; no other tiers shown. Параметры WB взяты по тому же артикулу в узбекской локали, не из московской выдачи.",
+                "specifications": [
+                  "material: seagrass (catalogue title)",
+                  "compartments: 3",
+                  "design: rectangular with wood handles"
+                ],
+                "moq": 10,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 2.81,
+                    "price_max": 2.81
+                  }
+                ],
+                "package": {
+                  "gross_kg": 1.0,
+                  "length_cm": 21,
+                  "width_cm": 10,
+                  "height_cm": 14,
+                  "basis": "single item as shown by seller; packaging not independently verified"
+                },
+                "purchase_quote_confirmed": false,
+                "separate_display_context": {
+                  "evidence_url": "https://www.alibaba.com/countrysearch/CN/wholesale-seagrass-baskets.html",
+                  "evidence_level": "indexed_catalogue_lead",
+                  "price_currency": "USD",
+                  "price_min": "2.98",
+                  "price_max": "2.98",
+                  "price_unit": "piece",
+                  "moq": 10,
+                  "moq_unit": "piece"
+                }
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "504956065",
+        "wb_position": 11,
+        "wb_source_url": "https://www.wildberries.ru/catalog/504956065/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/504956065/detail.aspx",
+        "wb_context": "Both are plastic rice drainers; detachability, color and food-contact documentation not matched. WB page states Russian origin.",
+        "query_zh": "洗米器 淘米篮 可拆卸 塑料 滤水 杯",
+        "alternate_queries_zh": [
+          "洗米沥水篮 淘米盆 谷物过滤筛"
+        ],
+        "query_ru": "дуршлаг для круп рисомойка",
+        "match_checks": "Сверить отверстия слива, вместимость, материал и конструкцию.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Rice-Washing-Bowl-Plastic-Colander-Sieve_1601872412666.html",
+                "evidence_url": "https://www.alibaba.com/product-detail/Rice-Washing-Bowl-Plastic-Colander-Sieve_1601872412666.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Yiwu Yumei Toy Factory (individual Business Owner)",
+                "supplier_url": "https://ywymtoy.en.alibaba.com",
+                "supplier_region": null,
+                "observed_at": "2026-12-19",
+                "match_status": "functional_analog",
+                "match_note": "Both are plastic rice drainers; detachability, color and food-contact documentation not matched. WB page states Russian origin.",
+                "specifications": [
+                  "material: PP plastic",
+                  "type: rice and vegetable strainer",
+                  "variant_seen: Transparent Color"
+                ],
+                "moq": 10,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 10,
+                    "quantity_max": 499,
+                    "price_min": 0.3952,
+                    "price_max": 0.3952
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 500,
+                    "quantity_max": 1999,
+                    "price_min": 0.3387,
+                    "price_max": 0.3387
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 2000,
+                    "quantity_max": null,
+                    "price_min": 0.3199,
+                    "price_max": 0.3199
+                  }
+                ],
+                "package": {
+                  "gross_kg": 0.1,
+                  "length_cm": 24.6,
+                  "width_cm": 19.5,
+                  "height_cm": 13,
+                  "basis": "single item as shown by seller; packaging not independently verified"
+                },
+                "purchase_quote_confirmed": false,
+                "separate_display_context": {
+                  "evidence_url": "https://www.alibaba.com/pla/Rice-Washing-Bowl-Plastic-Colander-Sieve_1601872412666.html?biz=pla&mark=google_shopping&pcy=us_en&product_id=1601872412666&searchText=colanders+strainers",
+                  "evidence_level": "public_product_ad",
+                  "price_currency": "USD",
+                  "price_min": "0.34",
+                  "price_max": "0.42",
+                  "price_unit": null,
+                  "moq": 10,
+                  "moq_unit": null
+                }
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "711810773",
+        "wb_position": 12,
+        "wb_source_url": "https://www.wildberries.ru/catalog/711810773/detail.aspx",
+        "wb_spec_evidence_url": "https://global.wildberries.ru/catalog/711810773/detail.aspx",
+        "wb_context": "Close 12-jar rotating tower; jar glass tempering, shaker lids, included labels and exact geometry unverified. Price is for the Alibaba listing sale unit, not one glass jar.",
+        "query_zh": "12罐 旋转调料架 不锈钢 玻璃 调料瓶 带撒粉盖",
+        "alternate_queries_zh": [
+          "调料瓶 12件套 带出料盖 调味瓶"
+        ],
+        "query_ru": "баночки для специй 12 штук с дозатором",
+        "match_checks": "Сверить 12 банок, материал, объём каждой банки, устройство дозатора.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/12-Pieces-Jar-Revolving-Spice-Rack_1600653673398.html",
+                "evidence_url": "https://www.alibaba.com/product-detail/12-Pieces-Jar-Revolving-Spice-Rack_1600653673398.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Jiangmen Guanying Household Products Co., Ltd.",
+                "supplier_url": "https://guanying88.en.alibaba.com",
+                "supplier_region": null,
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Close 12-jar rotating tower; jar glass tempering, shaker lids, included labels and exact geometry unverified. Price is for the Alibaba listing sale unit, not one glass jar.",
+                "specifications": [
+                  "rack: stainless steel rotating tower (title)",
+                  "model: GY-SR001BPS4T12-100",
+                  "jar_count: 12",
+                  "product_dimensions_cm: [17.5, 17.5, 20]"
+                ],
+                "moq": 12,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 12,
+                    "quantity_max": 1199,
+                    "price_min": 6.13,
+                    "price_max": 6.13
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "piece",
+                    "quantity_min": 1200,
+                    "quantity_max": null,
+                    "price_min": 5.13,
+                    "price_max": 5.13
+                  }
+                ],
+                "package": {
+                  "gross_kg": 2.2,
+                  "length_cm": 21,
+                  "width_cm": 21,
+                  "height_cm": 27,
+                  "basis": "single item as shown by seller; packaging not independently verified"
+                },
+                "purchase_quote_confirmed": false,
+                "separate_display_context": {
+                  "evidence_url": "https://www.alibaba.com/pla/12-Pieces-Jar-Revolving-Spice-Rack_1600653673398.html?biz=pla&mark=google_shopping&pcy=us_en&product_id=1600653673398&searchText=herb+spice+tools",
+                  "evidence_level": "public_product_ad",
+                  "price_currency": "USD",
+                  "price_min": "5.45",
+                  "price_max": "6.51",
+                  "price_unit": "piece",
+                  "moq": 12,
+                  "moq_unit": "piece"
+                }
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "420634331",
+        "wb_position": 13,
+        "wb_source_url": "https://www.wildberries.ru/catalog/420634331/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/420634331/detail.aspx",
+        "wb_context": "Round plastic knife holder. White variant, exact Lara model and count of holders per commercial pack not confirmed. Packaging is explicitly marked Single item, which is not established to equal one pack.",
+        "query_zh": "白色 塑料 圆筒 通用 刀架 无刀 剪刀 台面",
+        "alternate_queries_zh": [
+          "厨房白色刀座 刀具收纳架"
+        ],
+        "query_ru": "белая подставка для ножей",
+        "match_checks": "LR05-106 искать отдельно; сверить число прорезей, материал и размеры.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Knife-Block-Universal-Round-Knife-Block_1601457786414.html?priceId=ea16783a7eb943eca3542d638bd76ec0",
+                "evidence_url": "https://www.alibaba.com/product-detail/Knife-Block-Universal-Round-Knife-Block_1601457786414.html?priceId=ea16783a7eb943eca3542d638bd76ec0",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Shenzhen Little Cook Industry And Trade Co., Ltd.",
+                "supplier_url": "https://littlecooksz.en.alibaba.com",
+                "supplier_region": null,
+                "observed_at": "2026-12-19",
+                "match_status": "functional_analog",
+                "match_note": "Round plastic knife holder. White variant, exact Lara model and count of holders per commercial pack not confirmed. Packaging is explicitly marked Single item, which is not established to equal one pack.",
+                "specifications": [
+                  "material: plastic",
+                  "shape: round",
+                  "capacity_knives_claim: 10",
+                  "model: LCK-as48"
+                ],
+                "moq": 2,
+                "moq_unit": "pack",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "EUR",
+                    "unit": "pack",
+                    "quantity_min": 2,
+                    "quantity_max": 9,
+                    "price_min": 2.72,
+                    "price_max": 2.72
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "pack",
+                    "quantity_min": 10,
+                    "quantity_max": 49,
+                    "price_min": 2.55,
+                    "price_max": 2.55
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "pack",
+                    "quantity_min": 50,
+                    "quantity_max": null,
+                    "price_min": 2.45,
+                    "price_max": 2.45
+                  }
+                ],
+                "package": {
+                  "gross_kg": 0.631,
+                  "length_cm": 23.62,
+                  "width_cm": 12.7,
+                  "height_cm": 12.7,
+                  "basis": "single item as shown by seller; packaging not independently verified Не использовать для расчёта доставки: несоответствие карточки или единица упаковки не сверена.",
+                  "not_usable": true
+                },
+                "purchase_quote_confirmed": false,
+                "separate_display_context": {
+                  "evidence_url": "https://www.alibaba.com/countrysearch/CN/round-knife-block.html",
+                  "evidence_level": "public_catalogue",
+                  "price_currency": "USD",
+                  "price_min": "2.89",
+                  "price_max": "2.89",
+                  "price_unit": "pack",
+                  "moq": 2,
+                  "moq_unit": "pack"
+                }
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "1011819323",
+        "wb_position": 14,
+        "wb_source_url": "https://www.wildberries.ru/catalog/1011819323/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/1011819323/detail.aspx",
+        "wb_context": "Both are six-piece black-lid dry-food container sets, but Alibaba Size field says 6×4 L and its selected capacity says 6–10 L, not WB 6×1 L. Not comparable for price/margin. Public tier prices discounted at time of check.",
+        "query_zh": "1升 6件套 谷物储存罐 黑色盖 塑料 密封罐",
+        "alternate_queries_zh": [
+          "密封储粮罐 1升 6件套 黑盖 谷物收纳盒"
+        ],
+        "query_ru": "чёрные банки для круп 1 литр 6 штук",
+        "match_checks": "Проверить 6 шт. по 1 л, цвет, уплотнение и состав всего набора; 黑盖 — рабочий термин.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/6-Piece-Set-of-Large-Grain_1600360468696.html?priceId=404509cb6b47448c9a300e815ad81bea",
+                "evidence_url": "https://www.alibaba.com/product-detail/6-Piece-Set-of-Large-Grain_1600360468696.html?priceId=404509cb6b47448c9a300e815ad81bea",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Ningbo Chicheng Plastic Products Co., Ltd.",
+                "supplier_url": "https://nbchicheng.en.alibaba.com",
+                "supplier_region": null,
+                "observed_at": "2026-12-19",
+                "match_status": "materially_different",
+                "match_note": "Both are six-piece black-lid dry-food container sets, but Alibaba Size field says 6×4 L and its selected capacity says 6–10 L, not WB 6×1 L. Not comparable for price/margin. Public tier prices discounted at time of check.",
+                "specifications": [
+                  "material: PP",
+                  "black_lid: True",
+                  "advertised_container_count: 6",
+                  "size_field: 6*4L",
+                  "capacity_variant: 6-10 L",
+                  "packaging: kraft box",
+                  "undiscounted_tier_prices: ['9.72', '8.57', '8.10']"
+                ],
+                "moq": 6,
+                "moq_unit": "set",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "EUR",
+                    "unit": "set",
+                    "quantity_min": 6,
+                    "quantity_max": 599,
+                    "price_min": 8.75,
+                    "price_max": 8.75
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "set",
+                    "quantity_min": 600,
+                    "quantity_max": 1199,
+                    "price_min": 7.71,
+                    "price_max": 7.71
+                  },
+                  {
+                    "currency": "EUR",
+                    "unit": "set",
+                    "quantity_min": 1200,
+                    "quantity_max": null,
+                    "price_min": 7.29,
+                    "price_max": 7.29
+                  }
+                ],
+                "package": {
+                  "gross_kg": 1.5,
+                  "length_cm": 30,
+                  "width_cm": 20,
+                  "height_cm": 40,
+                  "basis": "single item as shown by seller; packaging not independently verified"
+                },
+                "purchase_quote_confirmed": false,
+                "separate_display_context": {
+                  "evidence_url": "https://www.alibaba.com/wholesale/stackable-cereal-container.html",
+                  "evidence_level": "public_catalogue",
+                  "price_currency": "USD",
+                  "price_min": "9.30",
+                  "price_max": "9.30",
+                  "price_unit": "set",
+                  "moq": 6,
+                  "moq_unit": "set"
+                }
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "428496492",
+        "wb_position": 15,
+        "wb_source_url": "https://www.wildberries.ru/catalog/428496492/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/428496492/detail.aspx",
+        "wb_context": [
+          "volume_each_ml: 1000",
+          "retail_pack_count: 12",
+          "includes: наклейки и ложка 25 мл",
+          "stated_origin: Россия"
+        ],
+        "query_zh": "1升透明食品密封罐 黑盖 12只套装",
+        "alternate_queries_zh": [
+          "塑料杂粮收纳罐 1000毫升 带标签和量勺",
+          "厨房储物罐套装 干粮杂粮 密封罐"
+        ],
+        "query_ru": "набор банок для сыпучих продуктов",
+        "match_checks": "Сверить число банок, объём, материал, тип крышек, комплектность.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Clear-Airtight-BPA-Free-PET-Plastic_1601713771029.html",
+                "evidence_url": "https://www.alibaba.com/wholesale/storage-containers-1-sets.html",
+                "evidence_kind": "marketplace_catalog_card",
+                "title": null,
+                "supplier_name": "HK Polaris Technology Limited",
+                "supplier_url": null,
+                "supplier_region": "HK",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "PET и чёрная крышка заявлены; 1 л, набор из 12 штук, наклейки и ложка не подтверждены. Поставщик зарегистрирован в Гонконге, производство не проверено.",
+                "specifications": [
+                  "material: PET",
+                  "lid_color: black"
+                ],
+                "moq": 10,
+                "moq_unit": "piece",
+                "price_evidence": "marketplace_catalog_card",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 0.48,
+                    "price_max": 1.08
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              },
+              {
+                "source_url": "https://www.alibaba.co.uk/product-detail/Clear-500g-1000ml-8oz-300ml-Food_1601993620759.html",
+                "evidence_url": "https://www.alibaba.co.uk/product-detail/Clear-500g-1000ml-8oz-300ml-Food_1601993620759.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Bindo Packaging Products Co., Limited",
+                "supplier_url": null,
+                "supplier_region": "HK",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Карточка поштучного товара, 1000 мл указан как один из размеров. Не подтверждены цвет крышки для варианта 1 л, цена именно этого варианта и 12 предметов. В атрибутах MOQ 500, но видимая таблица цен начинается с 1000; не применять цену ниже 1000.",
+                "specifications": [
+                  "material: PET",
+                  "cap: plastic screw lid",
+                  "capacity_option_ml: 1000",
+                  "attribute_moq: 500"
+                ],
+                "moq": 500,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 1000,
+                    "quantity_max": 9999,
+                    "price_min": 0.35,
+                    "price_max": 0.35
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 10000,
+                    "quantity_max": 49999,
+                    "price_min": 0.25,
+                    "price_max": 0.25
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 50000,
+                    "quantity_max": 99999,
+                    "price_min": 0.2,
+                    "price_max": 0.2
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 100000,
+                    "quantity_max": null,
+                    "price_min": 0.15,
+                    "price_max": 0.15
+                  }
+                ],
+                "package": {
+                  "gross_kg": 1.0,
+                  "length_cm": 25,
+                  "width_cm": 20,
+                  "height_cm": 20,
+                  "basis": "Опубликованные габариты единичной упаковки; принадлежность варианту требует сверки."
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "1358038241",
+        "wb_position": 16,
+        "wb_source_url": "https://www.wildberries.ru/catalog/1358038241/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/1358038241/detail.aspx",
+        "wb_context": [],
+        "query_zh": "橱柜门背挂钩 免打孔 厨房 毛巾 单钩",
+        "alternate_queries_zh": [
+          "不锈钢S型橱柜门挂钩",
+          "免打孔 橱柜门挂钩 门背式 毛巾挂钩"
+        ],
+        "query_ru": "навесной крючок для полотенец на дверцу шкафа",
+        "match_checks": "Сверить ширину дверцы, длину и количество крючков, покрытие.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Wholesale-Stainless-Steel-Over-the-Door_1601679972631.html",
+                "evidence_url": "https://www.alibaba.com/wholesale/over-the-door-hook.html",
+                "evidence_kind": "marketplace_catalog_card",
+                "title": null,
+                "supplier_name": "Yiwu Yuyang Crafts Co., Ltd.",
+                "supplier_url": null,
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Совпадает подвес на дверь без сверления, но форма двойная S, толщина дверцы и нагрузка у WB/Alibaba не сверены.",
+                "specifications": [
+                  "material: stainless steel",
+                  "hook_shape: double S",
+                  "mount: over-door, no drill"
+                ],
+                "moq": 50,
+                "moq_unit": "piece",
+                "price_evidence": "marketplace_catalog_card",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 0.34,
+                    "price_max": 0.34
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "431991869",
+        "wb_position": 17,
+        "wb_source_url": "https://www.wildberries.ru/catalog/431991869/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/431991869/detail.aspx",
+        "wb_context": [
+          "material: углеродистая сталь",
+          "installation: настольная, один ярус; держатель тряпки",
+          "package_cm: [25, 10, 12]",
+          "package_gross_weight_kg: 0.4"
+        ],
+        "query_zh": "碳钢台面厨房水槽置物架 带抹布杆 沥水海绵架",
+        "alternate_queries_zh": [
+          "厨房洗碗海绵收纳架 单层台面",
+          "厨房水槽沥水架 海绵刷子收纳台"
+        ],
+        "query_ru": "сушилка для кухонных принадлежностей на мойку",
+        "match_checks": "Сверить форму, слив, поддон и габариты; не объединять с SKU 431991871.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Rustproof-Metal-Kitchen-Sink-Caddy-Countertop_1601251470546.html",
+                "evidence_url": "https://www.alibaba.com/wholesale/sink-caddy-holder.html",
+                "evidence_kind": "marketplace_catalog_card",
+                "title": null,
+                "supplier_name": "Hangzhou Wideny Trading Co., Ltd.",
+                "supplier_url": null,
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Совпадает углеродистая сталь и настольная установка; держатель тряпки и размеры не подтверждены.",
+                "specifications": [
+                  "material: carbon steel",
+                  "installation: countertop"
+                ],
+                "moq": 100,
+                "moq_unit": "piece",
+                "price_evidence": "marketplace_catalog_card",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 1.97,
+                    "price_max": 2.23
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              },
+              {
+                "source_url": "https://www.alibaba.co.uk/product-detail/Bathroom-Kitchen-Accessories-Storage-Makeup-Sink_1601297544462.html",
+                "evidence_url": "https://www.alibaba.co.uk/product-detail/Bathroom-Kitchen-Accessories-Storage-Makeup-Sink_1601297544462.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Qingyuan Xing Xiang Hardware Products Co., Ltd.",
+                "supplier_url": null,
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Назначение, одноярусная конструкция, сталь и настольный вариант близки. В описании есть держатель тряпки, но масса упаковки отличается и характеристики вариантов надо подтвердить.",
+                "specifications": [
+                  "material: carbon steel (attributes)",
+                  "model: X820092",
+                  "features: ['single tier', 'drip tray', 'dishcloth bar in supplier description']"
+                ],
+                "moq": 200,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 200,
+                    "quantity_max": 499,
+                    "price_min": 3.7,
+                    "price_max": 3.7
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 500,
+                    "quantity_max": 19999,
+                    "price_min": 3.4,
+                    "price_max": 3.4
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 20000,
+                    "quantity_max": null,
+                    "price_min": 1.9,
+                    "price_max": 1.9
+                  }
+                ],
+                "package": {
+                  "gross_kg": 0.7,
+                  "length_cm": 23,
+                  "width_cm": 12,
+                  "height_cm": 15,
+                  "basis": "Опубликованные габариты единичной упаковки; принадлежность варианту требует сверки."
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "431991871",
+        "wb_position": 18,
+        "wb_source_url": "https://www.wildberries.ru/catalog/431991871/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/431991871/detail.aspx",
+        "wb_context": [
+          "materials: углеродистая сталь, ABS",
+          "mount: самоклеящиеся крепления; крючки и съёмный держатель",
+          "package_cm: [32, 14, 7]",
+          "package_gross_weight_kg: 0.53"
+        ],
+        "query_zh": "免打孔壁挂碳钢水槽置物架 海绵架 ABS 可拆抹布杆挂钩",
+        "alternate_queries_zh": [
+          "厨房水槽壁挂自粘沥水篮 支架",
+          "厨房水槽收纳架 海绵抹布置物架"
+        ],
+        "query_ru": "органайзер для кухни на мойку",
+        "match_checks": "Проверить конструкцию, цвет и габариты относительно другого INHOMEKA.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/304-Stainless-Steel-Kitchen-Sink-Caddy_1601805165037.html",
+                "evidence_url": "https://www.alibaba.com/wholesale/sink-caddy-holder.html",
+                "evidence_kind": "marketplace_catalog_card",
+                "title": null,
+                "supplier_name": "EGO Sourcing Hangzhou Co., Ltd.",
+                "supplier_url": null,
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Совпадают настенное крепление без сверления и функция. 304 нержавейка вместо углеродистой стали/ABS, держатель и комплект крючков не подтверждены.",
+                "specifications": [
+                  "material: 304 stainless steel",
+                  "mount: adhesive wall mount"
+                ],
+                "moq": 100,
+                "moq_unit": "piece",
+                "price_evidence": "marketplace_catalog_card",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 1.5,
+                    "price_max": 1.8
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              },
+              {
+                "source_url": "https://www.alibaba.co.uk/product-detail/Modern-Multifunction-Sponge-Holder-for-Kitchen_1601695854227.html",
+                "evidence_url": "https://www.alibaba.co.uk/product-detail/Modern-Multifunction-Sponge-Holder-for-Kitchen_1601695854227.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "CARDWEB GROUP LIMITED",
+                "supplier_url": null,
+                "supplier_region": "HK",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Совпадают материалы по спецификации поставщика, но написано Standing Type и Snap-on, а не стеновое самоклеящееся крепление. 23 × 10 × 9 см — размеры изделия, не упаковки.",
+                "specifications": [
+                  "supplier_material_spec: ABS and carbon steel",
+                  "model: CR-KS01",
+                  "product_size_cm: [23, 10, 9]",
+                  "mount: standing / snap-on",
+                  "origin_claim: Guangdong, China"
+                ],
+                "moq": 50,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 50,
+                    "quantity_max": 499,
+                    "price_min": 1.99,
+                    "price_max": 1.99
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 500,
+                    "quantity_max": 4999,
+                    "price_min": 1.74,
+                    "price_max": 1.74
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 5000,
+                    "quantity_max": 99999,
+                    "price_min": 1.48,
+                    "price_max": 1.48
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 100000,
+                    "quantity_max": null,
+                    "price_min": 1.02,
+                    "price_max": 1.02
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "283861888",
+        "wb_position": 19,
+        "wb_source_url": "https://www.wildberries.ru/catalog/283861888/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/283861888/detail.aspx",
+        "wb_context": [
+          "pack_count: 3",
+          "volume_each_l: 14"
+        ],
+        "query_zh": "14升塑料仿藤编可叠加蔬菜收纳筐 三只套装",
+        "alternate_queries_zh": [
+          "厨房土豆洋葱收纳盒 14L 通风卡扣",
+          "厨房蔬菜收纳箱 14升 三件套 土豆洋葱储物"
+        ],
+        "query_ru": "ящик для хранения овощей 14 л 3 штуки",
+        "match_checks": "Размер 14 л и комплект 3 шт. обязательны; отличия варианта от SKU 283861889 не установлены.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Pantry-Organization-and-Storage-Basket-Plastic_11000022153668.html",
+                "evidence_url": "https://homegarden.alibaba.com/product/potato-and-onion-storage-bin",
+                "evidence_kind": "marketplace_catalog_card",
+                "title": null,
+                "supplier_name": "Ningbo Mateyness Household Co., Ltd.",
+                "supplier_url": null,
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Аналог по функции. Не подтверждены упаковка 3 × 14 л, цвет, крепления и размеры. Цена за указанную на площадке piece, не за комплект из трёх.",
+                "specifications": [
+                  "material: plastic",
+                  "intended_use: potatoes and onions"
+                ],
+                "moq": 200,
+                "moq_unit": "piece",
+                "price_evidence": "marketplace_catalog_card",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 6.16,
+                    "price_max": 6.16
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              },
+              {
+                "source_url": "https://www.alibaba.co.uk/product-detail/Bamboo-Three-layer-Minimalist-Standing-Type_1601906502190.html",
+                "evidence_url": "https://www.alibaba.co.uk/product-detail/Bamboo-Three-layer-Minimalist-Standing-Type_1601906502190.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Zhenghe Ruichang Industrial Art Co., Ltd.",
+                "supplier_url": null,
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Три уровня и функция хранения овощей совпадают. Бамбуковая стойка вместо трёх пластиковых корзин; вместимость 14 л каждого уровня и съёмность не подтверждены.",
+                "specifications": [
+                  "material: bamboo",
+                  "tiers: 3",
+                  "installation: standing"
+                ],
+                "moq": 100,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 100,
+                    "quantity_max": 499,
+                    "price_min": 11.22,
+                    "price_max": 11.22
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 500,
+                    "quantity_max": null,
+                    "price_min": 11.07,
+                    "price_max": 11.07
+                  }
+                ],
+                "package": {
+                  "gross_kg": 2.6,
+                  "length_cm": 48,
+                  "width_cm": 36,
+                  "height_cm": 25,
+                  "basis": "Опубликованные габариты единичной упаковки; принадлежность варианту требует сверки."
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      },
+      {
+        "wb_sku": "283861889",
+        "wb_position": 20,
+        "wb_source_url": "https://www.wildberries.ru/catalog/283861889/detail.aspx",
+        "wb_spec_evidence_url": "https://www.wildberries.ru/catalog/283861889/detail.aspx",
+        "wb_context": [
+          "pack_count: 3",
+          "volume_each_l: 14",
+          "material: пищевой пластик",
+          "color: графит",
+          "stated_origin: Россия",
+          "package_gross_weight_kg: 1.85"
+        ],
+        "query_zh": "14L 石墨灰塑料三层可叠加蔬菜篮 三只卡扣",
+        "alternate_queries_zh": [
+          "厨房仿藤编土豆洋葱收纳筐 三只 14升",
+          "厨房蔬菜收纳箱 14升 三件套 蔬菜储物筐"
+        ],
+        "query_ru": "ящик для хранения овощей на кухне 14 л 3 шт",
+        "match_checks": "Размер 14 л и комплект 3 шт. обязательны; отличия варианта от SKU 283861888 не установлены.",
+        "platforms": {
+          "alibaba": {
+            "status": "listing_observed",
+            "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+            "search_lead": null,
+            "offers": [
+              {
+                "source_url": "https://www.alibaba.com/product-detail/Pantry-Organization-and-Storage-Basket-Plastic_11000022153668.html",
+                "evidence_url": "https://homegarden.alibaba.com/product/potato-and-onion-storage-bin",
+                "evidence_kind": "marketplace_catalog_card",
+                "title": null,
+                "supplier_name": "Ningbo Mateyness Household Co., Ltd.",
+                "supplier_url": null,
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Аналог по функции. Не подтверждены упаковка 3 × 14 л, цвет, крепления и размеры. Цена за указанную на площадке piece, не за комплект из трёх.",
+                "specifications": [
+                  "material: plastic",
+                  "intended_use: potatoes and onions"
+                ],
+                "moq": 200,
+                "moq_unit": "piece",
+                "price_evidence": "marketplace_catalog_card",
+                "price_kind": "listing_range",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": null,
+                    "quantity_max": null,
+                    "price_min": 6.16,
+                    "price_max": 6.16
+                  }
+                ],
+                "package": {
+                  "gross_kg": null,
+                  "length_cm": null,
+                  "width_cm": null,
+                  "height_cm": null,
+                  "basis": null
+                },
+                "purchase_quote_confirmed": false
+              },
+              {
+                "source_url": "https://www.alibaba.co.uk/product-detail/Bamboo-Three-layer-Minimalist-Standing-Type_1601906502190.html",
+                "evidence_url": "https://www.alibaba.co.uk/product-detail/Bamboo-Three-layer-Minimalist-Standing-Type_1601906502190.html",
+                "evidence_kind": "direct_public_page",
+                "title": null,
+                "supplier_name": "Zhenghe Ruichang Industrial Art Co., Ltd.",
+                "supplier_url": null,
+                "supplier_region": "CN",
+                "observed_at": "2026-12-19",
+                "match_status": "similar_configuration",
+                "match_note": "Три уровня и функция хранения овощей совпадают. Бамбуковая стойка вместо трёх пластиковых корзин; вместимость 14 л каждого уровня и съёмность не подтверждены.",
+                "specifications": [
+                  "material: bamboo",
+                  "tiers: 3",
+                  "installation: standing"
+                ],
+                "moq": 100,
+                "moq_unit": "piece",
+                "price_evidence": "public_listing",
+                "price_kind": "listed_tiers",
+                "price_tiers": [
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 100,
+                    "quantity_max": 499,
+                    "price_min": 11.22,
+                    "price_max": 11.22
+                  },
+                  {
+                    "currency": "USD",
+                    "unit": "piece",
+                    "quantity_min": 500,
+                    "quantity_max": null,
+                    "price_min": 11.07,
+                    "price_max": 11.07
+                  }
+                ],
+                "package": {
+                  "gross_kg": 2.6,
+                  "length_cm": 48,
+                  "width_cm": 36,
+                  "height_cm": 25,
+                  "basis": "Опубликованные габариты единичной упаковки; принадлежность варианту требует сверки."
+                },
+                "purchase_quote_confirmed": false
+              }
+            ]
+          },
+          "1688": {
+            "status": "access_unavailable",
+            "note": "Облачный браузер не открыл сайт по политике доступа; не проверено, предложений не подставлено.",
+            "offers": []
+          }
+        }
+      }
+    ]
+  },
+  "photos": {
+    "wildberries": {
+      "40827252": {
+        "url": "https://basket-03.wbbasket.ru/vol408/part40827/40827252/images/c246x328/1.webp?picsUpdate=8",
+        "source_url": "https://www.wildberries.ru/catalog/40827252/detail.aspx"
+      },
+      "283861889": {
+        "url": "https://basket-18.wbbasket.ru/vol2838/part283861/283861889/images/c246x328/1.webp?picsUpdate=0",
+        "source_url": "https://www.wildberries.ru/catalog/283861889/detail.aspx"
+      },
+      "343487878": {
+        "url": "https://basket-20.wbbasket.ru/vol3434/part343487/343487878/images/c246x328/1.webp?picsUpdate=2",
+        "source_url": "https://www.wildberries.ru/catalog/343487878/detail.aspx"
+      },
+      "420634331": {
+        "url": "https://basket-24.wbbasket.ru/vol4206/part420634/420634331/images/c246x328/1.webp?picsUpdate=0",
+        "source_url": "https://www.wildberries.ru/catalog/420634331/detail.aspx"
+      },
+      "428496492": {
+        "url": "https://basket-24.wbbasket.ru/vol4284/part428496/428496492/images/c246x328/1.webp?picsUpdate=0",
+        "source_url": "https://www.wildberries.ru/catalog/428496492/detail.aspx"
+      },
+      "431991869": {
+        "url": "https://basket-24.wbbasket.ru/vol4319/part431991/431991869/images/c246x328/1.webp?picsUpdate=0",
+        "source_url": "https://www.wildberries.ru/catalog/431991869/detail.aspx"
+      },
+      "431991871": {
+        "url": "https://basket-24.wbbasket.ru/vol4319/part431991/431991871/images/c246x328/1.webp?picsUpdate=0",
+        "source_url": "https://www.wildberries.ru/catalog/431991871/detail.aspx"
+      },
+      "504956065": {
+        "url": "https://basket-27.wbbasket.ru/vol5049/part504956/504956065/images/c246x328/1.webp?picsUpdate=1",
+        "source_url": "https://www.wildberries.ru/catalog/504956065/detail.aspx"
+      },
+      "507210215": {
+        "url": "https://basket-27.wbbasket.ru/vol5072/part507210/507210215/images/c246x328/1.webp?picsUpdate=0",
+        "source_url": "https://www.wildberries.ru/catalog/507210215/detail.aspx"
+      },
+      "1209850766": {
+        "url": "https://basket-44.wbbasket.ru/vol12098/part1209850/1209850766/images/c246x328/1.webp?picsUpdate=4",
+        "source_url": "https://www.wildberries.ru/catalog/1209850766/detail.aspx"
+      }
+    },
+    "alibaba": {
+      "1601443450173": {
+        "url": "https://s.alicdn.com/%40sc04/kf/Hd43d276562f74bd5b25351f18b99c105O.png_960x960q80.jpg",
+        "source_url": "https://www.alibaba.co.uk/product-detail/Kitchen-Storage-Divider-Adjustable-Silverware-Organizer_1601443450173.html"
+      },
+      "1601782023277": {
+        "url": "https://s.alicdn.com/%40sc04/kf/H9453ee0609fc4b318a8b1778d2baeac8U.jpg_960x960q80.jpg",
+        "source_url": "https://www.alibaba.co.uk/product-detail/Stainless-Steel-Expandable-Pot-Lid-Organizer_1601782023277.html"
+      },
+      "1601297544462": {
+        "url": "https://s.alicdn.com/%40sc04/kf/H4bdf3403832844eca14d30bcd65dc2342.jpg_960x960q80.jpg",
+        "source_url": "https://www.alibaba.co.uk/product-detail/Bathroom-Kitchen-Accessories-Storage-Makeup-Sink_1601297544462.html"
+      },
+      "1601102543303": {
+        "url": "https://s.alicdn.com/%40sc04/kf/H7123ee27dbb84ecfa1333b7c75a94252E.png_960x960q80.jpg",
+        "source_url": "https://www.alibaba.co.uk/product-detail/2024-Kitchen-Sponge-Holder-Dishcloth-Hanger_1601102543303.html"
+      },
+      "1601695854227": {
+        "url": "https://s.alicdn.com/%40sc04/kf/H4ce77b09b3614f7ca0aa4fc8b32082c2t.png_960x960q80.jpg",
+        "source_url": "https://www.alibaba.co.uk/product-detail/Modern-Multifunction-Sponge-Holder-for-Kitchen_1601695854227.html"
+      },
+      "1601993620759": {
+        "url": "https://s.alicdn.com/%40sc04/kf/H78747993ef324488adcdd0374f8b22a4Q.jpg_960x960q80.jpg",
+        "source_url": "https://www.alibaba.co.uk/product-detail/Clear-500g-1000ml-8oz-300ml-Food_1601993620759.html"
+      },
+      "1601906502190": {
+        "url": "https://s.alicdn.com/%40sc04/kf/Hbdc5f885f6bf49d2af3c4941a75f377a3.jpg_960x960q80.jpg",
+        "source_url": "https://www.alibaba.co.uk/product-detail/Bamboo-Three-layer-Minimalist-Standing-Type_1601906502190.html"
+      }
+    }
+  },
+  "cny": {
+    "currency": "CNY",
+    "base_currency": "RUB",
+    "status": "ok",
+    "effective_date": "2026-12-19",
+    "source": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=19.12.2026",
+    "rate_rub_per_cny": 12.3702
+  },
+  "research_file": "data/research/china/kitchen-organizers-2026-12-19.json"
+}

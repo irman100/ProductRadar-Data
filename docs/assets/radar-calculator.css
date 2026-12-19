@@ -1,0 +1,52 @@
+.radar-calc {
+  --rc-border: #b7cfc4;
+  --rc-input: #fbfdfb;
+  --rc-soft: #edf5f1;
+  --rc-ink: #1d4439;
+  --rc-note: #416458;
+  --rc-ring: #167765;
+  color-scheme: light;
+  display: grid;
+  gap: .75rem;
+  min-width: 0;
+}
+.radar-calc h2, .radar-calc p { margin: 0; }
+.radar-calc-context { font-weight: 750; overflow-wrap: anywhere; }
+.radar-calc-note { color: var(--rc-note); font-size: .9rem; }
+.radar-calc-form { display: grid; gap: .75rem; min-width: 0; }
+.radar-calc fieldset { margin: 0; padding: .8rem; min-inline-size: 0; border: 1px solid var(--rc-border); border-radius: .7rem; }
+.radar-calc legend { font-weight: 700; padding-inline: .35rem; max-width: 100%; }
+.radar-calc-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap: .7rem; align-items: end; }
+.radar-calc-grid > p { grid-column: 1 / -1; }
+.radar-calc-field { display: grid; gap: .3rem; min-width: 0; font-size: .92rem; }
+.radar-calc-field input, .radar-calc-field select {
+  inline-size: 100%; max-inline-size: none; min-height: 2.65rem; margin: 0;
+  padding: .55rem .65rem; color: var(--rc-ink); background: var(--rc-input);
+  border: 1px solid var(--rc-border); border-radius: .55rem; font: inherit;
+}
+.radar-calc-field input::placeholder { color: var(--rc-note); opacity: 1; }
+.radar-calc-field input[readonly], .radar-calc-field select:disabled { background: var(--rc-soft); opacity: 1; }
+.radar-calc :focus-visible { outline: 2px solid var(--rc-ring); outline-offset: 2px; }
+.radar-calc-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
+.radar-calc .radar-calc-secondary { background: var(--rc-soft); color: var(--rc-ink); border: 1px solid var(--rc-border); }
+.radar-calc-results { background: var(--rc-soft); color: var(--rc-ink); border-radius: .7rem; padding: .8rem; }
+.radar-calc-results p { margin-top: .35rem; }
+.radar-calc-results dl { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,13rem),1fr)); margin: .55rem 0; gap: .45rem; }
+.radar-calc-results dl > div { background: var(--rc-input); border-radius: .45rem; padding: .5rem; min-width: 0; }
+.radar-calc-results dt { color: var(--rc-note); font-size: .86rem; }
+.radar-calc-results dd { margin: 0; font-weight: 750; overflow-wrap: anywhere; }
+@media (prefers-color-scheme: dark) {
+  .radar-calc {
+    --rc-border: #647d72;
+    --rc-input: #15241d;
+    --rc-soft: #263d32;
+    --rc-ink: #edf8ef;
+    --rc-note: #bed6ca;
+    --rc-ring: #87e2bc;
+    color: var(--rc-ink);
+    color-scheme: dark;
+    background: var(--rc-input);
+    border-radius: .7rem;
+    padding: .75rem;
+  }
+}
