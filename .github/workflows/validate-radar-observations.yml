@@ -1,0 +1,59 @@
+name: Validate marketplace observations
+on:
+  push:
+    paths:
+      - "collectors/**"
+      - "scripts/radar*"
+      - "data/research/observations/**"
+      - "tests/test_radar.py"
+      - "tests/test_wildberries_browser.cjs"
+      - ".github/workflows/validate-radar-observations.yml"
+  pull_request:
+    paths:
+      - "collectors/**"
+      - "scripts/radar*"
+      - "data/research/observations/**"
+      - "tests/test_radar.py"
+      - "tests/test_wildberries_browser.cjs"
+      - ".github/workflows/validate-radar-observations.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-tests:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python -m unittest discover -s tests -p test_radar.py -v
+      - run: node --test tests/test_wildberries_browser.cjs
+      - name: Validate committed snapshots
+        run: python -c "from pathlib import Path; from scripts.radar import validate, load; files = list(Path('data/research/observations').glob('*.json')); assert files; [validate(load(p)) for p in files]; print(len(files), 'valid snapshots')"
+      - name: Run Windows intake twice and reject broken input
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $scratch = Join-Path $env:RUNNER_TEMP radar
+          $inbox = Join-Path $scratch inbox
+          $history = Join-Path $scratch history
+          $log = Join-Path $scratch 'logs/intake.log'
+          New-Item -ItemType Directory -Force $inbox | Out-Null
+          Copy-Item 'data/research/observations/2026-12-19-wildberries-*.json' $inbox
+          foreach ($n in 1,2) {
+            powershell.exe -NoProfile -File scripts/radar-inbox.ps1 -Inbox $inbox -History $history -Log $log
+            if ($LASTEXITCODE -ne 0) { throw "Intake failed: $n" }
+          }
+          if (@(Get-ChildItem $history -Filter '*.json').Count -ne 1) { throw 'Expected one snapshot' }
+          Set-Content -LiteralPath (Join-Path $inbox 'invalid.json') -Value '{invalid' -Encoding UTF8
+          powershell.exe -NoProfile -File scripts/radar-inbox.ps1 -Inbox $inbox -History $history -Log $log
+          if ($LASTEXITCODE -ne 1) { throw 'Expected nonzero exit on invalid input' }
+          if (@(Get-ChildItem $history -Filter '*.json').Count -ne 1) { throw 'History changed on invalid input' }
+          if (-not (Select-String -Quiet -LiteralPath $log -Pattern 'FAIL invalid.json')) { throw 'Expected failure log' }

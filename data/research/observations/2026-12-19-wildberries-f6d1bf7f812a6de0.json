@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "marketplace": "wildberries",
+  "query": "органайзер для кухни",
+  "region": "Москва",
+  "sort": "По популярности",
+  "researched_at": "2026-12-19",
+  "source_url": "https://www.wildberries.ru/catalog/0/search.aspx?search=%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B0%D0%B9%D0%B7%D0%B5%D1%80+%D0%B4%D0%BB%D1%8F+%D0%BA%D1%83%D1%85%D0%BD%D0%B8",
+  "collector": "embedded_browser",
+  "status": "ok",
+  "observations": [
+    {
+      "sku": "40827252",
+      "name": "DArHome / Полка раздвижная для кухни настольная",
+      "price_minor": 57900,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.8,
+      "rating_count": 34975,
+      "position": 1,
+      "source_url": "https://www.wildberries.ru/catalog/40827252/detail.aspx"
+    },
+    {
+      "sku": "181892945",
+      "name": "SKYPHOS / Подставка для крышек и разделочных досок металлическая",
+      "price_minor": 48800,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 448,
+      "position": 2,
+      "source_url": "https://www.wildberries.ru/catalog/181892945/detail.aspx"
+    },
+    {
+      "sku": "1209850766",
+      "name": "INHOMEKA / Органайзер для кухонных принадлежностей с крючком для тряпок",
+      "price_minor": 28500,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.7,
+      "rating_count": 208,
+      "position": 3,
+      "source_url": "https://www.wildberries.ru/catalog/1209850766/detail.aspx"
+    },
+    {
+      "sku": "343487878",
+      "name": "Органайзер держатель для кухни",
+      "price_minor": 28600,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 524,
+      "position": 4,
+      "source_url": "https://www.wildberries.ru/catalog/343487878/detail.aspx"
+    },
+    {
+      "sku": "1210316045",
+      "name": "Лоток длинный для столовых приборов раздвижной в ящик",
+      "price_minor": 94400,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 135,
+      "position": 5,
+      "source_url": "https://www.wildberries.ru/catalog/1210316045/detail.aspx"
+    },
+    {
+      "sku": "482044289",
+      "name": "OKSÍ HOME / Органайзер для зубочисток груша, серебристый",
+      "price_minor": 43900,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.8,
+      "rating_count": 170,
+      "position": 6,
+      "source_url": "https://www.wildberries.ru/catalog/482044289/detail.aspx"
+    },
+    {
+      "sku": "454919256",
+      "name": "Диспенсер держатель для пищевой пленки фольги с резаком",
+      "price_minor": 159100,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.7,
+      "rating_count": 395,
+      "position": 7,
+      "source_url": "https://www.wildberries.ru/catalog/454919256/detail.aspx"
+    },
+    {
+      "sku": "2235937152",
+      "name": "Nytta / Органайзер для пакетов",
+      "price_minor": 30500,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 70,
+      "position": 8,
+      "source_url": "https://www.wildberries.ru/catalog/2235937152/detail.aspx"
+    },
+    {
+      "sku": "1097793978",
+      "name": "Lara / Подставка для ножей и столовых приборов LR05-107 Black",
+      "price_minor": 125300,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 353,
+      "position": 9,
+      "source_url": "https://www.wildberries.ru/catalog/1097793978/detail.aspx"
+    },
+    {
+      "sku": "1939318716",
+      "name": "Conflate / Органайзер плетеный для хранения 3 отсека",
+      "price_minor": 90600,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 5.0,
+      "rating_count": 13,
+      "position": 10,
+      "source_url": "https://www.wildberries.ru/catalog/1939318716/detail.aspx"
+    },
+    {
+      "sku": "504956065",
+      "name": "Органайзер О / Дуршлаг для круп рисомойка",
+      "price_minor": 29100,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 5669,
+      "position": 11,
+      "source_url": "https://www.wildberries.ru/catalog/504956065/detail.aspx"
+    },
+    {
+      "sku": "711810773",
+      "name": "Хао-Донси / Баночки для специй 12 штук с дозатором",
+      "price_minor": 154700,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 5.0,
+      "rating_count": 152,
+      "position": 12,
+      "source_url": "https://www.wildberries.ru/catalog/711810773/detail.aspx"
+    },
+    {
+      "sku": "420634331",
+      "name": "Lara / Подставка для ножей LR05-106 White",
+      "price_minor": 67500,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 1099,
+      "position": 13,
+      "source_url": "https://www.wildberries.ru/catalog/420634331/detail.aspx"
+    },
+    {
+      "sku": "1011819323",
+      "name": "Поряд_ОК дома / Банки для сыпучих и круп набор контейнер 6 шт 1 л черные",
+      "price_minor": 58800,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 275,
+      "position": 14,
+      "source_url": "https://www.wildberries.ru/catalog/1011819323/detail.aspx"
+    },
+    {
+      "sku": "428496492",
+      "name": "Eclair Home / Набор банок для сыпучих продуктов",
+      "price_minor": 312100,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 872,
+      "position": 15,
+      "source_url": "https://www.wildberries.ru/catalog/428496492/detail.aspx"
+    },
+    {
+      "sku": "1358038241",
+      "name": "Навесной крючок для полотенец на шкаф",
+      "price_minor": 34000,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.4,
+      "rating_count": 182,
+      "position": 16,
+      "source_url": "https://www.wildberries.ru/catalog/1358038241/detail.aspx"
+    },
+    {
+      "sku": "431991869",
+      "name": "INHOMEKA / Сушилка для кухонных принадлежностей на мойку",
+      "price_minor": 38900,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.8,
+      "rating_count": 4525,
+      "position": 17,
+      "source_url": "https://www.wildberries.ru/catalog/431991869/detail.aspx"
+    },
+    {
+      "sku": "431991871",
+      "name": "INHOMEKA / Органайзер для кухни на мойку",
+      "price_minor": 37700,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 3773,
+      "position": 18,
+      "source_url": "https://www.wildberries.ru/catalog/431991871/detail.aspx"
+    },
+    {
+      "sku": "283861888",
+      "name": "ho'me / Ящик для хранения овощей на кухне, набор 3 шт по 14 л",
+      "price_minor": 141300,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 5.0,
+      "rating_count": 1603,
+      "position": 19,
+      "source_url": "https://www.wildberries.ru/catalog/283861888/detail.aspx"
+    },
+    {
+      "sku": "283861889",
+      "name": "ho'me / Ящик для хранения овощей на кухне, набор 3 шт по 14 л",
+      "price_minor": 146600,
+      "currency": "RUB",
+      "price_type": "wb_wallet",
+      "rating": 4.9,
+      "rating_count": 5785,
+      "position": 20,
+      "source_url": "https://www.wildberries.ru/catalog/283861889/detail.aspx"
+    }
+  ]
+}
