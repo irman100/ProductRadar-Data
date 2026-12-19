@@ -1,6 +1,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from http.client import HTTPConnection
 import json
+import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Thread
@@ -14,6 +15,7 @@ WORK="b"*64
 ORIGIN="https://radar.home.arpa"
 
 
+@unittest.skipUnless(os.name == "posix", "Orange Pi broker uses Linux file-permission semantics")
 class ControlTests(unittest.TestCase):
     def setUp(self):
         def utc(): return self.now
