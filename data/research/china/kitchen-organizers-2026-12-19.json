@@ -572,6 +572,49 @@
                 "moq": 10,
                 "moq_unit": "piece"
               }
+            },
+            {
+              "source_url": "https://www.alibaba.com/product-detail/Household-Wall-Mounted-Punch-Free-Adhesive_1601359218941.html",
+              "evidence_url": "https://www.alibaba.com/product-detail/Household-Wall-Mounted-Punch-Free-Adhesive_1601359218941.html",
+              "evidence_kind": "direct_public_page",
+              "title": null,
+              "supplier_name": "Yongkang Xinyue Imp And Exp Co., Ltd.",
+              "supplier_url": "https://yongkangxinyue.en.alibaba.com",
+              "supplier_region": null,
+              "observed_at": "2026-12-19",
+              "match_status": "functional_analog",
+              "match_note": "Closer functional match, adhesive plastic. Exact dimensions and mounting capacity not matched. Seller specifies 0.6 kg net but 0.5 kg gross; record both with contradiction and do not estimate freight.",
+              "specifications": [
+                "material: plastic",
+                "shape: rectangular",
+                "model: 01",
+                "mount: adhesive wall mounted (title)",
+                "product_size_claims_cm: [[18, 6, 6.3], [13.5, 5.5, 5.7]]",
+                "net_weight_claim_kg: 0.6"
+              ],
+              "moq": 10,
+              "moq_unit": "piece",
+              "price_evidence": "public_listing",
+              "price_kind": "listing_range",
+              "price_tiers": [
+                {
+                  "currency": "EUR",
+                  "unit": "piece",
+                  "quantity_min": null,
+                  "quantity_max": null,
+                  "price_min": 0.4705,
+                  "price_max": 0.5175
+                }
+              ],
+              "package": {
+                "gross_kg": 0.5,
+                "length_cm": 30,
+                "width_cm": 15,
+                "height_cm": 10,
+                "basis": "single item Не использовать для расчёта доставки: несоответствие карточки или единица упаковки не сверена.",
+                "not_usable": true
+              },
+              "purchase_quote_confirmed": false
             }
           ]
         },
@@ -680,7 +723,7 @@
       "wb_position": 10,
       "wb_source_url": "https://www.wildberries.ru/catalog/1939318716/detail.aspx",
       "wb_spec_evidence_url": "https://www.wildberries.uz/catalog/1939318716/detail.aspx",
-      "wb_context": "Approximate configuration: rectangular woven seagrass, three compartments. Chinese card has wooden handles and is described for desk use; size and weave construction not matched. Price/MOQ from first-party indexed catalogue, no item or current page confirmation; exclude from costing.",
+      "wb_context": "Rectangular three-compartment seagrass organizer, sold for desk use with wooden handles. Chinese package measures 21×10×14 cm; the Russian package 35×21×11 cm, so size is not a match. Price €2.81 publicly displayed at MOQ 10; no other tiers shown.",
       "query_zh": "海草 编织 收纳篮 长方形 三格 三隔",
       "alternate_queries_zh": [
         "编织收纳篮 三格 桌面分隔整理盒"
@@ -689,14 +732,60 @@
       "match_checks": "Сверить три отсека, плетение/имитацию плетения, внутренние размеры.",
       "platforms": {
         "alibaba": {
-          "status": "search_lead",
-          "note": "Наблюдалась только категория, прямой поставщик не подтверждён.",
-          "search_lead": {
-            "source_url": "https://www.alibaba.com/countrysearch/CN/wholesale-seagrass-baskets.html",
-            "supplier_name": "Zhenghe Sincere Houseware Co., Ltd.",
-            "note": "Approximate configuration: rectangular woven seagrass, three compartments. Chinese card has wooden handles and is described for desk use; size and weave construction not matched. Price/MOQ from first-party indexed catalogue, no item or current page confirmation; exclude from costing."
-          },
-          "offers": []
+          "status": "listing_observed",
+          "note": "Наблюдаемые публичные условия; поставщик не подтверждал цену или наличие.",
+          "search_lead": null,
+          "offers": [
+            {
+              "source_url": "https://www.alibaba.com/product-detail/Wholesale-3-Compartment-Woven-Multifunction-Desk_1601962676292.html?selectedCarrierCode=SEMI_MANAGED_STANDARD%40%40STANDARD&priceId=397925c19969446989b1e477771c71ef",
+              "evidence_url": "https://www.alibaba.com/product-detail/Wholesale-3-Compartment-Woven-Multifunction-Desk_1601962676292.html?selectedCarrierCode=SEMI_MANAGED_STANDARD%40%40STANDARD&priceId=397925c19969446989b1e477771c71ef",
+              "evidence_kind": "direct_public_page",
+              "title": null,
+              "supplier_name": "Zhenghe Sincere Houseware Co., Ltd.",
+              "supplier_url": "https://zhsincere.en.alibaba.com",
+              "supplier_region": null,
+              "observed_at": "2026-12-19",
+              "match_status": "similar_configuration",
+              "match_note": "Rectangular three-compartment seagrass organizer, sold for desk use with wooden handles. Chinese package measures 21×10×14 cm; the Russian package 35×21×11 cm, so size is not a match. Price €2.81 publicly displayed at MOQ 10; no other tiers shown. Параметры WB взяты по тому же артикулу в узбекской локали, не из московской выдачи.",
+              "specifications": [
+                "material: seagrass (catalogue title)",
+                "compartments: 3",
+                "design: rectangular with wood handles"
+              ],
+              "moq": 10,
+              "moq_unit": "piece",
+              "price_evidence": "public_listing",
+              "price_kind": "listing_range",
+              "price_tiers": [
+                {
+                  "currency": "EUR",
+                  "unit": "piece",
+                  "quantity_min": null,
+                  "quantity_max": null,
+                  "price_min": 2.81,
+                  "price_max": 2.81
+                }
+              ],
+              "package": {
+                "gross_kg": 1.0,
+                "length_cm": 21,
+                "width_cm": 10,
+                "height_cm": 14,
+                "basis": "single item as shown by seller; packaging not independently verified"
+              },
+              "purchase_quote_confirmed": false,
+              "separate_display_context": {
+                "evidence_url": "https://www.alibaba.com/countrysearch/CN/wholesale-seagrass-baskets.html",
+                "evidence_level": "indexed_catalogue_lead",
+                "price_currency": "USD",
+                "price_min": "2.98",
+                "price_max": "2.98",
+                "price_unit": "piece",
+                "moq": 10,
+                "moq_unit": "piece"
+              }
+            }
+          ]
         },
         "1688": {
           "status": "access_unavailable",
