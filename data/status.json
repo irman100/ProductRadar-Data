@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "currency": {
     "state": "ok",
-    "updated_at": "2026-12-18T13:55:27+00:00",
-    "effective_date": "2026-12-18"
+    "updated_at": "2026-12-19T13:15:24+00:00",
+    "effective_date": "2026-12-19"
   },
   "research": {
     "state": "partial",

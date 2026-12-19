@@ -4,9 +4,9 @@
   "source_name": "Bank of Russia",
   "currency": "CNY",
   "base_currency": "RUB",
-  "effective_date": "2026-12-18",
-  "rate_rub_per_cny": 12.3969,
+  "effective_date": "2026-12-19",
+  "rate_rub_per_cny": 12.3702,
   "nominal": 1,
-  "fetched_at": "2026-12-18T13:55:27+00:00",
+  "fetched_at": "2026-12-19T13:15:24+00:00",
   "status": "ok"
 }
