@@ -57,3 +57,4 @@ jobs:
           if ($LASTEXITCODE -ne 1) { throw 'Expected nonzero exit on invalid input' }
           if (@(Get-ChildItem $history -Filter '*.json').Count -ne 1) { throw 'History changed on invalid input' }
           if (-not (Select-String -Quiet -LiteralPath $log -Pattern 'FAIL invalid.json')) { throw 'Expected failure log' }
+          exit 0
