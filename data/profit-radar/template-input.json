@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "dataset_kind": "research_inputs",
+  "as_of": "2026-12-19",
+  "target_margin_pct": 0,
+  "items": [
+    {
+      "id": "replace-me",
+      "name": "Название товара",
+      "marketplace": "wildberries",
+      "quantity": 1,
+      "source_sku": null,
+      "source_url": null,
+      "offer_url": null,
+      "scenarios": {
+        "optimistic": {
+          "purchase_cny": null,
+          "sale_rub": null,
+          "costs": {
+            "china_delivery": null,
+            "international_delivery": null,
+            "customs_duty": null,
+            "import_taxes_nonrecoverable": null,
+            "import_taxes_recoverable_cash": null,
+            "certification": null,
+            "labeling": null,
+            "packaging": null,
+            "other_lot": null,
+            "storage": null,
+            "domestic_logistics": null,
+            "advertising": null,
+            "taxes_fixed": null,
+            "returns_net": null,
+            "other_per_sale": null,
+            "commission_pct": null,
+            "tax_pct": null,
+            "fixed_launch": null,
+            "reserve": null
+          }
+        },
+        "base": {
+          "purchase_cny": null,
+          "sale_rub": null,
+          "costs": {
+            "china_delivery": null,
+            "international_delivery": null,
+            "customs_duty": null,
+            "import_taxes_nonrecoverable": null,
+            "import_taxes_recoverable_cash": null,
+            "certification": null,
+            "labeling": null,
+            "packaging": null,
+            "other_lot": null,
+            "storage": null,
+            "domestic_logistics": null,
+            "advertising": null,
+            "taxes_fixed": null,
+            "returns_net": null,
+            "other_per_sale": null,
+            "commission_pct": null,
+            "tax_pct": null,
+            "fixed_launch": null,
+            "reserve": null
+          }
+        },
+        "pessimistic": {
+          "purchase_cny": null,
+          "sale_rub": null,
+          "costs": {
+            "china_delivery": null,
+            "international_delivery": null,
+            "customs_duty": null,
+            "import_taxes_nonrecoverable": null,
+            "import_taxes_recoverable_cash": null,
+            "certification": null,
+            "labeling": null,
+            "packaging": null,
+            "other_lot": null,
+            "storage": null,
+            "domestic_logistics": null,
+            "advertising": null,
+            "taxes_fixed": null,
+            "returns_net": null,
+            "other_per_sale": null,
+            "commission_pct": null,
+            "tax_pct": null,
+            "fixed_launch": null,
+            "reserve": null
+          }
+        }
+      }
+    }
+  ]
+}

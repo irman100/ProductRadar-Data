@@ -1,0 +1,34 @@
+name: Verify Profit Radar
+on:
+  push:
+    paths:
+      - "scripts/profit_radar*.py"
+      - "schemas/profit-radar-*.json"
+      - "data/profit-radar/**"
+      - "tests/test_profit_radar.py"
+      - "tests/fixtures/profit-radar/**"
+      - ".github/workflows/validate-profit-radar.yml"
+  pull_request:
+    paths:
+      - "scripts/profit_radar*.py"
+      - "schemas/profit-radar-*.json"
+      - "data/profit-radar/**"
+      - "tests/test_profit_radar.py"
+      - "tests/fixtures/profit-radar/**"
+      - ".github/workflows/validate-profit-radar.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -p test_profit_radar.py -v
+      - run: python scripts/profit_radar.py data/profit-radar/example-input.json --fx tests/fixtures/profit-radar/cny-rub-2026-12-19.json --out scenario-report.json

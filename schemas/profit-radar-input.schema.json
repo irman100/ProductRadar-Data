@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Profit Radar input v1",
+  "type": "object",
+  "required": ["schema_version", "as_of", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "as_of": {"type": "string", "format": "date"},
+    "dataset_kind": {"enum": ["research_inputs", "synthetic_test"]},
+    "target_margin_pct": {"$ref": "#/$defs/number"},
+    "items": {"type": "array", "minItems": 1, "maxItems": 500, "items": {"$ref": "#/$defs/item"}}
+  },
+  "$defs": {
+    "number": {
+      "oneOf": [
+        {"type": "number", "minimum": 0, "maximum": 1000000000000},
+        {"type": "string", "pattern": "^[0-9]+(\\.[0-9]{1,12})?$"}
+      ]
+    },
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"},
+    "url": {"type": "string", "pattern": "^https://", "format": "uri"},
+    "evidence": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "required": ["kind", "value"],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {"enum": ["confirmed", "assumption"]},
+            "value": {"$ref": "#/$defs/number"},
+            "source_url": {"$ref": "#/$defs/url"},
+            "source_ref": {"type": "string", "minLength": 1, "maxLength": 160},
+            "observed_at": {"type": "string", "format": "date"},
+            "note": {"type": "string", "minLength": 1, "maxLength": 500}
+          },
+          "allOf": [
+            {
+              "if": {"properties": {"kind": {"const": "confirmed"}}},
+              "then": {"required": ["observed_at"], "anyOf": [{"required": ["source_url"]}, {"required": ["source_ref"]}]}
+            },
+            {
+              "if": {"properties": {"kind": {"const": "assumption"}}},
+              "then": {"required": ["note"]}
+            }
+          ]
+        }
+      ]
+    },
+    "case": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "purchase_cny": {"$ref": "#/$defs/evidence"},
+        "sale_rub": {"$ref": "#/$defs/evidence"},
+        "costs": {
+          "type": ["object", "null"],
+          "propertyNames": {"enum": [
+            "china_delivery", "international_delivery", "customs_duty", "import_taxes_nonrecoverable",
+            "import_taxes_recoverable_cash", "certification", "labeling", "packaging", "other_lot",
+            "storage", "domestic_logistics", "advertising", "taxes_fixed", "returns_net", "other_per_sale",
+            "commission_pct", "tax_pct", "fixed_launch", "reserve"
+          ]},
+          "additionalProperties": {"$ref": "#/$defs/evidence"}
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "required": ["id", "name", "marketplace", "quantity", "scenarios"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "name": {"type": "string", "minLength": 1, "maxLength": 250},
+        "marketplace": {"enum": ["wildberries", "ozon"]},
+        "quantity": {"type": "integer", "minimum": 1, "maximum": 1000000},
+        "source_sku": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]},
+        "source_url": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/url"}]},
+        "offer_url": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/url"}]},
+        "scenarios": {
+          "type": "object",
+          "required": ["optimistic", "base", "pessimistic"],
+          "additionalProperties": false,
+          "properties": {
+            "optimistic": {"$ref": "#/$defs/case"},
+            "base": {"$ref": "#/$defs/case"},
+            "pessimistic": {"$ref": "#/$defs/case"}
+          }
+        }
+      }
+    }
+  }
+}

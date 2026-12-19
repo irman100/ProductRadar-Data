@@ -98,12 +98,16 @@
       el('p',null,'Сопоставляйте конкретные артикулы, проверяйте упаковку и считайте полную стоимость партии. Счётчик оценок не означает продажи.'),
       append(el('div','rr-metrics'),...stats.map(([n,t])=>append(el('div','rr-metric'),el('b',null,n),el('small',null,t)))));
     const nav=el('nav','rr-nav');nav.setAttribute('aria-label','Разделы исследования');
-    append(nav,internal('radar-matches','Сопоставление'),internal('radar-calculator','Калькулятор'),internal('radar-history','История'),internal('radar-collector','Локальный сбор'));
+    append(nav,internal('radar-matches','Сопоставление'),internal('radar-calculator','Калькулятор'),internal('radar-profit','Profit Radar'),internal('radar-history','История'),internal('radar-collector','Локальный сбор'));
     const comparing=section('radar-matches','Сопоставление товаров','Москва · '+current.query+' · '+current.sort+'. Предложения ниже не являются рекомендациями к закупке.');
     const calculator=section('radar-calculator','Себестоимость, маржа и капитал','Добавьте фактические расходы. Пустое поле не считается нулём; введённые суммы дают сценарий, а не прогноз.');
+    const profit=section('radar-profit','Profit Radar: три сценария и бюджеты','Базовый, оптимистичный и пессимистичный расчёты из локального отчёта. Никакие файлы и цифры расходов не отправляются на сервер.');
     const history=section('radar-history','История наблюдений и динамика','Сопоставляются только тот же артикул, регион, запрос, сортировка, валюта и тип цены. Оценки показываются отдельно от цены.');
     const collector=section('radar-collector','Локальный сбор данных','Этот сайт не управляет Windows напрямую и не запрашивает токены. Сбор через обычный браузер и импорт запускаются под вашим контролем.');
-    host.replaceChildren(hero,nav,comparing,calculator,history,collector);
+    host.replaceChildren(hero,nav,comparing,calculator,profit,history,collector);
+    const profitBox=el('div');profitBox.id='radar-profit-mount';profit.append(profitBox);
+    if(window.RadarProfitView) window.RadarProfitView.mount(profitBox,data.profit||{});
+    else profitBox.append(el('p','rr-note','Не удалось загрузить Profit Radar.'));
     const calcBox=el('div');calcBox.id='radar-calc-mount';calculator.append(calcBox);
     const q=control('input','radar-search','Товар, артикул или поставщик');q.node.type='search';q.node.placeholder='например, лоток';
     const proof=control('select','radar-proof','Достоверность предложения');
@@ -258,6 +262,7 @@
         feedback.textContent='Структура читается: '+d.observations.length+' строк. Файл не отправлен и не добавлен в историю; для строгой проверки используйте локальный импортер.';
       }catch(e){feedback.textContent='Не принят: '+e.message+'. Ничего не сохранено.';}
     });
+    section.append(el('p','rr-muted','Закрытая панель задач запускается через отдельный приватный HTTPS-адрес. Публичный сайт не принимает ключи оператора.'));
     append(section,el('p','rr-note','1688: доступ с пользовательского Windows-ПК ещё не проверен. Не обходите CAPTCHA или отказ в доступе.'),
       el('p','rr-muted','Команды действуют только после установки локального контроля. Возможный удалённый запуск: вручную из приватного репозитория с выделенным Windows-раннером.'),
       el('pre',null,code),copy,append(el('div','rr-controls'),f.label),feedback);

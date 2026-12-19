@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Product Radar · Рабочие задачи</title>
+  <link rel="stylesheet" href="./admin.css">
+  <script defer src="./admin.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <a href="/">← Product Radar</a>
+  <p>Product Radar · приватный контур</p>
+  <h1>Управление исследованиями</h1>
+</header>
+<form id="login" hidden>
+  <h2>Вход оператора</h2>
+  <p>Ключ оператора создаётся на сервере. Токен Windows-раннера сюда не вводите.</p>
+  <label for="key">Ключ оператора</label>
+  <input id="key" type="password" maxlength="64" required autocomplete="off">
+  <button type="submit">Войти</button>
+</form>
+<section id="dashboard" hidden aria-labelledby="job-title">
+  <div class="topline"><p id="worker" role="status">Windows пока не отмечался</p><button id="logout" type="button" class="secondary">Выйти</button></div>
+  <h2 id="job-title">Запуск разрешённых задач</h2>
+  <p>Браузер и вычисления работают на Windows. Orange Pi хранит только очередь и состояние. Ни исходные файлы, ни логи с ПК сюда не отправляются.</p>
+  <div class="commands">
+    <article><h3>Сбор Wildberries</h3><p>Требует оператора у Windows. Не решает CAPTCHA, не скрывает и не обходит ограничения.</p><button data-kind="collect_wb_attended" type="button">Запросить сбор</button></article>
+    <article><h3>Импорт наблюдений</h3><p>Берёт проверяемые JSON из выделенной входной папки, без публикации.</p><button data-kind="import_observations" type="button">Запустить импорт</button></article>
+    <article><h3>Расчёт партии</h3><p>Обрабатывает подготовленный локальный файл экономики. Отчёт остаётся на ПК.</p><button data-kind="profit_batch" type="button">Запустить расчёт</button></article>
+  </div>
+  <div class="topline"><h2>Последние задачи</h2><button id="refresh" type="button" class="secondary">Обновить</button></div>
+  <ul id="jobs"></ul>
+</section>
+<p id="notice" role="status" aria-live="polite">Проверяю доступ…</p>
+</main>
+</body>
+</html>

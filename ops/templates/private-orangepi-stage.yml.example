@@ -1,0 +1,36 @@
+# Template only. Install in a PRIVATE controller repository after approval.
+# This job has no public document-root write access and never runs apply.
+name: Stage reviewed Product Radar build
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Audited full ProductRadar-Data Git commit already fetched locally
+        required: true
+        type: string
+      page:
+        type: choice
+        required: true
+        options: [procurement, main]
+permissions: {}
+jobs:
+  stage:
+    if: github.repository == 'OWNER/PRIVATE-CONTROLLER' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+    environment: radar-stage-only
+    runs-on: [self-hosted, linux, radar-release-stage]
+    timeout-minutes: 10
+    env:
+      AUDITED_COMMIT: ${{ inputs.commit }}
+      PAGE_KIND: ${{ inputs.page }}
+    steps:
+      - name: Produce a private staged bundle from already reviewed Git objects
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$AUDITED_COMMIT" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$PAGE_KIND" == main || "$PAGE_KIND" == procurement ]]
+          test -f /var/lib/radar-stage/approved-commits
+          grep -Fxq -- "$AUDITED_COMMIT" /var/lib/radar-stage/approved-commits
+          python3 /opt/product-radar-reviewed/radar_orangepi_bundle.py stage \
+            --repo /var/lib/radar-stage/read-only-checkout --commit "$AUDITED_COMMIT" \
+            --page "$PAGE_KIND" --require-profit --stage "/var/lib/radar-stage/output/$AUDITED_COMMIT-$PAGE_KIND"

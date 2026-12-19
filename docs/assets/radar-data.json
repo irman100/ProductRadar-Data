@@ -2182,5 +2182,1257 @@
     "source": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=19.12.2026",
     "rate_rub_per_cny": 12.3702
   },
-  "research_file": "data/research/china/kitchen-organizers-2026-12-19.json"
+  "research_file": "data/research/china/kitchen-organizers-2026-12-19.json",
+  "profit": {
+    "template": {
+      "schema_version": 1,
+      "dataset_kind": "research_inputs",
+      "as_of": "2026-12-19",
+      "target_margin_pct": 0,
+      "items": [
+        {
+          "id": "replace-me",
+          "name": "Название товара",
+          "marketplace": "wildberries",
+          "quantity": 1,
+          "source_sku": null,
+          "source_url": null,
+          "offer_url": null,
+          "scenarios": {
+            "optimistic": {
+              "purchase_cny": null,
+              "sale_rub": null,
+              "costs": {
+                "china_delivery": null,
+                "international_delivery": null,
+                "customs_duty": null,
+                "import_taxes_nonrecoverable": null,
+                "import_taxes_recoverable_cash": null,
+                "certification": null,
+                "labeling": null,
+                "packaging": null,
+                "other_lot": null,
+                "storage": null,
+                "domestic_logistics": null,
+                "advertising": null,
+                "taxes_fixed": null,
+                "returns_net": null,
+                "other_per_sale": null,
+                "commission_pct": null,
+                "tax_pct": null,
+                "fixed_launch": null,
+                "reserve": null
+              }
+            },
+            "base": {
+              "purchase_cny": null,
+              "sale_rub": null,
+              "costs": {
+                "china_delivery": null,
+                "international_delivery": null,
+                "customs_duty": null,
+                "import_taxes_nonrecoverable": null,
+                "import_taxes_recoverable_cash": null,
+                "certification": null,
+                "labeling": null,
+                "packaging": null,
+                "other_lot": null,
+                "storage": null,
+                "domestic_logistics": null,
+                "advertising": null,
+                "taxes_fixed": null,
+                "returns_net": null,
+                "other_per_sale": null,
+                "commission_pct": null,
+                "tax_pct": null,
+                "fixed_launch": null,
+                "reserve": null
+              }
+            },
+            "pessimistic": {
+              "purchase_cny": null,
+              "sale_rub": null,
+              "costs": {
+                "china_delivery": null,
+                "international_delivery": null,
+                "customs_duty": null,
+                "import_taxes_nonrecoverable": null,
+                "import_taxes_recoverable_cash": null,
+                "certification": null,
+                "labeling": null,
+                "packaging": null,
+                "other_lot": null,
+                "storage": null,
+                "domestic_logistics": null,
+                "advertising": null,
+                "taxes_fixed": null,
+                "returns_net": null,
+                "other_per_sale": null,
+                "commission_pct": null,
+                "tax_pct": null,
+                "fixed_launch": null,
+                "reserve": null
+              }
+            }
+          }
+        }
+      ]
+    },
+    "synthetic": {
+      "schema_version": 1,
+      "dataset_kind": "synthetic_test",
+      "as_of": "2026-12-19",
+      "target_margin_pct": "15",
+      "results": [
+        {
+          "id": "fixture-wb-24",
+          "name": "Синтетический пример · 24 шт.",
+          "marketplace": "wildberries",
+          "quantity": 24,
+          "source_sku": null,
+          "source_url": null,
+          "offer_url": null,
+          "status": "scenario",
+          "evidence_state": "assumptions_present",
+          "scenarios": {
+            "optimistic": {
+              "id": "fixture-wb-24",
+              "marketplace": "wildberries",
+              "as_of": "2026-12-19",
+              "quantity": 24,
+              "status": "scenario",
+              "missing": [],
+              "basis": {
+                "confirmed": {},
+                "assumptions": {
+                  "purchase_cny": {
+                    "kind": "assumption",
+                    "value": "8",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "sale_rub": {
+                    "kind": "assumption",
+                    "value": "580",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.china_delivery": {
+                    "kind": "assumption",
+                    "value": "40",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.international_delivery": {
+                    "kind": "assumption",
+                    "value": "420",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.customs_duty": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_nonrecoverable": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_recoverable_cash": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.certification": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.labeling": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.packaging": {
+                    "kind": "assumption",
+                    "value": "80",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_lot": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.storage": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.domestic_logistics": {
+                    "kind": "assumption",
+                    "value": "65",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.advertising": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.taxes_fixed": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.returns_net": {
+                    "kind": "assumption",
+                    "value": "5",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_per_sale": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.commission_pct": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.tax_pct": {
+                    "kind": "assumption",
+                    "value": "5",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.fixed_launch": {
+                    "kind": "assumption",
+                    "value": "180",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.reserve": {
+                    "kind": "assumption",
+                    "value": "250",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  }
+                },
+                "fx": {
+                  "rate_rub_per_cny": "12.3702",
+                  "effective_date": "2026-12-19",
+                  "source_url": "https://www.cbr.ru/scripts/XML_daily.asp"
+                },
+                "assumptions_note": [
+                  "Scenario only: assumes the entire lot sells at the entered retail price; does not forecast sales.",
+                  "Percentage fees and taxes are entered against gross retail revenue; fixed taxes and net returns are entered per completed order.",
+                  "Returns allowance must already include net reverse freight, non-reimbursed costs and write-offs without double counting.",
+                  "Recoverable import taxes are not an expense but are included in upfront cash until reimbursed. Reserve is cash, not an expense.",
+                  "CBR reference exchange rate is not the supplier settlement rate."
+                ],
+                "warnings": [],
+                "full_lot_sell_through": true,
+                "target_margin_pct": "15"
+              },
+              "metrics": {
+                "purchase_unit_cny": "8",
+                "purchase_unit_rub": "98.96",
+                "goods_lot_rub": "2375.08",
+                "landed_lot_rub": "3335.08",
+                "landed_per_unit_rub": "138.96",
+                "sale_variable_per_unit_rub": "192.60",
+                "sale_unit_contribution_rub": "248.44",
+                "profit_per_unit_rub": "240.94",
+                "profit_lot_rub": "5782.52",
+                "margin_pct": "41.54",
+                "startup_capital_rub": "3765.08",
+                "committed_cash_rub": "3515.08",
+                "startup_excluding_goods_rub_exact": "1390.0000",
+                "target_margin_met": true,
+                "roi_pct": "153.58",
+                "break_even_price_rub": "289.72",
+                "break_even_units": 1,
+                "break_even_within_lot": true,
+                "cash_payback_units_before_tax_refund": 10,
+                "cash_payback_within_lot": true,
+                "max_purchase_cny_for_target_margin": "20.44",
+                "target_margin_pct": "15"
+              }
+            },
+            "base": {
+              "id": "fixture-wb-24",
+              "marketplace": "wildberries",
+              "as_of": "2026-12-19",
+              "quantity": 24,
+              "status": "scenario",
+              "missing": [],
+              "basis": {
+                "confirmed": {},
+                "assumptions": {
+                  "purchase_cny": {
+                    "kind": "assumption",
+                    "value": "9.5",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "sale_rub": {
+                    "kind": "assumption",
+                    "value": "500",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.china_delivery": {
+                    "kind": "assumption",
+                    "value": "40",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.international_delivery": {
+                    "kind": "assumption",
+                    "value": "680",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.customs_duty": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_nonrecoverable": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_recoverable_cash": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.certification": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.labeling": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.packaging": {
+                    "kind": "assumption",
+                    "value": "80",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_lot": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.storage": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.domestic_logistics": {
+                    "kind": "assumption",
+                    "value": "65",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.advertising": {
+                    "kind": "assumption",
+                    "value": "20",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.taxes_fixed": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.returns_net": {
+                    "kind": "assumption",
+                    "value": "15",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_per_sale": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.commission_pct": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.tax_pct": {
+                    "kind": "assumption",
+                    "value": "5",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.fixed_launch": {
+                    "kind": "assumption",
+                    "value": "180",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.reserve": {
+                    "kind": "assumption",
+                    "value": "250",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  }
+                },
+                "fx": {
+                  "rate_rub_per_cny": "12.3702",
+                  "effective_date": "2026-12-19",
+                  "source_url": "https://www.cbr.ru/scripts/XML_daily.asp"
+                },
+                "assumptions_note": [
+                  "Scenario only: assumes the entire lot sells at the entered retail price; does not forecast sales.",
+                  "Percentage fees and taxes are entered against gross retail revenue; fixed taxes and net returns are entered per completed order.",
+                  "Returns allowance must already include net reverse freight, non-reimbursed costs and write-offs without double counting.",
+                  "Recoverable import taxes are not an expense but are included in upfront cash until reimbursed. Reserve is cash, not an expense.",
+                  "CBR reference exchange rate is not the supplier settlement rate."
+                ],
+                "warnings": [],
+                "full_lot_sell_through": true,
+                "target_margin_pct": "15"
+              },
+              "metrics": {
+                "purchase_unit_cny": "9.5",
+                "purchase_unit_rub": "117.52",
+                "goods_lot_rub": "2820.41",
+                "landed_lot_rub": "4040.41",
+                "landed_per_unit_rub": "168.35",
+                "sale_variable_per_unit_rub": "197.00",
+                "sale_unit_contribution_rub": "134.65",
+                "profit_per_unit_rub": "127.15",
+                "profit_lot_rub": "3051.59",
+                "margin_pct": "25.43",
+                "startup_capital_rub": "4470.41",
+                "committed_cash_rub": "4220.41",
+                "startup_excluding_goods_rub_exact": "1650.00000",
+                "target_margin_met": true,
+                "roi_pct": "68.26",
+                "break_even_price_rub": "346.81",
+                "break_even_units": 2,
+                "break_even_within_lot": true,
+                "cash_payback_units_before_tax_refund": 14,
+                "cash_payback_within_lot": true,
+                "max_purchase_cny_for_target_margin": "13.71",
+                "target_margin_pct": "15"
+              }
+            },
+            "pessimistic": {
+              "id": "fixture-wb-24",
+              "marketplace": "wildberries",
+              "as_of": "2026-12-19",
+              "quantity": 24,
+              "status": "scenario",
+              "missing": [],
+              "basis": {
+                "confirmed": {},
+                "assumptions": {
+                  "purchase_cny": {
+                    "kind": "assumption",
+                    "value": "11",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "sale_rub": {
+                    "kind": "assumption",
+                    "value": "445",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.china_delivery": {
+                    "kind": "assumption",
+                    "value": "40",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.international_delivery": {
+                    "kind": "assumption",
+                    "value": "900",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.customs_duty": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_nonrecoverable": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_recoverable_cash": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.certification": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.labeling": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.packaging": {
+                    "kind": "assumption",
+                    "value": "80",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_lot": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.storage": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.domestic_logistics": {
+                    "kind": "assumption",
+                    "value": "65",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.advertising": {
+                    "kind": "assumption",
+                    "value": "26",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.taxes_fixed": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.returns_net": {
+                    "kind": "assumption",
+                    "value": "21",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_per_sale": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.commission_pct": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.tax_pct": {
+                    "kind": "assumption",
+                    "value": "5",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.fixed_launch": {
+                    "kind": "assumption",
+                    "value": "180",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.reserve": {
+                    "kind": "assumption",
+                    "value": "250",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  }
+                },
+                "fx": {
+                  "rate_rub_per_cny": "12.3702",
+                  "effective_date": "2026-12-19",
+                  "source_url": "https://www.cbr.ru/scripts/XML_daily.asp"
+                },
+                "assumptions_note": [
+                  "Scenario only: assumes the entire lot sells at the entered retail price; does not forecast sales.",
+                  "Percentage fees and taxes are entered against gross retail revenue; fixed taxes and net returns are entered per completed order.",
+                  "Returns allowance must already include net reverse freight, non-reimbursed costs and write-offs without double counting.",
+                  "Recoverable import taxes are not an expense but are included in upfront cash until reimbursed. Reserve is cash, not an expense.",
+                  "CBR reference exchange rate is not the supplier settlement rate."
+                ],
+                "warnings": [],
+                "full_lot_sell_through": true,
+                "target_margin_pct": "15"
+              },
+              "metrics": {
+                "purchase_unit_cny": "11",
+                "purchase_unit_rub": "136.07",
+                "goods_lot_rub": "3265.73",
+                "landed_lot_rub": "4705.73",
+                "landed_per_unit_rub": "196.07",
+                "sale_variable_per_unit_rub": "199.65",
+                "sale_unit_contribution_rub": "49.28",
+                "profit_per_unit_rub": "41.78",
+                "profit_lot_rub": "1002.67",
+                "margin_pct": "9.39",
+                "startup_capital_rub": "5135.74",
+                "committed_cash_rub": "4885.74",
+                "startup_excluding_goods_rub_exact": "1870.0000",
+                "target_margin_met": false,
+                "roi_pct": "19.52",
+                "break_even_price_rub": "394.67",
+                "break_even_units": 4,
+                "break_even_within_lot": true,
+                "cash_payback_units_before_tax_refund": 20,
+                "cash_payback_within_lot": true,
+                "max_purchase_cny_for_target_margin": "8.98",
+                "target_margin_pct": "15"
+              }
+            }
+          },
+          "warnings": [],
+          "scenario_labels_ordered": true,
+          "worst_profit_lot_rub": "1002.67",
+          "max_startup_capital_rub": "5135.74"
+        },
+        {
+          "id": "fixture-ozon-70",
+          "name": "Синтетический пример · 70 шт.",
+          "marketplace": "ozon",
+          "quantity": 70,
+          "source_sku": null,
+          "source_url": null,
+          "offer_url": null,
+          "status": "scenario",
+          "evidence_state": "assumptions_present",
+          "scenarios": {
+            "optimistic": {
+              "id": "fixture-ozon-70",
+              "marketplace": "ozon",
+              "as_of": "2026-12-19",
+              "quantity": 70,
+              "status": "scenario",
+              "missing": [],
+              "basis": {
+                "confirmed": {},
+                "assumptions": {
+                  "purchase_cny": {
+                    "kind": "assumption",
+                    "value": "6",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "sale_rub": {
+                    "kind": "assumption",
+                    "value": "290",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.china_delivery": {
+                    "kind": "assumption",
+                    "value": "40",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.international_delivery": {
+                    "kind": "assumption",
+                    "value": "1800",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.customs_duty": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_nonrecoverable": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_recoverable_cash": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.certification": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.labeling": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.packaging": {
+                    "kind": "assumption",
+                    "value": "80",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_lot": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.storage": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.domestic_logistics": {
+                    "kind": "assumption",
+                    "value": "65",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.advertising": {
+                    "kind": "assumption",
+                    "value": "8",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.taxes_fixed": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.returns_net": {
+                    "kind": "assumption",
+                    "value": "7",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_per_sale": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.commission_pct": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.tax_pct": {
+                    "kind": "assumption",
+                    "value": "5",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.fixed_launch": {
+                    "kind": "assumption",
+                    "value": "180",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.reserve": {
+                    "kind": "assumption",
+                    "value": "250",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  }
+                },
+                "fx": {
+                  "rate_rub_per_cny": "12.3702",
+                  "effective_date": "2026-12-19",
+                  "source_url": "https://www.cbr.ru/scripts/XML_daily.asp"
+                },
+                "assumptions_note": [
+                  "Scenario only: assumes the entire lot sells at the entered retail price; does not forecast sales.",
+                  "Percentage fees and taxes are entered against gross retail revenue; fixed taxes and net returns are entered per completed order.",
+                  "Returns allowance must already include net reverse freight, non-reimbursed costs and write-offs without double counting.",
+                  "Recoverable import taxes are not an expense but are included in upfront cash until reimbursed. Reserve is cash, not an expense.",
+                  "CBR reference exchange rate is not the supplier settlement rate."
+                ],
+                "warnings": [],
+                "full_lot_sell_through": true,
+                "target_margin_pct": "15"
+              },
+              "metrics": {
+                "purchase_unit_cny": "6",
+                "purchase_unit_rub": "74.22",
+                "goods_lot_rub": "5195.48",
+                "landed_lot_rub": "7535.48",
+                "landed_per_unit_rub": "107.65",
+                "sale_variable_per_unit_rub": "141.30",
+                "sale_unit_contribution_rub": "41.05",
+                "profit_per_unit_rub": "38.48",
+                "profit_lot_rub": "2693.52",
+                "margin_pct": "13.27",
+                "startup_capital_rub": "7965.49",
+                "committed_cash_rub": "7715.49",
+                "startup_excluding_goods_rub_exact": "2770.0000",
+                "target_margin_met": false,
+                "roi_pct": "33.81",
+                "break_even_price_rub": "243.64",
+                "break_even_units": 5,
+                "break_even_within_lot": true,
+                "cash_payback_units_before_tax_refund": 52,
+                "cash_payback_within_lot": true,
+                "max_purchase_cny_for_target_margin": "5.59",
+                "target_margin_pct": "15"
+              }
+            },
+            "base": {
+              "id": "fixture-ozon-70",
+              "marketplace": "ozon",
+              "as_of": "2026-12-19",
+              "quantity": 70,
+              "status": "scenario",
+              "missing": [],
+              "basis": {
+                "confirmed": {},
+                "assumptions": {
+                  "purchase_cny": {
+                    "kind": "assumption",
+                    "value": "8",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "sale_rub": {
+                    "kind": "assumption",
+                    "value": "260",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.china_delivery": {
+                    "kind": "assumption",
+                    "value": "40",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.international_delivery": {
+                    "kind": "assumption",
+                    "value": "2200",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.customs_duty": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_nonrecoverable": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_recoverable_cash": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.certification": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.labeling": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.packaging": {
+                    "kind": "assumption",
+                    "value": "80",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_lot": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.storage": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.domestic_logistics": {
+                    "kind": "assumption",
+                    "value": "65",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.advertising": {
+                    "kind": "assumption",
+                    "value": "14",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.taxes_fixed": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.returns_net": {
+                    "kind": "assumption",
+                    "value": "9",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_per_sale": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.commission_pct": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.tax_pct": {
+                    "kind": "assumption",
+                    "value": "5",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.fixed_launch": {
+                    "kind": "assumption",
+                    "value": "180",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.reserve": {
+                    "kind": "assumption",
+                    "value": "250",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  }
+                },
+                "fx": {
+                  "rate_rub_per_cny": "12.3702",
+                  "effective_date": "2026-12-19",
+                  "source_url": "https://www.cbr.ru/scripts/XML_daily.asp"
+                },
+                "assumptions_note": [
+                  "Scenario only: assumes the entire lot sells at the entered retail price; does not forecast sales.",
+                  "Percentage fees and taxes are entered against gross retail revenue; fixed taxes and net returns are entered per completed order.",
+                  "Returns allowance must already include net reverse freight, non-reimbursed costs and write-offs without double counting.",
+                  "Recoverable import taxes are not an expense but are included in upfront cash until reimbursed. Reserve is cash, not an expense.",
+                  "CBR reference exchange rate is not the supplier settlement rate."
+                ],
+                "warnings": [],
+                "full_lot_sell_through": true,
+                "target_margin_pct": "15"
+              },
+              "metrics": {
+                "purchase_unit_cny": "8",
+                "purchase_unit_rub": "98.96",
+                "goods_lot_rub": "6927.31",
+                "landed_lot_rub": "9667.31",
+                "landed_per_unit_rub": "138.10",
+                "sale_variable_per_unit_rub": "144.20",
+                "sale_unit_contribution_rub": "-22.30",
+                "profit_per_unit_rub": "-24.88",
+                "profit_lot_rub": "-1741.31",
+                "margin_pct": "-9.57",
+                "startup_capital_rub": "10097.32",
+                "committed_cash_rub": "9847.32",
+                "startup_excluding_goods_rub_exact": "3170.0000",
+                "target_margin_met": false,
+                "roi_pct": "-17.25",
+                "break_even_price_rub": "289.98",
+                "break_even_units": null,
+                "break_even_within_lot": false,
+                "cash_payback_units_before_tax_refund": 86,
+                "cash_payback_within_lot": false,
+                "max_purchase_cny_for_target_margin": "2.83",
+                "target_margin_pct": "15"
+              }
+            },
+            "pessimistic": {
+              "id": "fixture-ozon-70",
+              "marketplace": "ozon",
+              "as_of": "2026-12-19",
+              "quantity": 70,
+              "status": "scenario",
+              "missing": [],
+              "basis": {
+                "confirmed": {},
+                "assumptions": {
+                  "purchase_cny": {
+                    "kind": "assumption",
+                    "value": "11",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "sale_rub": {
+                    "kind": "assumption",
+                    "value": "238",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.china_delivery": {
+                    "kind": "assumption",
+                    "value": "40",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.international_delivery": {
+                    "kind": "assumption",
+                    "value": "2700",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.customs_duty": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_nonrecoverable": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.import_taxes_recoverable_cash": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.certification": {
+                    "kind": "assumption",
+                    "value": "150",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.labeling": {
+                    "kind": "assumption",
+                    "value": "60",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.packaging": {
+                    "kind": "assumption",
+                    "value": "80",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_lot": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.storage": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.domestic_logistics": {
+                    "kind": "assumption",
+                    "value": "65",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.advertising": {
+                    "kind": "assumption",
+                    "value": "17",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.taxes_fixed": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.returns_net": {
+                    "kind": "assumption",
+                    "value": "14",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.other_per_sale": {
+                    "kind": "assumption",
+                    "value": "0",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.commission_pct": {
+                    "kind": "assumption",
+                    "value": "12",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.tax_pct": {
+                    "kind": "assumption",
+                    "value": "5",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.fixed_launch": {
+                    "kind": "assumption",
+                    "value": "180",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  },
+                  "costs.reserve": {
+                    "kind": "assumption",
+                    "value": "250",
+                    "note": "Только синтетическая проверка; не тариф и не цена реального товара."
+                  }
+                },
+                "fx": {
+                  "rate_rub_per_cny": "12.3702",
+                  "effective_date": "2026-12-19",
+                  "source_url": "https://www.cbr.ru/scripts/XML_daily.asp"
+                },
+                "assumptions_note": [
+                  "Scenario only: assumes the entire lot sells at the entered retail price; does not forecast sales.",
+                  "Percentage fees and taxes are entered against gross retail revenue; fixed taxes and net returns are entered per completed order.",
+                  "Returns allowance must already include net reverse freight, non-reimbursed costs and write-offs without double counting.",
+                  "Recoverable import taxes are not an expense but are included in upfront cash until reimbursed. Reserve is cash, not an expense.",
+                  "CBR reference exchange rate is not the supplier settlement rate."
+                ],
+                "warnings": [],
+                "full_lot_sell_through": true,
+                "target_margin_pct": "15"
+              },
+              "metrics": {
+                "purchase_unit_cny": "11",
+                "purchase_unit_rub": "136.07",
+                "goods_lot_rub": "9525.05",
+                "landed_lot_rub": "12765.05",
+                "landed_per_unit_rub": "182.36",
+                "sale_variable_per_unit_rub": "148.46",
+                "sale_unit_contribution_rub": "-92.82",
+                "profit_per_unit_rub": "-95.39",
+                "profit_lot_rub": "-6677.25",
+                "margin_pct": "-40.08",
+                "startup_capital_rub": "13195.06",
+                "committed_cash_rub": "12945.06",
+                "startup_excluding_goods_rub_exact": "3670.0000",
+                "target_margin_met": false,
+                "roi_pct": "-50.60",
+                "break_even_price_rub": "352.93",
+                "break_even_units": null,
+                "break_even_within_lot": false,
+                "cash_payback_units_before_tax_refund": 145,
+                "cash_payback_within_lot": false,
+                "max_purchase_cny_for_target_margin": "0.40",
+                "target_margin_pct": "15"
+              }
+            }
+          },
+          "warnings": [],
+          "scenario_labels_ordered": true,
+          "worst_profit_lot_rub": "-6677.25",
+          "max_startup_capital_rub": "13195.06"
+        }
+      ],
+      "budgets": [
+        {
+          "budget_rub": 5000,
+          "screening": [],
+          "watchlist": [],
+          "over_budget": [
+            {
+              "id": "fixture-wb-24",
+              "marketplace": "wildberries",
+              "quantity": 24,
+              "evidence_state": "assumptions_present",
+              "reason": "at_least_one_scenario_over_budget",
+              "base_roi_pct": "68.26",
+              "worst_profit_lot_rub": "1002.67",
+              "max_startup_capital_rub": "5135.74",
+              "headroom_rub": "-135.74",
+              "max_purchase_cny_budget_and_margin": "8.98"
+            },
+            {
+              "id": "fixture-ozon-70",
+              "marketplace": "ozon",
+              "quantity": 70,
+              "evidence_state": "assumptions_present",
+              "reason": "at_least_one_scenario_over_budget",
+              "base_roi_pct": "-17.25",
+              "worst_profit_lot_rub": "-6677.25",
+              "max_startup_capital_rub": "13195.06",
+              "headroom_rub": "-8195.06",
+              "max_purchase_cny_budget_and_margin": "0.40"
+            }
+          ],
+          "negative_or_zero_profit": [],
+          "needs_inputs": []
+        },
+        {
+          "budget_rub": 10000,
+          "screening": [],
+          "watchlist": [
+            {
+              "id": "fixture-wb-24",
+              "marketplace": "wildberries",
+              "quantity": 24,
+              "evidence_state": "assumptions_present",
+              "reason": "target_margin_not_met_in_all_scenarios",
+              "base_roi_pct": "68.26",
+              "worst_profit_lot_rub": "1002.67",
+              "max_startup_capital_rub": "5135.74",
+              "headroom_rub": "4864.26",
+              "max_purchase_cny_budget_and_margin": "8.98"
+            }
+          ],
+          "over_budget": [
+            {
+              "id": "fixture-ozon-70",
+              "marketplace": "ozon",
+              "quantity": 70,
+              "evidence_state": "assumptions_present",
+              "reason": "at_least_one_scenario_over_budget",
+              "base_roi_pct": "-17.25",
+              "worst_profit_lot_rub": "-6677.25",
+              "max_startup_capital_rub": "13195.06",
+              "headroom_rub": "-3195.06",
+              "max_purchase_cny_budget_and_margin": "0.40"
+            }
+          ],
+          "negative_or_zero_profit": [],
+          "needs_inputs": []
+        },
+        {
+          "budget_rub": 20000,
+          "screening": [],
+          "watchlist": [
+            {
+              "id": "fixture-wb-24",
+              "marketplace": "wildberries",
+              "quantity": 24,
+              "evidence_state": "assumptions_present",
+              "reason": "target_margin_not_met_in_all_scenarios",
+              "base_roi_pct": "68.26",
+              "worst_profit_lot_rub": "1002.67",
+              "max_startup_capital_rub": "5135.74",
+              "headroom_rub": "14864.26",
+              "max_purchase_cny_budget_and_margin": "8.98"
+            }
+          ],
+          "over_budget": [],
+          "negative_or_zero_profit": [
+            {
+              "id": "fixture-ozon-70",
+              "marketplace": "ozon",
+              "quantity": 70,
+              "evidence_state": "assumptions_present",
+              "reason": "at_least_one_scenario_not_profitable",
+              "base_roi_pct": "-17.25",
+              "worst_profit_lot_rub": "-6677.25",
+              "max_startup_capital_rub": "13195.06",
+              "headroom_rub": "6804.94",
+              "max_purchase_cny_budget_and_margin": "0.40"
+            }
+          ],
+          "needs_inputs": []
+        },
+        {
+          "budget_rub": 50000,
+          "screening": [],
+          "watchlist": [
+            {
+              "id": "fixture-wb-24",
+              "marketplace": "wildberries",
+              "quantity": 24,
+              "evidence_state": "assumptions_present",
+              "reason": "target_margin_not_met_in_all_scenarios",
+              "base_roi_pct": "68.26",
+              "worst_profit_lot_rub": "1002.67",
+              "max_startup_capital_rub": "5135.74",
+              "headroom_rub": "44864.26",
+              "max_purchase_cny_budget_and_margin": "8.98"
+            }
+          ],
+          "over_budget": [],
+          "negative_or_zero_profit": [
+            {
+              "id": "fixture-ozon-70",
+              "marketplace": "ozon",
+              "quantity": 70,
+              "evidence_state": "assumptions_present",
+              "reason": "at_least_one_scenario_not_profitable",
+              "base_roi_pct": "-17.25",
+              "worst_profit_lot_rub": "-6677.25",
+              "max_startup_capital_rub": "13195.06",
+              "headroom_rub": "36804.94",
+              "max_purchase_cny_budget_and_margin": "0.40"
+            }
+          ],
+          "needs_inputs": []
+        },
+        {
+          "budget_rub": 100000,
+          "screening": [],
+          "watchlist": [
+            {
+              "id": "fixture-wb-24",
+              "marketplace": "wildberries",
+              "quantity": 24,
+              "evidence_state": "assumptions_present",
+              "reason": "target_margin_not_met_in_all_scenarios",
+              "base_roi_pct": "68.26",
+              "worst_profit_lot_rub": "1002.67",
+              "max_startup_capital_rub": "5135.74",
+              "headroom_rub": "94864.26",
+              "max_purchase_cny_budget_and_margin": "8.98"
+            }
+          ],
+          "over_budget": [],
+          "negative_or_zero_profit": [
+            {
+              "id": "fixture-ozon-70",
+              "marketplace": "ozon",
+              "quantity": 70,
+              "evidence_state": "assumptions_present",
+              "reason": "at_least_one_scenario_not_profitable",
+              "base_roi_pct": "-17.25",
+              "worst_profit_lot_rub": "-6677.25",
+              "max_startup_capital_rub": "13195.06",
+              "headroom_rub": "86804.94",
+              "max_purchase_cny_budget_and_margin": "0.40"
+            }
+          ],
+          "needs_inputs": []
+        }
+      ],
+      "notice": "All profit figures are scenario results, not actual sales, audited expenses, or purchase recommendations."
+    }
+  }
 }

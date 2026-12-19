@@ -25,10 +25,11 @@ def pack():
         page=single(page,f'<link rel="stylesheet" href="./assets/{stem}.css">',"<style>"+css+"</style>")
     data=(ASSETS / "radar-data.json").read_text(encoding="utf-8")
     data=data.replace("<",r"\u003c").replace(">",r"\u003e").replace("&",r"\u0026")
-    page=single(page,'<script defer src="./assets/radar-calculator.js"></script>',"")
+    for stem in ("radar-calculator","radar-profit-view"):
+        page=single(page,f'<script defer src="./assets/{stem}.js"></script>',"")
     page=single(page,'<script defer src="./assets/radar-research.js" data-radar-assets="./assets/"></script>',"")
     scripts=[]
-    for stem in ("radar-calculator","radar-research"):
+    for stem in ("radar-calculator","radar-profit-view","radar-research"):
         code=(ASSETS / (stem+".js")).read_text(encoding="utf-8")
         if "</script" in code.lower():
             raise ValueError("Unsafe script terminator")

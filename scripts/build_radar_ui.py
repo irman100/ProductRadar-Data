@@ -7,6 +7,7 @@ import sys
 
 import radar
 import sourcing
+import profit_radar
 
 ROOT = Path(__file__).resolve().parents[1]
 PHOTOS = ROOT / "data/research/china/radar-photo-evidence.json"
@@ -50,8 +51,15 @@ def package():
     fx=dict(currency="CNY",base_currency="RUB",status="ok",effective_date=reference["effective_date"],
             source=reference["source_url"],rate_rub_per_cny=reference["rate_rub_per_unit"])
     photos = clean_photos(radar.load(PHOTOS) if PHOTOS.exists() else {})
+    pdir=ROOT / "data/profit-radar"
+    template=profit_radar.load(pdir / "template-input.json")
+    demo=profit_radar.load(pdir / "example-input.json")
+    if demo.get("dataset_kind") != "synthetic_test":
+        raise ValueError("the Profit Radar demo must be explicitly synthetic")
+    pinned=profit_radar.load(ROOT / "tests/fixtures/profit-radar/cny-rub-2026-12-19.json")
     return dict(schema_version=1, runs=runs, research=research, photos=photos, cny=fx,
-                research_file="data/research/china/" + sourcing.ITEM_DEFAULT.name)
+                research_file="data/research/china/" + sourcing.ITEM_DEFAULT.name,
+                profit=dict(template=template,synthetic=profit_radar.evaluate(demo,pinned)))
 
 
 def main():

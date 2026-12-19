@@ -36,3 +36,9 @@
 
 [Запуск витрины, источники и проверка](docs/RADAR_UI.md) ·
 [Локальный сбор и безопасный контур Windows](docs/RADAR_RUNNER.md).
+
+## Profit Radar и релиз существующей витрины
+
+[Версионированное обновление Orange Pi и откат](docs/RADAR_ORANGEPI.md) ·
+[Приватные задачи и Windows-раннер](docs/RADAR_PRIVATE_CONTROL.md) ·
+[Формат расчётов Profit Radar](docs/PROFIT_RADAR.md).
