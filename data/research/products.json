@@ -10,18 +10,51 @@
       "id": "CN-001",
       "name": "Набор модульных разделителей для ящика",
       "category": "Хранение",
-      "reasoning": "Компактный набор для организации ящиков. Нужна проверка спроса на конкретную комплектацию.",
+      "reasoning": "Компактный набор для организации ящиков. Нужна проверка спроса на конкретную комплектацию. Найдены предложения аналогичных разделителей на WB и Ozon; комплектации различаются. Продажи и маржа не подтверждены.",
       "risk": "Хлипкие защёлки, несоответствие размера",
       "chinese_query": "抽屉分隔板 可调节",
       "confidence": "low",
-      "evidence_level": "hypothesis",
-      "sources": [],
+      "evidence_level": "listing_observed",
+      "sources": [
+        {
+          "title": "Wildberries — Арникс, 8 разделителей",
+          "url": "https://www.wildberries.ru/catalog/13838576/detail.aspx",
+          "accessed_at": "2026-12-20T14:32:02.995Z"
+        },
+        {
+          "title": "Ozon — разделители 4 шт., поисковый индекс",
+          "url": "https://www.ozon.ru/product/razdeliteli-dlya-yashchikov-organayzery-dlya-hraneniya-reguliruemye-4-sht-tsvet-belyy-664224885/",
+          "accessed_at": "2026-12-20T14:32:02.995Z"
+        }
+      ],
       "image_url": "https://www.ideiasoriginais.pt/media/catalog/product/cache/6/thumbnail/9df78eab33525d08d6e5fb8d27136e95/o/r/organizador-de-gavetas-ajustavel-4.jpg",
       "image_source_url": "https://www.ideiasoriginais.pt/organizador-de-gavetas-ajustavel-16-unidades.html",
       "image_source_title": "Organizador de Gavetas Ajustável — Ideias Originais",
       "image_kind": "merchant_example",
       "image_checked_at": "2026-11-16",
-      "image_note": "Фото похожего товара из публичного предложения; не подтверждает артикул, поставщика или наличие."
+      "image_note": "Фото похожего товара из публичного предложения; не подтверждает артикул, поставщика или наличие.",
+      "researched_at": "2026-12-20",
+      "marketplace_observations": [
+        {
+          "marketplace": "wildberries",
+          "article": "13838576",
+          "price_rub": 607,
+          "rating": 4.9,
+          "rating_count": 755,
+          "pack_quantity": 8,
+          "method": "firecrawl_scrape",
+          "observed_on": "2026-12-20"
+        },
+        {
+          "marketplace": "ozon",
+          "article": "664224885",
+          "price_rub": null,
+          "rating": null,
+          "method": "search_index",
+          "observed_on": "2026-12-20",
+          "note": "Прямое извлечение не удалось. Цена и рейтинг требуют повторной проверки."
+        }
+      ]
     },
     {
       "id": "CN-002",
